@@ -1,6 +1,6 @@
 {
  "날짜": "2026-12-04",
- "만든시각": "2026-12-03T20:59:15.034Z",
+ "만든시각": "2026-12-03T21:48:13.657Z",
  "시세": {
   "지수": [
    {
@@ -31,8 +31,8 @@
     "이름": "S&P 500",
     "갈래": "미국",
     "단위": "",
-    "종가": 7407.37,
-    "변동률": 0.08,
+    "종가": 7405.98,
+    "변동률": 0.06,
     "전날종가": 7401.26,
     "수상한가": false,
     "기준일": "2026-12-03",
@@ -43,8 +43,8 @@
     "이름": "나스닥",
     "갈래": "미국",
     "단위": "",
-    "종가": 24776.83,
-    "변동률": 0.36,
+    "종가": 24773.02,
+    "변동률": 0.34,
     "전날종가": 24689.01,
     "수상한가": false,
     "기준일": "2026-12-03",
@@ -55,8 +55,8 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1319.44,
-    "변동률": -0.61,
+    "종가": 1317.76,
+    "변동률": -0.73,
     "전날종가": 1327.48,
     "수상한가": false,
     "기준일": "2026-12-03",
@@ -67,27 +67,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 52482,
-    "원화": 69201294,
-    "변동률": -11.96
+    "달러": 53801,
+    "원화": 70936344,
+    "변동률": -8.93
    },
    {
     "이름": "이더리움",
-    "달러": 1614.83,
-    "원화": 2129276,
-    "변동률": -3.43
+    "달러": 1641.49,
+    "원화": 2164282,
+    "변동률": -0.74
    },
    {
     "이름": "리플",
-    "달러": 0.857889,
-    "원화": 1131.19,
-    "변동률": -8.69
+    "달러": 0.87004,
+    "원화": 1147.13,
+    "변동률": -6.53
    },
    {
     "이름": "솔라나",
-    "달러": 68.24,
-    "원화": 89981,
-    "변동률": -5.87
+    "달러": 69.68,
+    "원화": 91874,
+    "변동률": -2.46
    }
   ],
   "못가져온것": []
@@ -186,6 +186,55 @@
  "뉴스": {
   "한국": [
    {
+    "제목": "20만전자·130만닉스 회복…\"6천피 탈환 시 우상향 지속\" [분석+]",
+    "주소": "https://www.hankyung.com/article/2026120381046",
+    "때": "2026-12-03T21:30:04.000Z",
+    "출처": "한국경제 증권",
+    "갈래": "한국"
+   },
+   {
+    "제목": "AI 보안 충격에도 나스닥 소폭 상승…마이크론·AMD 급등[월가 업&다운]",
+    "주소": "https://www.hankyung.com/article/202612048627i",
+    "때": "2026-12-03T21:20:22.000Z",
+    "출처": "한국경제 증권",
+    "갈래": "한국"
+   },
+   {
+    "제목": "뉴욕증시, AI발 보안 위협 우려 속 혼조…다우 8거래일만에 하락",
+    "주소": "https://www.yna.co.kr/view/AKR20261204009300072",
+    "때": "2026-12-03T21:14:36.000Z",
+    "출처": "연합뉴스 증시",
+    "갈래": "한국"
+   },
+   {
+    "제목": "[코스피·코스닥 전 거래일(3일) 주요공시]",
+    "주소": "https://www.yna.co.kr/view/AKR20261203188100008",
+    "때": "2026-12-03T21:05:00.000Z",
+    "출처": "연합뉴스 증시",
+    "갈래": "한국"
+   },
+   {
+    "제목": "국토부, 운임총액 안내 제대로 안한 외국항공사 15곳에 과태료",
+    "주소": "https://www.yna.co.kr/view/AKR20261203143500003",
+    "때": "2026-12-03T21:00:15.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
+    "주소": "https://www.yna.co.kr/view/AKR20261203185300002",
+    "때": "2026-12-03T21:00:02.000Z",
+    "출처": "연합뉴스 증시",
+    "갈래": "한국"
+   },
+   {
+    "제목": "증권사 3분기 순익 2조…전분기비 60% 급감",
+    "주소": "https://www.hankyung.com/article/2026120376726",
+    "때": "2026-12-03T21:00:01.000Z",
+    "출처": "한국경제 증권",
+    "갈래": "한국"
+   },
+   {
     "제목": "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래",
     "주소": "https://www.mk.co.kr/news/stock/12225744",
     "때": "2026-12-03T20:56:52.000Z",
@@ -219,144 +268,116 @@
     "때": "2026-12-03T20:00:00.000Z",
     "출처": "매일경제 증권",
     "갈래": "한국"
-   },
-   {
-    "제목": "1000조원 팔면 200조원은 “반품” … 美 그 많은 물건들 다 어디로 갈까?",
-    "주소": "https://www.mk.co.kr/news/world/12225253",
-    "때": "2026-12-03T20:00:00.000Z",
-    "출처": "매일경제 증권",
-    "갈래": "한국"
-   },
-   {
-    "제목": "與, 청년고용 확대 당정협의회…김민석, 첫 확대간부회의 주재",
-    "주소": "https://www.yna.co.kr/view/AKR20261203190900001",
-    "때": "2026-12-03T20:00:00.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "버핏도 처음엔 ‘싼 주식’만 찾았다 … 우리가 몰랐던 ‘투자의 전설’ [버핏100]",
-    "주소": "https://www.mk.co.kr/news/stock/12225343",
-    "때": "2026-12-03T19:30:00.000Z",
-    "출처": "매일경제 증권",
-    "갈래": "한국"
-   },
-   {
-    "제목": "비트코인 5만달러선까지 추락…美 양자·AI 보안경고에 시장공포",
-    "주소": "https://www.yna.co.kr/view/AKR20261204003700091",
-    "때": "2026-12-03T18:36:22.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
-   },
-   {
-    "제목": "\"메모리 공급난 2028년까지 간다\"…사스포칼립소 비껴간 스노우플레이크[박신영의 개장전 요것만]",
-    "주소": "https://www.hankyung.com/article/202612048544i",
-    "때": "2026-12-03T15:44:42.000Z",
-    "출처": "한국경제 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "AI發 암호체계 위협에 가상화폐주 급락·사이버 보안주 급등",
-    "주소": "https://www.yna.co.kr/view/AKR20261204000800072",
-    "때": "2026-12-03T15:42:17.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
-   },
-   {
-    "제목": "뉴욕증시, 엔비디아 청문회·가상화폐 불안에 하락출발",
-    "주소": "https://www.yna.co.kr/view/AKR20261204000300009",
-    "때": "2026-12-03T15:00:49.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
    }
   ],
   "미국": [
    {
-    "제목": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-    "주소": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-    "때": "2026-12-03T20:58:53.000Z",
+    "제목": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
+    "주소": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
+    "때": "2026-12-03T21:46:30.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-    "주소": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-    "때": "2026-12-03T20:55:47.000Z",
+    "제목": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "주소": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+    "때": "2026-12-03T21:45:58.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-    "주소": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-    "때": "2026-12-03T20:49:14.000Z",
+    "제목": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
+    "주소": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+    "때": "2026-12-03T21:43:57.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
-    "주소": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-    "때": "2026-12-03T20:37:42.000Z",
+    "제목": "NSA and Big Tech sound alarm over AI threat to encryption",
+    "주소": "https://www.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-5063298",
+    "때": "2026-12-03T21:42:48.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Anthropic rises 8%, closing above $111.50 debut price",
+    "주소": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+    "때": "2026-12-03T21:40:08.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "How Warren Buffett&#x2019;s stock-selection strategy can live forever",
-    "주소": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
-    "때": "2026-12-03T20:36:00.000Z",
+    "제목": "Anthropic shares reach a new high as cybersecurity fears spike",
+    "주소": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
+    "때": "2026-12-03T21:39:00.000Z",
     "출처": "MarketWatch",
     "갈래": "미국"
    },
    {
-    "제목": "Jefferies names top steel stocks",
-    "주소": "https://www.investing.com/news/stock-market-news/jefferies-names-top-steel-stocks-5065347",
-    "때": "2026-12-03T20:32:32.000Z",
+    "제목": "After-Hours Movers: S, DOCU, PATH, VEEV, GWRE, IOT, ULTA",
+    "주소": "https://www.investing.com/news/stock-market-news/afterhours-movers-s-docu-path-veev-gwre-iot-ulta-432SI-5065558",
+    "때": "2026-12-03T21:38:01.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "Should you worry about AI cracking the encryption on your bank account? Here&#x2019;s what to know.",
-    "주소": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
-    "때": "2026-12-03T20:32:00.000Z",
-    "출처": "MarketWatch",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
-    "주소": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
-    "때": "2026-12-03T20:31:42.000Z",
+    "제목": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+    "주소": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+    "때": "2026-12-03T21:37:14.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "Brazil stocks lower at close of trade; Bovespa down 0.99%",
-    "주소": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-099-5065340",
-    "때": "2026-12-03T20:30:03.000Z",
+    "제목": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares",
+    "주소": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+    "때": "2026-12-03T21:34:56.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Micron&#x2019;s stock is now a &#x2018;buy&#x2019; &#x2014; and more of Goldman Sachs&#x2019;s new calls on the chip sector",
+    "주소": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+    "때": "2026-12-03T21:33:00.000Z",
+    "출처": "MarketWatch",
+    "갈래": "미국"
+   },
+   {
+    "제목": "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.20%",
+    "주소": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-020-5065530",
+    "때": "2026-12-03T21:31:02.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "More details emerge on AI encryption discoveries behind NSA warning",
-    "주소": "https://www.investing.com/news/stock-market-news/more-details-emerge-on-ai-encryption-discoveries-behind-nsa-warning-5065338",
-    "때": "2026-12-03T20:27:16.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Dollar General earnings analysis: questions answered and next catalysts",
-    "주소": "https://www.investing.com/news/stock-market-news/dollar-general-earnings-analysis-questions-answered-and-next-catalysts-93CH-5065337",
-    "때": "2026-12-03T20:26:16.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Kroger earnings analysis: questions answered and next catalysts",
-    "주소": "https://www.investing.com/news/stock-market-news/kroger-earnings-analysis-questions-answered-and-next-catalysts-93CH-5065336",
-    "때": "2026-12-03T20:26:06.000Z",
+    "제목": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.51%",
+    "주소": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-051-5065523",
+    "때": "2026-12-03T21:30:34.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    }
   ],
   "코인": [
+   {
+    "제목": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+    "주소": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+    "때": "2026-12-03T21:42:27.000Z",
+    "출처": "CoinDesk",
+    "갈래": "코인"
+   },
+   {
+    "제목": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+    "주소": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+    "때": "2026-12-03T21:16:02.000Z",
+    "출처": "Decrypt",
+    "갈래": "코인"
+   },
+   {
+    "제목": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+    "주소": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-03T21:09:19.000Z",
+    "출처": "Cointelegraph",
+    "갈래": "코인"
+   },
    {
     "제목": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
     "주소": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
@@ -418,27 +439,6 @@
     "주소": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
     "때": "2026-12-03T18:27:37.000Z",
     "출처": "CoinDesk",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
-    "주소": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "때": "2026-12-03T18:06:57.000Z",
-    "출처": "Cointelegraph",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
-    "주소": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
-    "때": "2026-12-03T18:04:54.000Z",
-    "출처": "Decrypt",
-    "갈래": "코인"
-   },
-   {
-    "제목": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
-    "주소": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
-    "때": "2026-12-03T17:56:30.000Z",
-    "출처": "The Block",
     "갈래": "코인"
    }
   ]
