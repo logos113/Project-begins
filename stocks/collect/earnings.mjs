@@ -128,16 +128,56 @@ export function 하루_파싱(html) {
   return 나온것;
 }
 
-async function 하루_가져오기(날짜) {
-  const 주소 = `${야후_캘린더}?day=${날짜}&size=${하루_최대}`;
+/*
+  진짜 까닭을 적어둡니다.
+
+  Node 의 fetch 는 연결이 안 되면 그냥 'fetch failed' 라고만 합니다.
+  실제 이유는 cause 안에 들어 있습니다. 그걸 안 꺼내면
+  '막혔는지, 주소가 틀렸는지, 인증서 문제인지' 를 알 수가 없습니다.
+*/
+function 까닭_캐내기(오류) {
+  const 조각 = [오류?.name, 오류?.message].filter(Boolean);
+  let 속 = 오류?.cause;
+  for (let i = 0; i < 3 && 속; i += 1) {
+    조각.push(속.code || 속.message || String(속));
+    속 = 속.cause;
+  }
+  return [...new Set(조각)].join(" ← ").slice(0, 160);
+}
+
+async function 한번_불러오기(주소) {
   const 답 = await fetch(주소, {
     headers: 머리말,
     signal: AbortSignal.timeout(25000),
     redirect: "follow",
   });
   if (!답.ok) throw new Error(`응답 ${답.status}`);
-  const html = await 답.text();
-  return { 목록: 하루_파싱(html), html };
+  return 답.text();
+}
+
+async function 하루_가져오기(날짜) {
+  /*
+    두 가지 주소를 차례로 시도합니다.
+
+    정찰할 때는 size 를 안 붙인 주소로 200 이 왔습니다.
+    지금 쓰는 주소에는 &size=100 이 붙어 있는데, 그것 때문에 막히는지
+    아니면 아예 닿지 않는지 가려내려고 둘 다 해봅니다.
+  */
+  const 주소들 = [
+    `${야후_캘린더}?day=${날짜}&size=${하루_최대}`,
+    `${야후_캘린더}?day=${날짜}`,
+  ];
+
+  const 까닭들 = [];
+  for (const 주소 of 주소들) {
+    try {
+      const html = await 한번_불러오기(주소);
+      return { 목록: 하루_파싱(html), html };
+    } catch (오류) {
+      까닭들.push(`${주소.includes("size") ? "size붙임" : "size없음"}: ${까닭_캐내기(오류)}`);
+    }
+  }
+  throw new Error(까닭들.join(" / "));
 }
 
 /*
@@ -169,7 +209,7 @@ export async function 실적일정_가져오기(오늘, 날수 = 가져올_날�
 
       for (const 하나 of 목록) 모은것.push({ ...하나, 날짜 });
     } catch (오류) {
-      실패한날.push({ 날짜, 까닭: String(오류.message).slice(0, 80) });
+      실패한날.push({ 날짜, 까닭: String(오류.message).slice(0, 220) });
     }
 
     // 남의 서버에 숨 돌릴 틈을 줍니다
