@@ -1,17 +1,20 @@
 {
  "날짜": "2026-12-04",
- "만든시각": "2026-12-04T00:33:30.014Z",
+ "만든시각": "2026-12-04T01:23:00.188Z",
  "시세": {
   "지수": [
    {
     "이름": "코스피",
     "갈래": "한국",
     "단위": "",
-    "종가": 5590.91,
-    "변동률": 4.53,
+    "종가": 5646.48,
+    "변동률": 5.56,
     "전날종가": 5348.86,
     "수상한가": false,
     "기준일": "2026-12-04",
+    "기준시각": "2026-12-04T01:02:50.000Z",
+    "장중인가": false,
+    "장상태": null,
     "출처": "Yahoo",
     "거래일수": 9
    },
@@ -19,11 +22,14 @@
     "이름": "코스닥",
     "갈래": "한국",
     "단위": "",
-    "종가": 751.32,
-    "변동률": 2.61,
+    "종가": 753.62,
+    "변동률": 2.93,
     "전날종가": 732.2,
     "수상한가": false,
     "기준일": "2026-12-04",
+    "기준시각": "2026-12-04T01:02:50.000Z",
+    "장중인가": false,
+    "장상태": null,
     "출처": "Yahoo",
     "거래일수": 9
    },
@@ -36,6 +42,9 @@
     "전날종가": 7401.26,
     "수상한가": false,
     "기준일": "2026-12-03",
+    "기준시각": "2026-12-03T21:39:21.000Z",
+    "장중인가": false,
+    "장상태": null,
     "출처": "Yahoo",
     "거래일수": 10
    },
@@ -48,6 +57,9 @@
     "전날종가": 24689.01,
     "수상한가": false,
     "기준일": "2026-12-03",
+    "기준시각": "2026-12-03T22:15:59.000Z",
+    "장중인가": false,
+    "장상태": null,
     "출처": "Yahoo",
     "거래일수": 10
    },
@@ -55,11 +67,14 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1315.48,
-    "변동률": -0.76,
+    "종가": 1314.93,
+    "변동률": -0.8,
     "전날종가": 1325.58,
     "수상한가": false,
     "기준일": "2026-12-04",
+    "기준시각": "2026-12-04T01:22:51.000Z",
+    "장중인가": false,
+    "장상태": null,
     "출처": "Yahoo",
     "거래일수": 10
    }
@@ -67,27 +82,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 53130,
-    "원화": 69885558,
-    "변동률": -10.18
+    "달러": 52932,
+    "원화": 69607921,
+    "변동률": -10.64
    },
    {
     "이름": "이더리움",
-    "달러": 1619.52,
-    "원화": 2130270,
-    "변동률": -2.15
+    "달러": 1607.03,
+    "원화": 2113321,
+    "변동률": -3.08
    },
    {
     "이름": "리플",
-    "달러": 0.860453,
-    "원화": 1131.82,
-    "변동률": -7.43
+    "달러": 0.861544,
+    "원화": 1132.97,
+    "변동률": -7.25
    },
    {
     "이름": "솔라나",
-    "달러": 69.24,
-    "원화": 91078,
-    "변동률": -2.13
+    "달러": 69.06,
+    "원화": 90821,
+    "변동률": -2.69
    }
   ],
   "못가져온것": []
@@ -827,91 +842,105 @@
  "뉴스": {
   "한국": [
    {
-    "제목": "토스증권, 연금저축 이벤트…3년간 '순입금액의 1%' 지급",
-    "주소": "https://www.yna.co.kr/view/AKR20261204037600008",
-    "때": "2026-12-04T00:23:29.000Z",
+    "제목": "산업장관, 수출 1조달러 이후 비전 '지속·상생·체감' 제시",
+    "주소": "https://www.yna.co.kr/view/AKR20261204057800003",
+    "때": "2026-12-04T01:14:41.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "엔비디아 \"핵심 인력 이탈을 막아라\"…주식 보상",
+    "주소": "https://www.yna.co.kr/view/AKR20261204053300009",
+    "때": "2026-12-04T01:13:10.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "내년 지식재산처 예산 7천84억원 확정…역대 최대 규모",
-    "주소": "https://www.yna.co.kr/view/AKR20261204039700063",
-    "때": "2026-12-04T00:22:54.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "양천구, 내년 노인일자리 참여자 3천847명 모집",
-    "주소": "https://www.yna.co.kr/view/AKR20261204039200004",
-    "때": "2026-12-04T00:21:00.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "[특징주] 양자컴퓨터주, 'AI發 암호체계 위협' 우려에 강세",
-    "주소": "https://www.yna.co.kr/view/AKR20261204038200008",
-    "때": "2026-12-04T00:17:15.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
-   },
-   {
-    "제목": "우리와, 인도네시아에 펫푸드 '이즈칸' 출시…동남아 공략",
-    "주소": "https://www.yna.co.kr/view/AKR20261204029200030",
-    "때": "2026-12-04T00:17:15.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "군산시-이엠엘, 800억원 새만금 투자협약…90명 고용",
-    "주소": "https://www.yna.co.kr/view/AKR20261204035700055",
-    "때": "2026-12-04T00:16:53.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "\"글로벌 낸드 3분기 매출 23% 증가, 역대 최고…삼성전자 1위\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261204037400003",
-    "때": "2026-12-04T00:16:39.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
-   },
-   {
-    "제목": "1844년 설립 명가의 75년 기념작…특별한 쉬라즈",
-    "주소": "https://www.hankyung.com/article/202612048821g",
-    "때": "2026-12-04T00:10:39.000Z",
-    "출처": "한국경제 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "“벌이 7500만원 되나요? 딱 평균입니다”…한국人 가구 소득 얼마나 되나",
-    "주소": "https://www.mk.co.kr/news/economy/12225901",
-    "때": "2026-12-04T00:09:56.000Z",
+    "제목": "[단독] KDB생명, 기업은행과 인수 단독협상…8번째 매각 시동",
+    "주소": "https://www.mk.co.kr/news/economy/12226001",
+    "때": "2026-12-04T01:12:31.000Z",
     "출처": "매일경제 경제",
     "갈래": "한국"
    },
    {
-    "제목": "클룩, 해외 한인 관광사업자 입점 확대…유럽 매출 167%↑",
-    "주소": "https://www.hankyung.com/article/202612048872g",
-    "때": "2026-12-04T00:07:48.000Z",
+    "제목": "대우건설, 측량부터 안전관리까지…AI 기반 혁신기술 선보여",
+    "주소": "https://www.yna.co.kr/view/AKR20261204056200003",
+    "때": "2026-12-04T01:10:07.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "[전남광주소식] 북구, 사회적경제 정책평가 우수상",
+    "주소": "https://www.yna.co.kr/view/AKR20261204055100054",
+    "때": "2026-12-04T01:08:12.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "하이닉스 140만원 찍고, 삼성전자 21만원 ‘조준’…반도체 투자심리 훈풍",
+    "주소": "https://www.mk.co.kr/news/stock/12225997",
+    "때": "2026-12-04T01:07:59.000Z",
+    "출처": "매일경제 증권",
+    "갈래": "한국"
+   },
+   {
+    "제목": "포천시, 소흘역세권 개발행위허가 제한 추진…'계획적 개발'",
+    "주소": "https://www.yna.co.kr/view/AKR20261204053100060",
+    "때": "2026-12-04T01:07:22.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "나우시스템즈 '제63회 무역의 날' 500만불 수출의 탑 수상",
+    "주소": "https://www.hankyung.com/article/202612049276i",
+    "때": "2026-12-04T01:06:39.000Z",
     "출처": "한국경제 경제",
     "갈래": "한국"
    },
    {
-    "제목": "하나증권 \"전기차 경쟁 강화방안, 내년 현대차·기아 주가에 긍정적\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261204032500008",
-    "때": "2026-12-04T00:06:43.000Z",
-    "출처": "연합뉴스 증시",
+    "제목": "[MK시그널] 라이프스탠스 헬스 그룹 매도신호 포착, 수익률 93.1% 달성",
+    "주소": "https://www.mk.co.kr/news/stock/12225995",
+    "때": "2026-12-04T01:05:01.000Z",
+    "출처": "매일경제 증권",
     "갈래": "한국"
    },
    {
-    "제목": "코스피, 7거래일째 오르며 5,600선 탈환 시도…코스닥은 보합",
-    "주소": "https://www.yna.co.kr/view/AKR20261204034500008",
-    "때": "2026-12-04T00:06:09.000Z",
-    "출처": "연합뉴스 증시",
+    "제목": "서울 성수동에 11층 규모 IT 업무시설…\"게임 개발업 유치\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261203160500004",
+    "때": "2026-12-04T01:00:08.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "정부, 삼성·SK 등 10대그룹과 'K-뉴딜' 간담회…운영 확대 요청",
+    "주소": "https://www.yna.co.kr/view/AKR20261203171900530",
+    "때": "2026-12-04T01:00:07.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "\"한국 수출경쟁력 1→8위로 하락…디지털 서비스 분야가 돌파구\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261204032300003",
+    "때": "2026-12-04T01:00:05.000Z",
+    "출처": "연합뉴스 경제",
     "갈래": "한국"
    }
   ],
   "미국": [
+   {
+    "제목": "Australian supermarket Woolworths misled consumers over discounts, court finds",
+    "주소": "https://www.investing.com/news/stock-market-news/australian-supermarket-woolworths-misled-consumers-over-discounts-court-finds-5065885",
+    "때": "2026-12-04T00:54:21.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+    "주소": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+    "때": "2026-12-04T00:38:44.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
    {
     "제목": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
     "주소": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
@@ -955,6 +984,13 @@
     "갈래": "미국"
    },
    {
+    "제목": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+    "주소": "https://www.cnbc.com/2026/12/03/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+    "때": "2026-12-04T00:07:12.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
     "제목": "Tesla, SpaceX yet to agree on mega merger",
     "주소": "https://www.investing.com/news/stock-market-news/tesla-shareholders-set-to-meet-as-spacex-merger-talks-loom-5065053",
     "때": "2026-12-04T00:06:58.000Z",
@@ -974,30 +1010,16 @@
     "때": "2026-12-03T23:47:56.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
-   },
-   {
-    "제목": "DoorDash-Instacart deal violates antitrust laws, lawmakers say- Reuters",
-    "주소": "https://www.investing.com/news/stock-market-news/doordashinstacart-deal-violates-antitrust-laws-lawmakers-say-reuters-5065814",
-    "때": "2026-12-03T23:31:17.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
-    "주소": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-    "때": "2026-12-03T23:23:00.000Z",
-    "출처": "MarketWatch",
-    "갈래": "미국"
-   },
-   {
-    "제목": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-    "주소": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "때": "2026-12-03T23:15:00.000Z",
-    "출처": "MarketWatch",
-    "갈래": "미국"
    }
   ],
   "코인": [
+   {
+    "제목": "Trump signs law making data centers pay their own grid costs",
+    "주소": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-04T00:37:19.000Z",
+    "출처": "Cointelegraph",
+    "갈래": "코인"
+   },
    {
     "제목": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
     "주소": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1073,13 +1095,6 @@
     "주소": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
     "때": "2026-12-03T20:36:28.000Z",
     "출처": "Decrypt",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
-    "주소": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
-    "때": "2026-12-03T20:25:42.000Z",
-    "출처": "The Block",
     "갈래": "코인"
    }
   ]
