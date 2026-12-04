@@ -73,7 +73,17 @@ function 글_다듬기(글) {
     .replace(/&#39;/g, "'")
     .replace(/&apos;/g, "'")
     .replace(/&nbsp;/g, " ")
-    .replace(/&#(\d+);/g, (_, 번호) => String.fromCharCode(Number(번호)))
+    /*
+      숫자로 적은 글자를 되돌립니다. 두 가지 모양이 있습니다.
+        &#39;   10진수
+        &#x2019;  16진수 (x 가 붙습니다)
+
+      처음에는 10진수만 풀었더니 영문 기사 제목에
+      "Nvidia&#x2019;s Jensen Huang" 처럼 그대로 나왔습니다.
+      영어권 매체는 작은따옴표를 16진수로 적는 일이 흔합니다.
+    */
+    .replace(/&#x([0-9a-f]+);/gi, (_, 열여섯 ) => String.fromCodePoint(parseInt(열여섯, 16)))
+    .replace(/&#(\d+);/g, (_, 번호) => String.fromCodePoint(Number(번호)))
     .replace(/&amp;/g, "&")                          // & 는 맨 마지막에 (안 그러면 &amp;lt; 가 깨집니다)
     .replace(/\s+/g, " ")
     .trim();
