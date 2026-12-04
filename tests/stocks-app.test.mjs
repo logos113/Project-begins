@@ -25,13 +25,25 @@ const 가짜브리핑 = {
   만든시각: 어제,
   시세: {
     지수: [
-      { 이름: "코스피", 종가: 5451.82, 변동률: -3.49, 단위: "", 출처: "Yahoo" },
-      { 이름: "S&P 500", 종가: 7688.62, 변동률: 1.58, 단위: "", 출처: "Yahoo" },
-      { 이름: "원/달러", 종가: 1341.08, 변동률: 0, 단위: "원", 출처: "Yahoo" },
-      // 변동률을 모르는 경우 (Stooq 로 가져왔을 때)
-      { 이름: "코스닥", 종가: 684.42, 변동률: null, 단위: "", 출처: "Stooq" },
+      // 장이 열려 있는 중 — 지금도 변하는 값입니다
+      { 이름: "코스피", 종가: 5451.82, 변동률: -3.49, 단위: "", 출처: "Yahoo",
+        기준일: "2026-11-05", 기준시각: "2026-11-05T00:33:00.000Z",
+        장중인가: true, 장상태: "REGULAR" },
+      // 장이 닫힌 뒤 — 굳은 종가입니다
+      { 이름: "S&P 500", 종가: 7688.62, 변동률: 1.58, 단위: "", 출처: "Yahoo",
+        기준일: "2026-11-04", 기준시각: "2026-11-04T21:00:00.000Z",
+        장중인가: false, 장상태: "CLOSED" },
+      { 이름: "원/달러", 종가: 1341.08, 변동률: 0, 단위: "원", 출처: "Yahoo",
+        기준일: "2026-11-05", 장중인가: false },
+      /*
+        Stooq 로 가져온 경우 — 변동률도, 언제 값인지도 모릅니다.
+        그럴 때 아무 말도 안 하면 사용자는 지금 값인 줄 압니다.
+      */
+      { 이름: "코스닥", 종가: 684.42, 변동률: null, 단위: "", 출처: "Stooq",
+        기준일: null, 기준시각: null, 장중인가: false },
       // 말이 안 되게 커서 감춘 경우
-      { 이름: "수상한지수", 종가: 100, 변동률: null, 수상한가: true, 단위: "", 출처: "Yahoo" },
+      { 이름: "수상한지수", 종가: 100, 변동률: null, 수상한가: true, 단위: "", 출처: "Yahoo",
+        기준일: "2026-11-05", 장중인가: false },
     ],
     코인: [{ 이름: "비트코인", 달러: 80673, 원화: 108000000, 변동률: 5.03 }],
     못가져온것: [{ 이름: "나스닥", 까닭: "시간 초과" }],
@@ -190,6 +202,90 @@ const 전광판시각 = await 쪽.locator("#whenTime").textContent();
 
 /* 못 가져온 것을 숨기면 왜 비었는지 알 수 없습니다 */
 검사("못 가져온 시세를 알려주는가",
+  (await 쪽.locator("#priceNote").textContent()).includes("나스닥"),
+  await 쪽.locator("#priceNote").textContent());
+
+/* ----- 이 숫자가 '언제 값인지' ----- */
+/*
+  ★ 실제로 겪은 일 때문에 넣은 검사입니다.
+
+     일꾼이 한국 장 개장 33분 뒤에 돌면서 그 순간 코스닥이 +2.61%
+     였습니다. 장이 흘러 하락했는데도 앱은 그 값을 계속 보여줬고,
+     화면에는 오늘 날짜만 크게 떠 있으니 "지금 오르고 있다" 로
+     읽혔습니다. 숫자가 틀린 게 아니라 '언제 값인지' 를 안 밝힌 것이
+     잘못이었습니다.
+*/
+/*
+  먼저 '모든 시세 칸에 붙어 있는가' 부터 봅니다.
+
+  이걸 앞에 안 두면, 표시가 통째로 빠졌을 때 검사가 '실패' 가 아니라
+  요소를 못 찾아 그냥 죽습니다. 죽으면 무엇이 잘못됐는지 메시지에
+  안 나옵니다. 실제로 그랬습니다.
+*/
+검사("시세마다 '언제 값인지' 가 붙어 있는가",
+  await 쪽.locator(".price .asof").count() === await 쪽.locator(".price").count(),
+  { 붙은것: await 쪽.locator(".price .asof").count(),
+    시세칸: await 쪽.locator(".price").count() });
+
+/*
+  ★ 언제 값인지 모를 때도 '모른다' 고 써야 합니다.
+     한때 빈칸으로 두었는데, 그러면 사용자는 그냥 지금 값인 줄 압니다.
+     모르는 것을 숨기는 쪽이 틀린 숫자를 보여주는 것만큼 나쁩니다.
+*/
+const 코스닥칸 = 쪽.locator(".price", { hasText: "코스닥" });
+검사("언제 값인지 모르면 '모른다' 고 쓰는가",
+  (await 코스닥칸.locator(".asof").textContent()).includes("모름"),
+  await 코스닥칸.locator(".asof").textContent());
+
+/*
+  ★ 장이 열려 있었는지 모를 때 '종가' 라고 단정하면 안 됩니다.
+     옛 자료에는 그 표시가 없는데, 실제로 9:33 장중 값을
+     '12/04 종가' 라고 적고 있었습니다.
+*/
+검사("장 상태를 모르면 '종가' 라고 단정하지 않는가", await 쪽.evaluate(() => {
+  // 앱 안의 함수를 직접 불러서 봅니다
+  const 모르는것 = { 이름: "옛자료", 종가: 100, 기준일: "2026-11-05" };   // 장중인가 없음
+  return typeof 시세_언제 === "function"
+    ? !시세_언제(모르는것).includes("종가") && 시세_언제(모르는것).includes("11/05")
+    : null;
+}));
+
+const 코스피칸 = 쪽.locator(".price", { hasText: "코스피" });
+검사("장중인 값에는 '장중' 이라고 쓰는가",
+  (await 코스피칸.locator(".asof").textContent()).includes("장중"),
+  await 코스피칸.locator(".asof").textContent());
+검사("장중인 값에는 몇 시 값인지도 쓰는가",
+  /\d{1,2}:\d{2}/.test(await 코스피칸.locator(".asof").textContent()),
+  await 코스피칸.locator(".asof").textContent());
+검사("장중인 값은 눈에 띄게 표시하는가",
+  (await 코스피칸.locator(".asof").getAttribute("class") || "").includes("live"),
+  await 코스피칸.locator(".asof").getAttribute("class"));
+
+const 에스앤피칸 = 쪽.locator(".price", { hasText: "S&P" });
+검사("장 마감된 값에는 '종가' 라고 쓰는가",
+  (await 에스앤피칸.locator(".asof").textContent()).includes("종가"),
+  await 에스앤피칸.locator(".asof").textContent());
+검사("장 마감된 값은 날짜를 밝히는가",
+  (await 에스앤피칸.locator(".asof").textContent()).includes("11/04"),
+  await 에스앤피칸.locator(".asof").textContent());
+검사("장 마감된 값에는 '장중' 표시가 없는가",
+  !(await 에스앤피칸.locator(".asof").getAttribute("class") || "").includes("live"),
+  await 에스앤피칸.locator(".asof").getAttribute("class"));
+
+/* 코인은 24시간 돌아갑니다. '종가' 라는 말이 성립하지 않습니다. */
+const 코인칸 = 쪽.locator(".price", { hasText: "비트코인" });
+검사("코인은 '24시간' 이라고 쓰는가",
+  (await 코인칸.locator(".asof").textContent()).includes("24시간"),
+  await 코인칸.locator(".asof").textContent());
+검사("코인에 '종가' 라고 쓰지 않는가",
+  !(await 코인칸.locator(".asof").textContent()).includes("종가"),
+  await 코인칸.locator(".asof").textContent());
+
+/* 장중인 것이 있으면 한 번 더 일러줘야 합니다 */
+검사("장중인 것이 있으면 따로 일러주는가",
+  (await 쪽.locator("#priceNote").textContent()).includes("장중"),
+  await 쪽.locator("#priceNote").textContent());
+검사("그러면서 못 가져온 것도 함께 알려주는가",
   (await 쪽.locator("#priceNote").textContent()).includes("나스닥"),
   await 쪽.locator("#priceNote").textContent());
 

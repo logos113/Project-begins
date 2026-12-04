@@ -193,6 +193,19 @@ main { max-width: 680px; margin: 0 auto; padding: 0 16px; }
 .move.flat { color: var(--flat); background: var(--bg); }
 .move.unknown { color: var(--text-mute); background: var(--bg); font-weight: 500; }
 
+/*
+  '언제 값인지'. 작게 쓰되 반드시 보이게 합니다.
+  이게 없어서 장중 값을 지금 값으로 오해하는 일이 있었습니다.
+*/
+.price .asof {
+  margin-top: 3px;
+  font-size: 11px;
+  color: var(--text-mute);
+  font-variant-numeric: tabular-nums;
+}
+/* 장중이면 계속 변하는 값이라는 뜻이라 조금 더 눈에 띄게 */
+.price .asof.live { color: var(--up); font-weight: 700; }
+
 .note { margin: 10px 0 0; font-size: 12.5px; color: var(--text-mute); }
 
 /* ---------- 일정 ---------- */

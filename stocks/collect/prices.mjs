@@ -70,6 +70,10 @@ async function stooq에서(심볼) {
     전날종가: null,
     수상한가: false,
     기준일: 칸[1] || null,
+    // Stooq 는 장이 열렸는지 알려주지 않습니다. 모르면 모른다고 둡니다.
+    기준시각: null,
+    장중인가: false,
+    장상태: null,
     출처: "Stooq",
   };
 }
@@ -167,12 +171,33 @@ async function yahoo에서(심볼) {
     변동률 = null;
   }
 
+  /*
+    '언제 값인지' 를 함께 담습니다.
+
+    이걸 안 담았다가 실제로 혼란이 생겼습니다 — 일꾼이 한국 장 개장
+    33분 뒤(9:33)에 돌면서 그 순간 코스닥이 +2.61% 였습니다. 장이
+    흘러 하락했는데도 앱은 9:33 값을 계속 보여줬고, 화면에는 오늘
+    날짜만 크게 떠 있으니 "지금 오르고 있다" 로 읽혔습니다.
+
+    marketState 는 야후가 알려주는 그 시장의 상태입니다.
+      REGULAR  장중        → 지금도 계속 변하는 값입니다
+      CLOSED   장 마감     → 종가로 굳은 값입니다
+      PRE/POST 장 전·장 후
+  */
+  const 장상태 = 알맹이.meta?.marketState || null;
+  const 잰시각 = 알맹이.meta?.regularMarketTime
+    ? new Date(알맹이.meta.regularMarketTime * 1000).toISOString()
+    : null;
+
   return {
     종가,
     변동률,
     전날종가: 직전,
     수상한가,
     기준일: 마지막.날,
+    기준시각: 잰시각,
+    장중인가: 장상태 === "REGULAR",
+    장상태,
     출처: "Yahoo",
     거래일수: 거래일.length,
   };
