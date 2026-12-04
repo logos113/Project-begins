@@ -80,7 +80,14 @@ jobs:
       # 내려받아 설치할 것이 없습니다. 이 저장소는 라이브러리를 쓰지 않습니다.
       # (RSS 읽기도 직접 짰습니다 — stocks/collect/rss.mjs)
       - name: 브리핑 만들기
-        run: node stocks/collect/build.mjs
+        # --max-http-header-size 를 올려서 실행합니다.
+        #
+        # 야후 실적 캘린더가 쿠키를 잔뜩 붙여 보내는데, 그 응답 헤더가
+        # Node 기본 한도(16KB)를 넘깁니다. 그러면 Node 가 받기를 거부하고
+        # 'fetch failed' 라고만 말합니다 — 차단된 것처럼 보이지만
+        # 실제 까닭은 UND_ERR_HEADERS_OVERFLOW 입니다.
+        # 알아내는 데 두 번 돌려야 했습니다(cause 를 캐내서야 보였습니다).
+        run: node --max-http-header-size=80000 stocks/collect/build.mjs
 
       - name: 바뀐 것이 있으면 올리기
         run: |

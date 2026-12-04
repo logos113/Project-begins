@@ -33,6 +33,22 @@
 
 const 야후_캘린더 = "https://finance.yahoo.com/calendar/earnings";
 
+/*
+  ⚠️ 이 파일을 쓰려면 Node 를 이렇게 띄워야 합니다.
+
+      node --max-http-header-size=80000 stocks/collect/build.mjs
+
+  야후가 쿠키를 잔뜩 붙여 보내는데, 그 응답 헤더가 Node 기본 한도
+  (16KB)를 넘깁니다. 그러면 Node 는 받기를 거부하면서 'fetch failed'
+  라고만 말합니다. 차단된 것처럼 보이지만 진짜 까닭은
+  UND_ERR_HEADERS_OVERFLOW 입니다.
+
+  cause 를 세 겹 따라가서야 보였습니다. 그냥 'fetch failed' 만 보고
+  '야후가 막았구나' 하고 접을 뻔했습니다.
+
+  (워크플로 .github/workflows/stocks-brief.yml 에 적어두었습니다)
+*/
+
 /* 우리가 누구인지 밝힙니다. 브라우저인 척 위장하지 않습니다. */
 const 머리말 = {
   "User-Agent": "Mozilla/5.0 (compatible; DrY-Archive-Brief/1.0; +https://logos113.github.io/Project-begins/)",
