@@ -1,14 +1,14 @@
 {
  "날짜": "2026-12-04",
- "만든시각": "2026-12-04T00:27:23.008Z",
+ "만든시각": "2026-12-04T00:33:30.014Z",
  "시세": {
   "지수": [
    {
     "이름": "코스피",
     "갈래": "한국",
     "단위": "",
-    "종가": 5605.92,
-    "변동률": 4.81,
+    "종가": 5590.91,
+    "변동률": 4.53,
     "전날종가": 5348.86,
     "수상한가": false,
     "기준일": "2026-12-04",
@@ -19,8 +19,8 @@
     "이름": "코스닥",
     "갈래": "한국",
     "단위": "",
-    "종가": 752.63,
-    "변동률": 2.79,
+    "종가": 751.32,
+    "변동률": 2.61,
     "전날종가": 732.2,
     "수상한가": false,
     "기준일": "2026-12-04",
@@ -55,8 +55,8 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1315.88,
-    "변동률": -0.73,
+    "종가": 1315.48,
+    "변동률": -0.76,
     "전날종가": 1325.58,
     "수상한가": false,
     "기준일": "2026-12-04",
@@ -67,27 +67,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 52957,
-    "원화": 69657284,
-    "변동률": -10.48
+    "달러": 53130,
+    "원화": 69885558,
+    "변동률": -10.18
    },
    {
     "이름": "이더리움",
-    "달러": 1617.73,
-    "원화": 2127879,
-    "변동률": -2.16
+    "달러": 1619.52,
+    "원화": 2130270,
+    "변동률": -2.15
    },
    {
     "이름": "리플",
-    "달러": 0.856072,
-    "원화": 1126.03,
-    "변동률": -7.9
+    "달러": 0.860453,
+    "원화": 1131.82,
+    "변동률": -7.43
    },
    {
     "이름": "솔라나",
-    "달러": 69.12,
-    "원화": 90914,
-    "변동률": -2.28
+    "달러": 69.24,
+    "원화": 91078,
+    "변동률": -2.13
    }
   ],
   "못가져온것": []
@@ -188,7 +188,7 @@
     "본날수": 10,
     "실패한날": [],
     "까닭": null,
-    "표본": null
+    "표본": "[때 못읽음] 표 없음"
    }
   ]
  },
@@ -308,12 +308,6 @@
    "날짜": "2026-12-07"
   },
   {
-   "심볼": "SGMO",
-   "이름": "-",
-   "때": "",
-   "날짜": "2026-12-07"
-  },
-  {
    "심볼": "LNAI",
    "이름": "Lunai Bioworks Inc",
    "때": "",
@@ -321,6 +315,12 @@
   },
   {
    "심볼": "RENB",
+   "이름": "-",
+   "때": "",
+   "날짜": "2026-12-07"
+  },
+  {
+   "심볼": "SGMO",
    "이름": "-",
    "때": "",
    "날짜": "2026-12-07"
@@ -827,6 +827,20 @@
  "뉴스": {
   "한국": [
    {
+    "제목": "토스증권, 연금저축 이벤트…3년간 '순입금액의 1%' 지급",
+    "주소": "https://www.yna.co.kr/view/AKR20261204037600008",
+    "때": "2026-12-04T00:23:29.000Z",
+    "출처": "연합뉴스 증시",
+    "갈래": "한국"
+   },
+   {
+    "제목": "내년 지식재산처 예산 7천84억원 확정…역대 최대 규모",
+    "주소": "https://www.yna.co.kr/view/AKR20261204039700063",
+    "때": "2026-12-04T00:22:54.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
     "제목": "양천구, 내년 노인일자리 참여자 3천847명 모집",
     "주소": "https://www.yna.co.kr/view/AKR20261204039200004",
     "때": "2026-12-04T00:21:00.000Z",
@@ -895,25 +909,11 @@
     "때": "2026-12-04T00:06:09.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
-   },
-   {
-    "제목": "김정남 신한은행장 내정자 “글로벌 디지털 리테일 추진…미진출국 지분투자”",
-    "주소": "https://www.mk.co.kr/news/economy/12225899",
-    "때": "2026-12-04T00:05:45.000Z",
-    "출처": "매일경제 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "[단독] JP모간 ‘박스피’ 시절 韓주식 비중 확대 주장…“비상장 주식 편입도 고려”",
-    "주소": "https://www.mk.co.kr/news/stock/12225898",
-    "때": "2026-12-04T00:04:15.000Z",
-    "출처": "매일경제 증권",
-    "갈래": "한국"
    }
   ],
   "미국": [
    {
-    "제목": "Nvidia&#x2019;s Jensen Huang is under fire and AI volatility is rising. Here&#x2019;s how exposed the S&P 500 really is.",
+    "제목": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
     "주소": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
     "때": "2026-12-04T00:17:00.000Z",
     "출처": "MarketWatch",
@@ -983,14 +983,14 @@
     "갈래": "미국"
    },
    {
-    "제목": "Tesla&#x2019;s annual meeting covers everything under the sun &#x2014; except what investors care about most",
+    "제목": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
     "주소": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
     "때": "2026-12-03T23:23:00.000Z",
     "출처": "MarketWatch",
     "갈래": "미국"
    },
    {
-    "제목": "&#x2018;It was 8 years of torture&#x2019;: My sister emptied my parents&#x2019; $1.8 million estate. She did it so easily.",
+    "제목": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
     "주소": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
     "때": "2026-12-03T23:15:00.000Z",
     "출처": "MarketWatch",
