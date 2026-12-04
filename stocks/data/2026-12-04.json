@@ -1,6 +1,6 @@
 {
  "날짜": "2026-12-04",
- "만든시각": "2026-12-04T10:38:36.237Z",
+ "만든시각": "2026-12-04T11:15:39.598Z",
  "시세": {
   "지수": [
    {
@@ -67,12 +67,12 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1322.12,
-    "변동률": -0.26,
+    "종가": 1321.6,
+    "변동률": -0.3,
     "전날종가": 1325.58,
     "수상한가": false,
     "기준일": "2026-12-04",
-    "기준시각": "2026-12-04T10:38:22.000Z",
+    "기준시각": "2026-12-04T11:15:21.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -82,27 +82,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 51392,
-    "원화": 67971381,
-    "변동률": -3.33
+    "달러": 51222,
+    "원화": 67726854,
+    "변동률": -3.11
    },
    {
     "이름": "이더리움",
-    "달러": 1574.13,
-    "원화": 2081950,
-    "변동률": 3.08
+    "달러": 1566.93,
+    "원화": 2071830,
+    "변동률": 3.05
    },
    {
     "이름": "리플",
-    "달러": 0.818542,
-    "원화": 1082.61,
-    "변동률": -7.26
+    "달러": 0.813613,
+    "원화": 1075.78,
+    "변동률": -7.08
    },
    {
     "이름": "솔라나",
-    "달러": 67.53,
-    "원화": 89310,
-    "변동률": 3.92
+    "달러": 66.97,
+    "원화": 88549,
+    "변동률": 4.22
    }
   ],
   "못가져온것": []
@@ -209,6 +209,12 @@
  },
  "실적일정": [
   {
+   "심볼": "KEN",
+   "이름": "Kenon Holdings Ltd.",
+   "때": "",
+   "날짜": "2026-12-04"
+  },
+  {
    "심볼": "DRVN",
    "이름": "Driven Brands Holdings Inc.",
    "때": "",
@@ -283,12 +289,6 @@
   {
    "심볼": "DRCT",
    "이름": "Direct Digital Holdings, Inc.",
-   "때": "",
-   "날짜": "2026-12-04"
-  },
-  {
-   "심볼": "KEN",
-   "이름": "Kenon Holdings Ltd.",
    "때": "",
    "날짜": "2026-12-04"
   },
@@ -389,12 +389,6 @@
    "날짜": "2026-12-07"
   },
   {
-   "심볼": "SGMO",
-   "이름": "-",
-   "때": "",
-   "날짜": "2026-12-07"
-  },
-  {
    "심볼": "RMETF",
    "이름": "Rackla Metals Inc.",
    "때": "",
@@ -468,6 +462,12 @@
   },
   {
    "심볼": "RENB",
+   "이름": "-",
+   "때": "",
+   "날짜": "2026-12-07"
+  },
+  {
+   "심볼": "SGMO",
    "이름": "-",
    "때": "",
    "날짜": "2026-12-07"
@@ -998,6 +998,48 @@
  "뉴스": {
   "한국": [
    {
+    "제목": "OECD \"올해 명목성장률 23.6%\"…45년만에 최고",
+    "주소": "https://www.hankyung.com/article/2026120406081",
+    "때": "2026-12-04T10:53:20.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "심상치 않은 비트코인…개당 7000만원도 붕괴됐다",
+    "주소": "https://www.hankyung.com/article/2026120407807",
+    "때": "2026-12-04T10:53:03.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "'즉시연금' 분쟁 마무리…생보사 370억 보상·300억 기금조성",
+    "주소": "https://www.yna.co.kr/view/AKR20261204169200002",
+    "때": "2026-12-04T10:41:03.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "F&F \"센트로이드서 테일러메이드 주식양도 통지…우선매수 검토\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261204168700030",
+    "때": "2026-12-04T10:40:10.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "쿠팡이츠, 한집배달비 할인 종료…지역별 890∼1천490원 적용",
+    "주소": "https://www.yna.co.kr/view/AKR20261204165300030",
+    "때": "2026-12-04T10:39:36.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "OECD, 韓성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+    "주소": "https://www.hankyung.com/article/2026120407437",
+    "때": "2026-12-04T10:12:36.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
     "제목": "[속보] OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
     "주소": "https://www.mk.co.kr/news/economy/12226491",
     "때": "2026-12-04T10:05:08.000Z",
@@ -1038,51 +1080,72 @@
     "때": "2026-12-04T09:19:10.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
-   },
-   {
-    "제목": "[표] 주간 코스닥 외국인 순매수도 상위종목",
-    "주소": "https://www.yna.co.kr/view/AKR20261204159900008",
-    "때": "2026-12-04T09:11:40.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
-   },
-   {
-    "제목": "[표] 주간 코스닥 기관 순매수도 상위종목",
-    "주소": "https://www.yna.co.kr/view/AKR20261204160000008",
-    "때": "2026-12-04T09:11:30.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
-   },
-   {
-    "제목": "[표] 주간 거래소 외국인 순매수도 상위종목",
-    "주소": "https://www.yna.co.kr/view/AKR20261204160100008",
-    "때": "2026-12-04T09:11:19.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
-   },
-   {
-    "제목": "[표] 주간 거래소 기관 순매수도 상위종목",
-    "주소": "https://www.yna.co.kr/view/AKR20261204160200008",
-    "때": "2026-12-04T09:11:06.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
-   },
-   {
-    "제목": "연말 쇼핑 시즌 시작…증권사들 \"쇼피파이·BGF리테일 주목\"",
-    "주소": "https://www.hankyung.com/article/202612040654i",
-    "때": "2026-12-04T09:06:57.000Z",
-    "출처": "한국경제 증권",
-    "갈래": "한국"
-   },
-   {
-    "제목": "\"이번엔 진짜 반등인 줄\"…삼전닉스 급락에 개미들 '멘붕' [분석+]",
-    "주소": "https://www.hankyung.com/article/2026120406586",
-    "때": "2026-12-04T09:03:41.000Z",
-    "출처": "한국경제 증권",
-    "갈래": "한국"
    }
   ],
   "미국": [
+   {
+    "제목": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+    "주소": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+    "때": "2026-12-04T11:03:42.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
+    "주소": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+    "때": "2026-12-04T11:01:29.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+    "주소": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+    "때": "2026-12-04T11:00:01.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Nasdaq futures drop as OpenAI report sparks fresh doubts over AI returns",
+    "주소": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
+    "때": "2026-12-04T10:52:53.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Why is AST SpaceMobile stock sliding today?",
+    "주소": "https://www.investing.com/news/stock-market-news/why-is-ast-spacemobile-stock-sliding-today-93CH-5066858",
+    "때": "2026-12-04T10:49:55.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Nvidia slips 3% amid renewed AI jitters, Huang testimony fallout",
+    "주소": "https://www.investing.com/news/stock-market-news/nvidia-slips-3-amid-renewed-ai-jitters-huang-testimony-fallout-5066837",
+    "때": "2026-12-04T10:44:45.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+    "주소": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493",
+    "때": "2026-12-04T10:42:40.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Why is Rivian Automotive stock gaining today?",
+    "주소": "https://www.investing.com/news/stock-market-news/why-is-rivian-automotive-stock-gaining-today-93CH-5066830",
+    "때": "2026-12-04T10:40:14.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Why is Vestis stock gaining today?",
+    "주소": "https://www.investing.com/news/stock-market-news/why-is-vestis-stock-gaining-today-93CH-5066826",
+    "때": "2026-12-04T10:39:49.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
    {
     "제목": "Why is NVIDIA stock sliding today?",
     "주소": "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5066810",
@@ -1103,72 +1166,44 @@
     "때": "2026-12-04T10:30:06.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
-   },
-   {
-    "제목": "Why is Broadcom stock sliding today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-sliding-today-93CH-5066787",
-    "때": "2026-12-04T10:29:36.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Why is Arm stock sliding today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-arm-stock-sliding-today-93CH-5066786",
-    "때": "2026-12-04T10:28:36.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Why is Intel stock sliding today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-intel-stock-sliding-today-93CH-5066771",
-    "때": "2026-12-04T10:26:15.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Why is BE Semiconductor Industries stock sliding today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-be-semiconductor-industries-stock-sliding-today-93CH-5066763",
-    "때": "2026-12-04T10:24:34.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "MSG Entertainment stock: holiday quarter priced in as Rockettes run hits record",
-    "주소": "https://www.investing.com/news/stock-market-news/msg-entertainment-stock-holiday-quarter-priced-in-as-rockettes-run-hits-record-93CH-5066761",
-    "때": "2026-12-04T10:23:19.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Why is ASM International stock sliding today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-asm-international-stock-sliding-today-93CH-5066752",
-    "때": "2026-12-04T10:20:46.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Exclusive-Chinese AI firms halt IPO plans after Shanghai party chief’s downfall, sources say",
-    "주소": "https://www.investing.com/news/stock-market-news/exclusivechinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-5066705",
-    "때": "2026-12-04T10:18:59.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Nasdaq futures drop 2.2% as OpenAI reportedly struggles to meet revenue targets: Live updates",
-    "주소": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-    "때": "2026-12-04T10:02:26.000Z",
-    "출처": "CNBC 주요뉴스",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Escaping mold, humidity and toxic metals: 6 celebrities talk about moving to save their health",
-    "주소": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
-    "때": "2026-12-04T09:58:00.000Z",
-    "출처": "MarketWatch",
-    "갈래": "미국"
    }
   ],
   "코인": [
+   {
+    "제목": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+    "주소": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+    "때": "2026-12-04T11:01:10.000Z",
+    "출처": "CoinDesk",
+    "갈래": "코인"
+   },
+   {
+    "제목": "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
+    "주소": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+    "때": "2026-12-04T11:00:12.000Z",
+    "출처": "CoinDesk",
+    "갈래": "코인"
+   },
+   {
+    "제목": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+    "주소": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-04T10:54:21.000Z",
+    "출처": "Cointelegraph",
+    "갈래": "코인"
+   },
+   {
+    "제목": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
+    "주소": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
+    "때": "2026-12-04T10:52:21.000Z",
+    "출처": "The Block",
+    "갈래": "코인"
+   },
+   {
+    "제목": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+    "주소": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+    "때": "2026-12-04T10:45:01.000Z",
+    "출처": "CoinDesk",
+    "갈래": "코인"
+   },
    {
     "제목": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
     "주소": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
@@ -1216,41 +1251,6 @@
     "주소": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "때": "2026-12-04T07:17:55.000Z",
     "출처": "Cointelegraph",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-    "주소": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-    "때": "2026-12-04T06:48:07.000Z",
-    "출처": "CoinDesk",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-    "주소": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-    "때": "2026-12-04T06:05:43.000Z",
-    "출처": "CoinDesk",
-    "갈래": "코인"
-   },
-   {
-    "제목": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
-    "주소": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
-    "때": "2026-12-04T06:00:00.000Z",
-    "출처": "The Block",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Here’s what happened in crypto today",
-    "주소": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "때": "2026-12-04T06:00:00.000Z",
-    "출처": "Cointelegraph",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-    "주소": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-    "때": "2026-12-04T04:53:55.000Z",
-    "출처": "CoinDesk",
     "갈래": "코인"
    }
   ]
