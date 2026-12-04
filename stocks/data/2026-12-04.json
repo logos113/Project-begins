@@ -1,14 +1,14 @@
 {
  "날짜": "2026-12-04",
- "만든시각": "2026-12-04T00:24:43.435Z",
+ "만든시각": "2026-12-04T00:26:17.268Z",
  "시세": {
   "지수": [
    {
     "이름": "코스피",
     "갈래": "한국",
     "단위": "",
-    "종가": 5583.26,
-    "변동률": 4.38,
+    "종가": 5588.59,
+    "변동률": 4.48,
     "전날종가": 5348.86,
     "수상한가": false,
     "기준일": "2026-12-04",
@@ -19,8 +19,8 @@
     "이름": "코스닥",
     "갈래": "한국",
     "단위": "",
-    "종가": 757.03,
-    "변동률": 3.39,
+    "종가": 752.63,
+    "변동률": 2.79,
     "전날종가": 732.2,
     "수상한가": false,
     "기준일": "2026-12-04",
@@ -67,27 +67,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 52909,
-    "원화": 69647478,
-    "변동률": -10.52
+    "달러": 52916,
+    "원화": 69655421,
+    "변동률": -10.51
    },
    {
     "이름": "이더리움",
-    "달러": 1617.22,
-    "원화": 2128831,
-    "변동률": -2.13
+    "달러": 1617.56,
+    "원화": 2129283,
+    "변동률": -2.1
    },
    {
     "이름": "리플",
-    "달러": 0.853618,
-    "원화": 1123.66,
-    "변동률": -8.08
+    "달러": 0.856022,
+    "원화": 1126.83,
+    "변동률": -7.85
    },
    {
     "이름": "솔라나",
-    "달러": 69.09,
-    "원화": 90951,
-    "변동률": -2.25
+    "달러": 69.12,
+    "원화": 90989,
+    "변동률": -2.23
    }
   ],
   "못가져온것": []
@@ -189,43 +189,43 @@
     "실패한날": [
      {
       "날짜": "2026-12-04",
-      "까닭": "fetch failed"
+      "까닭": "size붙임: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW / size없음: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW"
      },
      {
       "날짜": "2026-12-05",
-      "까닭": "fetch failed"
+      "까닭": "size붙임: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW / size없음: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW"
      },
      {
       "날짜": "2026-12-06",
-      "까닭": "fetch failed"
+      "까닭": "size붙임: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW / size없음: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW"
      },
      {
       "날짜": "2026-12-07",
-      "까닭": "fetch failed"
+      "까닭": "size붙임: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW / size없음: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW"
      },
      {
       "날짜": "2026-12-08",
-      "까닭": "fetch failed"
+      "까닭": "size붙임: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW / size없음: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW"
      },
      {
       "날짜": "2026-12-09",
-      "까닭": "fetch failed"
+      "까닭": "size붙임: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW / size없음: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW"
      },
      {
       "날짜": "2026-12-10",
-      "까닭": "fetch failed"
+      "까닭": "size붙임: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW / size없음: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW"
      },
      {
       "날짜": "2026-12-11",
-      "까닭": "fetch failed"
+      "까닭": "size붙임: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW / size없음: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW"
      },
      {
       "날짜": "2026-12-12",
-      "까닭": "fetch failed"
+      "까닭": "size붙임: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW / size없음: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW"
      },
      {
       "날짜": "2026-12-13",
-      "까닭": "fetch failed"
+      "까닭": "size붙임: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW / size없음: TypeError ← fetch failed ← UND_ERR_HEADERS_OVERFLOW"
      }
     ],
     "까닭": "야후에 닿지 못했습니다",
@@ -236,6 +236,13 @@
  "실적일정": [],
  "뉴스": {
   "한국": [
+   {
+    "제목": "양천구, 내년 노인일자리 참여자 3천847명 모집",
+    "주소": "https://www.yna.co.kr/view/AKR20261204039200004",
+    "때": "2026-12-04T00:21:00.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
    {
     "제목": "[특징주] 양자컴퓨터주, 'AI發 암호체계 위협' 우려에 강세",
     "주소": "https://www.yna.co.kr/view/AKR20261204038200008",
@@ -311,13 +318,6 @@
     "주소": "https://www.mk.co.kr/news/stock/12225898",
     "때": "2026-12-04T00:04:15.000Z",
     "출처": "매일경제 증권",
-    "갈래": "한국"
-   },
-   {
-    "제목": "하나증권 \"美 2년만에 최대 은행파산, 아파트대출 부실이 원인\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261204031600008",
-    "때": "2026-12-04T00:02:49.000Z",
-    "출처": "연합뉴스 증시",
     "갈래": "한국"
    }
   ],
