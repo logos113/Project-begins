@@ -37,6 +37,8 @@ const 관심_고치는칸   = 그곳("watchEdit");
 const 관심_넣는폼     = 그곳("watchForm");
 const 관심_입력칸     = 그곳("watchInput");
 const 관심_칩들       = 그곳("watchChips");
+const 관심_일정상자   = 그곳("watchSchedBox");
+const 관심_일정자리   = 그곳("watchSched");
 const 관심_뉴스자리   = 그곳("watchNews");
 const 관심_없음       = 그곳("watchEmpty");
 
@@ -362,6 +364,81 @@ function 뉴스_그리기() {
 
   일꾼은 어떤 종목을 보는지 모릅니다. 고르는 일은 여기서 합니다.
 */
+/*
+  관심 종목 하나를 '이 종목을 가리키는 모든 이름' 으로 펼칩니다.
+
+  '엔비디아' 하나만 등록해도 NVDA·NVIDIA 로 된 기사와 실적 일정이
+  함께 걸리도록 하려는 것입니다. 대응표(tickers.js)가 그 일을 합니다.
+  표에 없는 종목이면 넣은 글자 그대로 하나만 씁니다 — 뉴스는 그래도 걸립니다.
+*/
+function 별명들(종목) {
+  // tickers.js 를 못 읽었더라도 앱이 멈추면 안 됩니다
+  return typeof 종목_별명들 === "function" ? 종목_별명들(종목) : [종목];
+}
+
+function 미국티커(종목) {
+  return typeof 미국_티커 === "function" ? 미국_티커(종목) : null;
+}
+
+/*
+  등록한 종목의 실적 발표 일정을 고릅니다.
+
+  일꾼은 '그날 실적 발표하는 기업 전체' 를 올려둘 뿐, 누구 것인지 모릅니다.
+  고르는 일은 여기서 합니다 — 그래야 관심 종목이 밖으로 안 나갑니다.
+*/
+function 내종목_실적_고르기(종목들) {
+  const 전체 = 브리핑?.실적일정 || [];
+  if (전체.length === 0) return [];
+
+  const 걸린것 = [];
+  for (const 종목 of 종목들) {
+    const 티커 = 미국티커(종목);
+    const 이름들 = 별명들(종목).map((ㅇ) => ㅇ.toLowerCase());
+
+    for (const ㅅ of 전체) {
+      const 심볼맞나 = 티커 && ㅅ.심볼 === 티커;
+      /*
+        이름으로도 맞춰봅니다. 야후의 회사 이름은 'NVIDIA Corporation' 처럼
+        꼬리가 붙어 있어서, 등록한 이름이 그 안에 들어 있으면 같은 곳으로 봅니다.
+        다만 너무 짧은 글자(두 자 이하)는 아무 데나 걸리므로 심볼로만 봅니다.
+      */
+      const 이름맞나 = !!ㅅ.이름 && 이름들.some((ㅇ) =>
+        ㅇ.length >= 3 && ㅅ.이름.toLowerCase().includes(ㅇ));
+
+      if (심볼맞나 || 이름맞나) {
+        걸린것.push({ ...ㅅ, 내가넣은이름: 종목 });
+        break;   // 같은 종목이 여러 날 나와도 가장 가까운 날 하나만
+      }
+    }
+  }
+
+  걸린것.sort((ㄱ, ㄴ) => (ㄱ.날짜 < ㄴ.날짜 ? -1 : ㄱ.날짜 > ㄴ.날짜 ? 1 : 0));
+  return 걸린것;
+}
+
+/* 실적 일정 한 줄 */
+function 실적_한줄(ㅅ, 오늘글자) {
+  const 줄 = document.createElement("li");
+
+  const 남은날 = Math.round(
+    (new Date(`${ㅅ.날짜}T12:00:00Z`) - new Date(`${오늘글자}T12:00:00Z`)) / 86400000);
+  const 언제 = 남은날 === 0 ? "오늘" : 남은날 === 1 ? "내일"
+    : `${ㅅ.날짜.slice(5).replace("-", "/")}`;
+  줄.append(만들기("span", `when-chip${남은날 === 0 ? " today" : ""}`, 언제));
+
+  const 속 = 만들기("span", "what");
+  const 제목 = 만들기("strong", null, `${ㅅ.내가넣은이름} 실적 발표`);
+  속.append(제목);
+  if (ㅅ.때) 제목.append(만들기("span", "bell", ㅅ.때));
+
+  const 밑줄 = [ㅅ.심볼, ㅅ.이름].filter(Boolean).join(" · ");
+  if (밑줄) 속.append(만들기("span", "why", 밑줄));
+  줄.append(속);
+
+  줄.append(만들기("span", "tag 실적", "실적"));
+  return 줄;
+}
+
 function 관심_그리기() {
   const 종목들 = 관심종목_읽기();
 
@@ -381,6 +458,8 @@ function 관심_그리기() {
   }
 
   관심_뉴스자리.replaceChildren();
+  관심_일정자리.replaceChildren();
+  관심_일정상자.hidden = true;
 
   if (종목들.length === 0) {
     관심_없음.textContent = 관심_첫안내;   // 덮어썼던 것을 되돌립니다
@@ -388,16 +467,42 @@ function 관심_그리기() {
     return;
   }
 
+  /* --- 등록한 종목의 실적 발표일 (미국 기업만) --- */
+  const 내실적 = 내종목_실적_고르기(종목들);
+  if (내실적.length) {
+    for (const ㅅ of 내실적) 관심_일정자리.append(실적_한줄(ㅅ, 브리핑?.날짜 || ""));
+    관심_일정상자.hidden = false;
+  }
+
   const 모든기사 = Object.values(브리핑?.뉴스 || {}).flat();
+
+  /*
+    종목마다 '그 종목을 가리키는 모든 이름' 을 미리 펼쳐둡니다.
+    '엔비디아' 로 등록해도 'NVIDIA' 가 든 영문 기사가 걸리게 하려는 것입니다.
+
+    두 글자 이하는 뺍니다 — 'V'(비자) 같은 것으로 거르면
+    아무 기사나 다 걸립니다.
+  */
+  const 찾을말들 = 종목들.map((종목) => ({
+    보여줄이름: 종목,
+    말들: 별명들(종목).map((ㅇ) => ㅇ.toLowerCase()).filter((ㅇ) => ㅇ.length >= 3),
+  }));
+
   const 걸린것 = [];
   for (const 기사 of 모든기사) {
     const 제목 = (기사.제목 || "").toLowerCase();
-    const 맞은이름 = 종목들.find((ㅈ) => 제목.includes(ㅈ.toLowerCase()));
-    if (맞은이름) 걸린것.push({ 기사, 맞은이름 });
+    const 맞은것 = 찾을말들.find((ㅈ) => ㅈ.말들.some((ㅁ) => 제목.includes(ㅁ)));
+    if (맞은것) 걸린것.push({ 기사, 맞은이름: 맞은것.보여줄이름 });
   }
 
   if (걸린것.length === 0) {
-    관심_없음.textContent = `등록한 종목(${종목들.join(", ")}) 이야기는 오늘 뉴스에 없습니다.`;
+    /*
+      실적 일정이라도 찾았으면 '아무것도 없다' 고 하면 안 됩니다.
+      그때는 뉴스만 없다고 말합니다.
+    */
+    관심_없음.textContent = 내실적.length
+      ? `오늘 뉴스에는 ${종목들.join(", ")} 이야기가 없습니다.`
+      : `등록한 종목(${종목들.join(", ")}) 이야기는 오늘 뉴스에 없습니다.`;
     관심_없음.hidden = false;
     return;
   }

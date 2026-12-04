@@ -244,6 +244,19 @@ main { max-width: 680px; margin: 0 auto; padding: 0 16px; }
 .tag.코인 { background: var(--coin); }
 .tag.휴장 { background: var(--holiday); }
 .tag.기타 { background: var(--text-mute); }
+.tag.실적 { background: var(--accent); }
+
+/* 장 전/장 후 — 실적은 언제 발표하느냐가 날짜만큼 중요합니다 */
+.sched .bell {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--accent-bg);
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+}
 
 /* ---------- 뉴스 ---------- */
 .tabs { display: flex; gap: 6px; margin-bottom: 10px; }

@@ -72,6 +72,16 @@ const 가짜브리핑 = {
         때: 어제, 출처: "CoinDesk", 갈래: "코인" },
     ],
   },
+  /*
+    미국 기업 실적 발표 명단.
+    일꾼은 '그날 발표하는 기업 전체' 를 올려둘 뿐, 누구 것인지 모릅니다.
+    고르는 일은 앱이 합니다.
+  */
+  실적일정: [
+    { 날짜: "2026-11-06", 심볼: "NVDA", 이름: "NVIDIA Corporation", 때: "장 후" },
+    { 날짜: "2026-11-09", 심볼: "AAPL", 이름: "Apple Inc.", 때: "장 전" },
+    { 날짜: "2026-11-10", 심볼: "ZZZZ", 이름: "Nobody Cares Inc", 때: "" },
+  ],
   출처상태: [
     { 이름: "연합뉴스 경제", 성공: true, 개수: 120, 까닭: null },
     { 이름: "이데일리 증권", 성공: false, 개수: 0, 까닭: "fetch failed" },
@@ -122,9 +132,30 @@ await 쪽.waitForTimeout(400);
    ========================================================== */
 검사("불러오는 중 안내가 사라지는가", await 쪽.locator("#loading").isHidden());
 검사("못 불러왔다는 경고가 안 뜨는가", await 쪽.locator("#trouble").isHidden());
-검사("날짜가 보이는가",
-  (await 쪽.locator("#when").textContent()).includes("2026-11-05"),
-  await 쪽.locator("#when").textContent());
+/* ----- 전광판 (맨 위 기준 날짜·시각) ----- */
+/*
+  이 화면에서 가장 중요한 정보입니다. 아침 브리핑인데 어제 것을 보고
+  있으면 아무 소용이 없습니다. 날짜·요일·시각이 모두 보여야 합니다.
+*/
+const 전광판날짜 = await 쪽.locator("#whenDate").textContent();
+검사("전광판에 연·월·일이 보이는가",
+  /2026년\s*11월\s*5일/.test(전광판날짜), 전광판날짜);
+검사("전광판에 요일이 보이는가", /\(?목\)?/.test(전광판날짜), 전광판날짜);
+
+const 전광판시각 = await 쪽.locator("#whenTime").textContent();
+검사("전광판에 몇 시 자료인지 보이는가",
+  /\d{1,2}:\d{2}/.test(전광판시각) && 전광판시각.includes("기준"), 전광판시각);
+검사("전광판에 얼마나 지났는지 보이는가",
+  /(방금|분 전|시간 전|일 전)/.test(전광판시각), 전광판시각);
+
+/*
+  ★ 날짜가 두 번 나오면 안 됩니다.
+     한때 "2026-11-05 · 11월 5일 오전 4:18 기준" 처럼 같은 날짜를
+     두 번 적고 있었습니다.
+*/
+검사("전광판에 날짜가 두 번 나오지 않는가",
+  !/\d{4}-\d{2}-\d{2}/.test(전광판날짜 + 전광판시각),
+  [전광판날짜, 전광판시각]);
 
 /* ==========================================================
    2) 시세
@@ -278,6 +309,74 @@ await 쪽.waitForTimeout(400);
   await 쪽.locator("#watchChips li").allTextContents());
 
 /* ==========================================================
+   5-2) 내 종목 실적 발표 일정
+   ------------------------------------------------------------
+   일꾼은 '그날 실적 발표하는 기업 전체' 를 올려둘 뿐입니다.
+   그중에서 내 관심 종목만 골라내는 것이 앱의 일입니다.
+   그래야 관심 종목이 저장소 밖으로 안 나갑니다.
+   ========================================================== */
+await 쪽.evaluate(() => localStorage.setItem("아침브리핑.관심종목", JSON.stringify(["엔비디아"])));
+await 쪽.reload({ waitUntil: "networkidle" });
+await 쪽.waitForTimeout(400);
+
+검사("한글로 넣어도 실적 일정이 걸리는가",
+  await 쪽.locator("#watchSchedBox").isVisible(),
+  await 쪽.locator("#watchSched").textContent());
+검사("내가 넣은 이름 그대로 보여주는가",
+  (await 쪽.locator("#watchSched").textContent()).includes("엔비디아 실적 발표"),
+  await 쪽.locator("#watchSched").textContent());
+검사("티커와 회사 이름도 함께 보여주는가",
+  (await 쪽.locator("#watchSched").textContent()).includes("NVDA"),
+  await 쪽.locator("#watchSched").textContent());
+검사("장 전·장 후를 알려주는가",
+  (await 쪽.locator("#watchSched .bell").textContent()).includes("장 후"),
+  await 쪽.locator("#watchSched .bell").textContent());
+
+/* ★ 등록하지 않은 종목이 끼어들면 안 됩니다 */
+검사("등록 안 한 종목은 안 나오는가",
+  !(await 쪽.locator("#watchSched").textContent()).includes("Nobody Cares"),
+  await 쪽.locator("#watchSched").textContent());
+검사("등록 안 한 애플도 안 나오는가",
+  !(await 쪽.locator("#watchSched").textContent()).includes("AAPL"),
+  await 쪽.locator("#watchSched").textContent());
+
+/* 티커로 넣어도 걸려야 합니다 */
+await 쪽.evaluate(() => localStorage.setItem("아침브리핑.관심종목", JSON.stringify(["AAPL"])));
+await 쪽.reload({ waitUntil: "networkidle" });
+await 쪽.waitForTimeout(400);
+검사("티커로 넣어도 실적 일정이 걸리는가",
+  (await 쪽.locator("#watchSched").textContent()).includes("Apple"),
+  await 쪽.locator("#watchSched").textContent());
+
+/* 대응표에 없는 종목은 실적 일정이 없어야 하고, 그래도 앱은 멀쩡해야 합니다 */
+await 쪽.evaluate(() => localStorage.setItem("아침브리핑.관심종목", JSON.stringify(["듣보잡회사"])));
+await 쪽.reload({ waitUntil: "networkidle" });
+await 쪽.waitForTimeout(400);
+검사("대응표에 없는 종목은 실적 칸이 안 뜨는가",
+  await 쪽.locator("#watchSchedBox").isHidden());
+검사("그래도 안내는 제대로 나오는가",
+  (await 쪽.locator("#watchEmpty").textContent()).includes("없습니다"),
+  await 쪽.locator("#watchEmpty").textContent());
+
+/*
+  ★ 실적만 있고 뉴스가 없을 때 '아무것도 없다' 고 하면 안 됩니다.
+     한때 실적을 찾아놓고도 "등록한 종목 이야기는 없습니다" 라고 했습니다.
+*/
+await 쪽.evaluate(() => localStorage.setItem("아침브리핑.관심종목", JSON.stringify(["엔비디아"])));
+await 쪽.reload({ waitUntil: "networkidle" });
+await 쪽.waitForTimeout(400);
+const 안내글 = await 쪽.locator("#watchEmpty").textContent();
+const 안내보이나 = await 쪽.locator("#watchEmpty").isVisible();
+검사("실적은 찾았는데 뉴스가 없으면 '뉴스만 없다' 고 하는가",
+  !안내보이나 || 안내글.includes("오늘 뉴스에는"),
+  { 안내보이나, 안내글 });
+
+/* 되돌려 놓습니다 (뒤에 오는 검사들이 영향받지 않게) */
+await 쪽.evaluate(() => localStorage.setItem("아침브리핑.관심종목", JSON.stringify(["삼성전자"])));
+await 쪽.reload({ waitUntil: "networkidle" });
+await 쪽.waitForTimeout(400);
+
+/* ==========================================================
    6) 안전 — 남의 글을 그대로 믿지 않는가
    ------------------------------------------------------------
    뉴스 제목은 남의 사이트에서 온 글입니다. 거기 <script> 가 섞여 있어도
@@ -356,6 +455,39 @@ for (const [이름, 폭, 높이] of [["좁은 휴대폰", 360, 740], ["휴대폰
 검사("투자 판단은 본인 몫이라고 일러두는가",
   (await 쪽.locator(".caution").textContent()).includes("조언이 아니"),
   await 쪽.locator(".caution").textContent());
+
+/* ==========================================================
+   10) 오래된 자료를 모르고 보지 않게
+   ------------------------------------------------------------
+   일꾼은 하루 두 번 돕니다. 12시간이 넘었다는 것은 한 번 건너뛰었다는
+   뜻입니다. 조용히 두면 어제 숫자를 오늘 것으로 알고 보게 됩니다.
+   ========================================================== */
+const 묵은쪽 = await 브라우저.newPage({ viewport: { width: 390, height: 844 } });
+await 묵은쪽.route("**/data/latest.json*", (길) => 길.fulfill({
+  status: 200,
+  contentType: "application/json",
+  body: JSON.stringify({
+    ...가짜브리핑,
+    만든시각: new Date(Date.now() - 20 * 60 * 60 * 1000).toISOString(),   // 20시간 전
+  }),
+}));
+await 묵은쪽.goto("http://localhost:8811/", { waitUntil: "networkidle" });
+await 묵은쪽.waitForTimeout(400);
+검사("자료가 오래되면 그렇다고 알려주는가",
+  (await 묵은쪽.locator("#whenTime").textContent()).includes("아직 안 올라왔"),
+  await 묵은쪽.locator("#whenTime").textContent());
+검사("오래된 자료는 눈에 띄게 표시하는가",
+  (await 묵은쪽.locator("#whenTime").getAttribute("class") || "").includes("stale"),
+  await 묵은쪽.locator("#whenTime").getAttribute("class"));
+await 묵은쪽.close();
+
+/* 방금 만든 자료에는 그 경고가 없어야 합니다 */
+검사("새 자료에는 오래됐다는 말이 없는가",
+  !(await 쪽.locator("#whenTime").textContent()).includes("아직 안 올라왔"),
+  await 쪽.locator("#whenTime").textContent());
+검사("새 자료에는 눈에 띄는 표시가 없는가",
+  !(await 쪽.locator("#whenTime").getAttribute("class") || "").includes("stale"),
+  await 쪽.locator("#whenTime").getAttribute("class"));
 
 검사("화면 내내 자바스크립트 오류가 없는가", 오류들.length === 0, 오류들.slice(0, 3));
 

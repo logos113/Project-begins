@@ -32,7 +32,7 @@
   ※ 이 파일의 글자가 한 자라도 달라지면 브라우저가 '새 버전'으로 알아채고
      설치를 시작합니다. 그래서 숫자를 올리는 것만으로 갱신이 시작됩니다.
 */
-const 보관함_이름 = "stocks-v1";
+const 보관함_이름 = "stocks-v2";
 
 /*
   미리 받아 둘 파일 목록입니다. 이것만 있으면 인터넷 없이도 앱이 돌아갑니다.
@@ -47,6 +47,7 @@ const 미리받을것 = [
   "./index.html",
   "./style.css",
   "./app.js",
+  "./tickers.js",
   "./manifest.json",
   "./icons/favicon-32.png",
   "./icons/apple-touch-icon-152.png",
