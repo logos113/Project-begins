@@ -1,6 +1,6 @@
 {
  "날짜": "2026-12-05",
- "만든시각": "2026-12-05T02:53:42.972Z",
+ "만든시각": "2026-12-05T03:48:53.367Z",
  "시세": {
   "지수": [
    {
@@ -57,7 +57,7 @@
     "전날종가": 24773.02,
     "수상한가": false,
     "기준일": "2026-12-04",
-    "기준시각": "2026-12-04T22:16:00.000Z",
+    "기준시각": "2026-12-04T22:15:59.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -67,42 +67,42 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1316.39,
-    "변동률": -0.69,
-    "전날종가": 1325.58,
+    "종가": 1322.7,
+    "변동률": 0.48,
+    "전날종가": 1316.39,
     "수상한가": false,
-    "기준일": "2026-12-04",
-    "기준시각": "2026-12-04T22:29:29.000Z",
+    "기준일": "2026-12-05",
+    "기준시각": "2026-12-05T03:30:37.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
-    "거래일수": 10
+    "거래일수": 11
    }
   ],
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 43670,
-    "원화": 57514552,
-    "변동률": -15.74
+    "달러": 44176,
+    "원화": 58181987,
+    "변동률": -15.45
    },
    {
     "이름": "이더리움",
-    "달러": 1373.09,
-    "원화": 1808418,
-    "변동률": -13.54
+    "달러": 1394.05,
+    "원화": 1836025,
+    "변동률": -12.55
    },
    {
     "이름": "리플",
-    "달러": 0.7162,
-    "원화": 943.26,
-    "변동률": -15.62
+    "달러": 0.722302,
+    "원화": 951.3,
+    "변동률": -15.53
    },
    {
     "이름": "솔라나",
-    "달러": 55.64,
-    "원화": 73281,
-    "변동률": -18.13
+    "달러": 56.66,
+    "원화": 74629,
+    "변동률": -17.24
    }
   ],
   "못가져온것": []
@@ -1006,6 +1006,13 @@
     "갈래": "한국"
    },
    {
+    "제목": "\"35살은 왜 지원 안 해줘요\"…청년 혜택에 분통 터진 이유 [김익환의 부처 핸즈업]",
+    "주소": "https://www.hankyung.com/article/202612051169i",
+    "때": "2026-12-05T02:14:53.000Z",
+    "출처": "한국경제 증권",
+    "갈래": "한국"
+   },
+   {
     "제목": "노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"",
     "주소": "https://www.yna.co.kr/view/AKR20261205028900530",
     "때": "2026-12-05T02:11:05.000Z",
@@ -1067,28 +1074,35 @@
     "때": "2026-12-05T01:00:03.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
-   },
-   {
-    "제목": "\"골프장 갈 때마다 15만원씩 냈는데\"…캐디피 시장 '술렁' [프라이스&]",
-    "주소": "https://www.hankyung.com/article/202612023066i",
-    "때": "2026-12-05T01:00:02.000Z",
-    "출처": "한국경제 경제",
-    "갈래": "한국"
    }
   ],
   "미국": [
+   {
+    "제목": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+    "주소": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+    "때": "2026-12-05T03:07:00.000Z",
+    "출처": "MarketWatch",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
+    "주소": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539",
+    "때": "2026-12-05T03:06:22.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
+    "주소": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+    "때": "2026-12-05T03:02:33.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
    {
     "제목": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
     "주소": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
     "때": "2026-12-05T02:42:19.000Z",
     "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Huang transcript shows Nvidia CEO unaware of key company details: Live updates",
-    "주소": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
-    "때": "2026-12-05T02:34:50.000Z",
-    "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
@@ -1134,23 +1148,9 @@
     "갈래": "미국"
    },
    {
-    "제목": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
-    "주소": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-    "때": "2026-12-05T01:27:00.000Z",
-    "출처": "MarketWatch",
-    "갈래": "미국"
-   },
-   {
     "제목": "China-linked hackers used AI to breach US agencies, NYT reports",
     "주소": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
     "때": "2026-12-05T01:13:12.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
-    "주소": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539",
-    "때": "2026-12-05T01:12:45.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
