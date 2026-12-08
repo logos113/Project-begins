@@ -1,6 +1,6 @@
 {
  "날짜": "2026-12-08",
- "만든시각": "2026-12-08T07:05:53.607Z",
+ "만든시각": "2026-12-08T07:52:17.113Z",
  "시세": {
   "지수": [
    {
@@ -67,12 +67,12 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1320.81,
-    "변동률": 0.37,
+    "종가": 1321.13,
+    "변동률": 0.4,
     "전날종가": 1315.91,
     "수상한가": false,
     "기준일": "2026-12-08",
-    "기준시각": "2026-12-08T07:05:43.000Z",
+    "기준시각": "2026-12-08T07:51:59.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -82,27 +82,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 47619,
-    "원화": 62913647,
-    "변동률": -1.31
+    "달러": 47587,
+    "원화": 62915190,
+    "변동률": -0.57
    },
    {
     "이름": "이더리움",
-    "달러": 1451.26,
-    "원화": 1917405,
-    "변동률": -2.95
+    "달러": 1441.19,
+    "원화": 1905404,
+    "변동률": -3.16
    },
    {
     "이름": "리플",
-    "달러": 0.794737,
-    "원화": 1050,
-    "변동률": -0.01
+    "달러": 0.792772,
+    "원화": 1048.13,
+    "변동률": 0.43
    },
    {
     "이름": "솔라나",
-    "달러": 59.84,
-    "원화": 79057,
-    "변동률": -3.46
+    "달러": 59.66,
+    "원화": 78879,
+    "변동률": -3.27
    }
   ],
   "못가져온것": []
@@ -1136,177 +1136,191 @@
  "뉴스": {
   "한국": [
    {
-    "제목": "정부, 대미투자 1호에 76억달러 추가 송금 검토…총 100억달러",
-    "주소": "https://www.yna.co.kr/view/AKR20261208140600002",
-    "때": "2026-12-08T07:00:00.000Z",
+    "제목": "회계법인 매출 6.2조에도 본업은 역성장...저연차 회계사 비중 30% 붕괴",
+    "주소": "https://www.mk.co.kr/news/stock/12228993",
+    "때": "2026-12-08T07:48:36.000Z",
+    "출처": "매일경제 증권",
+    "갈래": "한국"
+   },
+   {
+    "제목": "창원시, 웅동1지구 휴양문화시설부지에 파크골프장 조성 추진",
+    "주소": "https://www.yna.co.kr/view/AKR20261208154400052",
+    "때": "2026-12-08T07:47:30.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "[특징주] 삼전 0.8%, 하이닉스 2.9% 강세…3거래일만 상승 마감(종합)",
-    "주소": "https://www.yna.co.kr/view/AKR20261208046251008",
-    "때": "2026-12-08T06:58:09.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
-   },
-   {
-    "제목": "제인스트리트, 코어위브에 약 4조원 증권투자",
-    "주소": "https://www.yna.co.kr/view/AKR20261208140100009",
-    "때": "2026-12-08T06:55:26.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
-   },
-   {
-    "제목": "의정부시, 아이파크현대산업개발과 공동주택 건설 상생 협약",
-    "주소": "https://www.yna.co.kr/view/AKR20261208140000060",
-    "때": "2026-12-08T06:55:17.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "뿌리기업 10곳 중 4곳 영업익 감소…‘에너지 비용 부담 완화’ 호소",
-    "주소": "https://www.mk.co.kr/news/economy/12228919",
-    "때": "2026-12-08T06:51:12.000Z",
+    "제목": "[속보] 국세청, ‘세무냥이’ 세무사 합격 취소 결정…추가 합격자는 없어",
+    "주소": "https://www.mk.co.kr/news/economy/12228987",
+    "때": "2026-12-08T07:42:57.000Z",
     "출처": "매일경제 경제",
     "갈래": "한국"
    },
    {
-    "제목": "'나스닥 23시간 거래' 첫날…주요 증권사 3곳 거래대금 18%↑",
-    "주소": "https://www.yna.co.kr/view/AKR20261208127100008",
-    "때": "2026-12-08T06:50:28.000Z",
+    "제목": "국세청, '세무냥이' 세무사 합격 취소 결정…추가 합격자는 없어",
+    "주소": "https://www.yna.co.kr/view/AKR20261208152551002",
+    "때": "2026-12-08T07:42:51.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "국고채 금리 일제히 하락…3년물 연 3.682%",
+    "주소": "https://www.yna.co.kr/view/AKR20261208153100008",
+    "때": "2026-12-08T07:40:20.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "[특징주] 코오롱티슈진, 무릎 치료제 임상 실패 소식에 하한가(종합)",
-    "주소": "https://www.yna.co.kr/view/AKR20261208067351008",
-    "때": "2026-12-08T06:46:36.000Z",
+    "제목": "'조명 장치' 칼선, 코넥스 상장 신청",
+    "주소": "https://www.yna.co.kr/view/AKR20261208151200008",
+    "때": "2026-12-08T07:37:07.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "[표] 코스닥 외국인 순매수도 상위종목(8일)",
-    "주소": "https://www.yna.co.kr/view/AKR20261208138700008",
-    "때": "2026-12-08T06:46:02.000Z",
+    "제목": "거래소, 단일가 매매 대상 저유동성 종목 14개 예비 선정",
+    "주소": "https://www.yna.co.kr/view/AKR20261208149600008",
+    "때": "2026-12-08T07:36:24.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
-    "주소": "https://www.mk.co.kr/news/it/12228910",
-    "때": "2026-12-08T06:45:45.000Z",
+    "제목": "라미드그룹, 웅진 렉스필드CC 품는다",
+    "주소": "https://www.mk.co.kr/news/stock/12228976",
+    "때": "2026-12-08T07:34:21.000Z",
     "출처": "매일경제 증권",
     "갈래": "한국"
    },
    {
-    "제목": "[표] 코스닥 기관 순매수도 상위종목(8일)",
-    "주소": "https://www.yna.co.kr/view/AKR20261208138600008",
-    "때": "2026-12-08T06:45:45.000Z",
+    "제목": "[표] 코스피 지수선물·옵션 시세표(8일)-3",
+    "주소": "https://www.yna.co.kr/view/AKR20261208150200008",
+    "때": "2026-12-08T07:32:15.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "[표] 거래소 기관 순매수도 상위종목(8일)",
-    "주소": "https://www.yna.co.kr/view/AKR20261208138500008",
-    "때": "2026-12-08T06:45:29.000Z",
+    "제목": "[표] 코스피 지수선물·옵션 시세표(8일)-2",
+    "주소": "https://www.yna.co.kr/view/AKR20261208150100008",
+    "때": "2026-12-08T07:32:02.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "제이알리츠 주주연대, 추가 이사 후보에 ‘구조조정 전문가’ 하정수 전 유암코 부사장 추천",
-    "주소": "https://www.mk.co.kr/news/stock/12228908",
-    "때": "2026-12-08T06:45:20.000Z",
-    "출처": "매일경제 증권",
+    "제목": "해남군·광주본부세관·수협, 지역제조산업 보호 '맞손'",
+    "주소": "https://www.yna.co.kr/view/AKR20261208149200054",
+    "때": "2026-12-08T07:31:40.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "[표] 코스피 지수선물·옵션 시세표(8일)-1",
+    "주소": "https://www.yna.co.kr/view/AKR20261208150000008",
+    "때": "2026-12-08T07:31:35.000Z",
+    "출처": "연합뉴스 증시",
     "갈래": "한국"
    }
   ],
   "미국": [
    {
-    "제목": "Nvidia lawyer says Megaspeed raised no ’red flags’ during customer review",
-    "주소": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
-    "때": "2026-12-08T06:54:20.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "New York Times sues Musk’s SpaceXSI for copyright infringement over AI training",
-    "주소": "https://www.investing.com/news/stock-market-news/new-york-times-sues-musksspacexsi-for-copyright-infringement-over-ai-training-5072553",
-    "때": "2026-12-08T06:48:32.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Stock futures rise after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
-    "주소": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-    "때": "2026-12-08T06:48:30.000Z",
+    "제목": "Nvidia investor sues board for damage caused by rehiring Huang",
+    "주소": "https://www.cnbc.com/2026/12/08/nvidia-investor-sues-board-rehiring-huang.html",
+    "때": "2026-12-08T07:32:39.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "Swiss Prime Site expects disposal gains of over CHF 60 mln in 2026",
-    "주소": "https://www.investing.com/news/stock-market-news/swiss-prime-site-expects-disposal-gains-of-over-chf-60-mln-in-2026-93CH-5072630",
-    "때": "2026-12-08T06:32:41.000Z",
+    "제목": "Australia’s Northern Star rebuffs Gold Fields’ sweetened $25.9 billion takeover bid",
+    "주소": "https://www.investing.com/news/stock-market-news/australias-northern-star-rejects-revised-259-billion-gold-fields-takeover-bid-5071945",
+    "때": "2026-12-08T07:24:21.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-    "주소": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-    "때": "2026-12-08T06:31:53.000Z",
+    "제목": "Pakistan launches first overseas rupee bond with 12.5% coupon",
+    "주소": "https://www.investing.com/news/stock-market-news/pakistan-launches-first-overseas-rupee-bond-with-125-coupon-93CH-5072685",
+    "때": "2026-12-08T07:21:11.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Can Stellantis revive its fallen ’crown jewel’ Maserati?",
+    "주소": "https://www.investing.com/news/stock-market-news/can-stellantis-revive-its-fallen-crown-jewel-maserati-5072662",
+    "때": "2026-12-08T07:18:25.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Treasury yields little changed ahead of Fed’s December meeting",
+    "주소": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+    "때": "2026-12-08T07:17:47.000Z",
     "출처": "CNBC 주요뉴스",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report",
-    "주소": "https://www.investing.com/news/stock-market-news/nvidia-unlikely-to-ship-rtx-pro-5500-to-china-as-chip-smuggling-shifts-to-europe--report-93CH-5072614",
-    "때": "2026-12-08T06:29:58.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Galenica cuts 2026 sales growth outlook on ERP migration, keeps EBIT forecast",
-    "주소": "https://www.investing.com/news/stock-market-news/galenica-cuts-2026-sales-growth-outlook-on-erp-migration-keeps-ebit-forecast-5072613",
-    "때": "2026-12-08T06:27:43.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "U.S. in talks with Glencore, First Quantum on Alabama copper smelter- FT",
-    "주소": "https://www.investing.com/news/stock-market-news/us-in-talks-with-glencore-first-quantum-on-alabama-copper-smelter-ft-93CH-5072562",
-    "때": "2026-12-08T06:07:26.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.35%",
-    "주소": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-035-5072549",
-    "때": "2026-12-08T06:00:04.000Z",
-    "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
     "제목": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
     "주소": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
-    "때": "2026-12-08T06:00:01.000Z",
+    "때": "2026-12-08T07:14:13.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "M&S to lift non-executive directors’ pay over 40% to £120,000 - report",
-    "주소": "https://www.investing.com/news/stock-market-news/ms-to-lift-nonexecutive-directors-pay-over-40-to-120000--report-93CH-5072546",
-    "때": "2026-12-08T05:56:15.000Z",
+    "제목": "Deutsche Bank names five European aerospace, defence stocks to buy for 2027",
+    "주소": "https://www.investing.com/news/stock-market-news/deutsche-bank-names-five-european-aerospace-defence-stocks-to-buy-for-2027-5072668",
+    "때": "2026-12-08T07:12:20.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "Why is Metro Performance Glass stock climbing today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-metro-performance-glass-stock-climbing-today-93CH-5072544",
-    "때": "2026-12-08T05:52:27.000Z",
+    "제목": "NYT sues SpaceXSI over Grok, seeks billions for alleged copyright infringement",
+    "주소": "https://www.investing.com/news/stock-market-news/nyt-sues-spacexsi-over-grok-seeks-billions-for-alleged-copyright-infringement-5072658",
+    "때": "2026-12-08T07:05:41.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "China car sales drop 10.7% in November on weak domestic demand",
+    "주소": "https://www.investing.com/news/stock-market-news/china-car-sales-drop-107-in-november-on-weak-domestic-demand-93CH-5072657",
+    "때": "2026-12-08T07:04:44.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "These AI-picked healthcare plays are now up +64% and +26%",
+    "주소": "https://www.investing.com/news/stock-market-news/these-aipicked-healthcare-plays-are-now-up-64-and-26-5071987",
+    "때": "2026-12-08T07:03:37.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Ferrari CEO says car sales still below cap set to preserve exclusivity",
+    "주소": "https://www.investing.com/news/stock-market-news/ferrari-ceo-says-car-sales-still-below-cap-set-to-preserve-exclusivity-5072649",
+    "때": "2026-12-08T07:00:22.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Japan stocks higher at close of trade; Nikkei 225 up 0.67%",
+    "주소": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-067-5072644",
+    "때": "2026-12-08T07:00:04.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    }
   ],
   "코인": [
+   {
+    "제목": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+    "주소": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-08T07:43:49.000Z",
+    "출처": "Cointelegraph",
+    "갈래": "코인"
+   },
+   {
+    "제목": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+    "주소": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+    "때": "2026-12-08T07:38:25.000Z",
+    "출처": "The Block",
+    "갈래": "코인"
+   },
    {
     "제목": "Here’s what happened in crypto today",
     "주소": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1375,20 +1389,6 @@
     "주소": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "때": "2026-12-07T22:18:21.000Z",
     "출처": "Cointelegraph",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
-    "주소": "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "때": "2026-12-07T22:05:31.000Z",
-    "출처": "Cointelegraph",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
-    "주소": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
-    "때": "2026-12-07T21:36:04.000Z",
-    "출처": "Decrypt",
     "갈래": "코인"
    }
   ]
