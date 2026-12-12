@@ -1,6 +1,6 @@
 {
  "날짜": "2026-12-12",
- "만든시각": "2026-12-12T11:02:11.891Z",
+ "만든시각": "2026-12-12T11:58:28.236Z",
  "시세": {
   "지수": [
    {
@@ -82,27 +82,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 47686,
-    "원화": 63198171,
-    "변동률": 1.9
+    "달러": 47695,
+    "원화": 63210196,
+    "변동률": 1.78
    },
    {
     "이름": "이더리움",
-    "달러": 1462.61,
-    "원화": 1938418,
-    "변동률": 0.18
+    "달러": 1463.78,
+    "원화": 1939958,
+    "변동률": 0.37
    },
    {
     "이름": "리플",
-    "달러": 0.780978,
-    "원화": 1035.04,
-    "변동률": 0.19
+    "달러": 0.781168,
+    "원화": 1035.29,
+    "변동률": 0.14
    },
    {
     "이름": "솔라나",
-    "달러": 57.94,
-    "원화": 76794,
-    "변동률": 1.15
+    "달러": 58.06,
+    "원화": 76948,
+    "변동률": 1.2
    }
   ],
   "못가져온것": []
@@ -323,6 +323,12 @@
    "날짜": "2026-12-14"
   },
   {
+   "심볼": "SGMO",
+   "이름": "-",
+   "때": "",
+   "날짜": "2026-12-14"
+  },
+  {
    "심볼": "HYFT",
    "이름": "MindWalk Holdings Corp.",
    "때": "",
@@ -420,12 +426,6 @@
   },
   {
    "심볼": "IPA",
-   "이름": "-",
-   "때": "",
-   "날짜": "2026-12-14"
-  },
-  {
-   "심볼": "SGMO",
    "이름": "-",
    "때": "",
    "날짜": "2026-12-14"
@@ -812,6 +812,34 @@
  "뉴스": {
   "한국": [
    {
+    "제목": "“싸구려 중국산 부품으로 미국 위협”…美 무역대표부 이번엔 韓 자동차 저격, 왜?",
+    "주소": "https://www.mk.co.kr/news/economy/12232713",
+    "때": "2026-12-12T11:33:54.000Z",
+    "출처": "매일경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "\"이 노래 아직도 기억나요\"…옛날 광고 다시 틀었더니 '대박' [류은혁의 유통기한]",
+    "주소": "https://www.hankyung.com/article/202612115395i",
+    "때": "2026-12-12T11:00:05.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "너도나도 심더니 '헐값' 됐는데… 과일 가격 오르는 이유 [프라이스&]",
+    "주소": "https://www.hankyung.com/article/202612125740i",
+    "때": "2026-12-12T11:00:02.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "불황에 더 잘 팔렸다…코스트코 '깜짝 실적'에도 웃지 못하는 이유",
+    "주소": "https://www.hankyung.com/article/2026121259397",
+    "때": "2026-12-12T10:55:46.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
     "제목": "컵라면이 3900원인데 20만개 팔렸다…성시경 두번째 승부수",
     "주소": "https://www.hankyung.com/article/2026121259157",
     "때": "2026-12-12T10:20:59.000Z",
@@ -866,37 +894,44 @@
     "때": "2026-12-12T06:00:04.000Z",
     "출처": "한국경제 증권",
     "갈래": "한국"
-   },
-   {
-    "제목": "주담대 한도로 좁아진 상급지 선택지, 이주비 승계로 넓힌다",
-    "주소": "https://www.hankyung.com/article/202612099656i",
-    "때": "2026-12-12T06:00:02.000Z",
-    "출처": "한국경제 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "“육휴 중인데 보험료 다 냈다고요?”…놓치기 쉬운 할인 혜택",
-    "주소": "https://www.mk.co.kr/news/economy/12232624",
-    "때": "2026-12-12T05:42:26.000Z",
-    "출처": "매일경제 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "\"이게 된다고?\" 열일 영상 찍었을 뿐인데…4년차 알바의 '기적' [김소연의 얼굴전략]",
-    "주소": "https://www.hankyung.com/article/202612114294g",
-    "때": "2026-12-12T04:00:04.000Z",
-    "출처": "한국경제 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "무역전쟁이 기업의 미래를 빼앗는 방식 [경제학 산책]",
-    "주소": "https://www.hankyung.com/article/202612099722i",
-    "때": "2026-12-12T04:00:03.000Z",
-    "출처": "한국경제 경제",
-    "갈래": "한국"
    }
   ],
   "미국": [
+   {
+    "제목": "Anthropic’s first major investor calls for pause on training new AI models - FT",
+    "주소": "https://www.investing.com/news/stock-market-news/anthropics-first-major-investor-calls-for-pause-on-training-new-ai-models--ft-5083485",
+    "때": "2026-12-12T11:53:22.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "China summons GM, other US automakers over connected-vehicle security bill",
+    "주소": "https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill-5083484",
+    "때": "2026-12-12T11:36:18.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "A pro-business mayor is shaking up France’s presidential race",
+    "주소": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+    "때": "2026-12-12T11:17:34.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+    "주소": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+    "때": "2026-12-12T11:05:01.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers",
+    "주소": "https://www.investing.com/news/stock-market-news/european-stocks-risk-lagging-us-equities-in-2027-as-ai-trade-recovers-5083459",
+    "때": "2026-12-12T11:04:03.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
    {
     "제목": "Exclusive-Alice ’Boss Huang’ ran a Megaspeed-linked Chinese firm for months after her official departure. It didn’t end well",
     "주소": "https://www.investing.com/news/stock-market-news/exclusivealice-boss-huang-ran-amegaspeedlinked-chinese-firm-for-months-after-her-official-departure-it-didnt-end-well-5083419",
@@ -943,41 +978,6 @@
     "제목": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
     "주소": "https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html",
     "때": "2026-12-12T08:13:03.000Z",
-    "출처": "CNBC 주요뉴스",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
-    "주소": "https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle-5083341",
-    "때": "2026-12-12T07:06:07.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "US prosecutors seek life sentence for Mangione over health insurance executive killing",
-    "주소": "https://www.investing.com/news/stock-market-news/us-prosecutors-seek-life-sentence-for-mangione-over-health-insurance-executive-killing-5083314",
-    "때": "2026-12-12T06:30:21.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan",
-    "주소": "https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5083298",
-    "때": "2026-12-12T06:12:19.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "A pro-business mayor is shaking up France’s presidential race",
-    "주소": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
-    "때": "2026-12-12T06:00:01.000Z",
-    "출처": "CNBC 주요뉴스",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Europe is betting on homegrown energy startups to power its AI ambitions",
-    "주소": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-    "때": "2026-12-12T06:00:01.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    }
