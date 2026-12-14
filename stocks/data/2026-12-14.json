@@ -1,6 +1,6 @@
 {
  "날짜": "2026-12-14",
- "만든시각": "2026-12-14T09:29:44.916Z",
+ "만든시각": "2026-12-14T10:13:04.633Z",
  "시세": {
   "지수": [
    {
@@ -67,12 +67,12 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1326.38,
-    "변동률": 0.04,
+    "종가": 1326.88,
+    "변동률": 0.07,
     "전날종가": 1325.91,
     "수상한가": false,
     "기준일": "2026-12-14",
-    "기준시각": "2026-12-14T09:29:33.000Z",
+    "기준시각": "2026-12-14T10:12:54.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -82,27 +82,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 46901,
-    "원화": 62235751,
-    "변동률": -2.82
+    "달러": 46911,
+    "원화": 62253185,
+    "변동률": -2.23
    },
    {
     "이름": "이더리움",
-    "달러": 1464.78,
-    "원화": 1943711,
-    "변동률": -1.51
+    "달러": 1460.33,
+    "원화": 1937943,
+    "변동률": -1.46
    },
    {
     "이름": "리플",
-    "달러": 0.77615,
-    "원화": 1029.92,
-    "변동률": -1.4
+    "달러": 0.777829,
+    "원화": 1032.23,
+    "변동률": -0.77
    },
    {
     "이름": "솔라나",
-    "달러": 57.24,
-    "원화": 75958,
-    "변동률": -1.25
+    "달러": 57.39,
+    "원화": 76159,
+    "변동률": -0.86
    }
   ],
   "못가져온것": []
@@ -323,12 +323,6 @@
    "날짜": "2026-12-14"
   },
   {
-   "심볼": "SGMO",
-   "이름": "-",
-   "때": "",
-   "날짜": "2026-12-14"
-  },
-  {
    "심볼": "HYFT",
    "이름": "MindWalk Holdings Corp.",
    "때": "",
@@ -437,12 +431,6 @@
    "날짜": "2026-12-14"
   },
   {
-   "심볼": "TGSTF",
-   "이름": "Tungsten Eagle Development Corp.",
-   "때": "",
-   "날짜": "2026-12-14"
-  },
-  {
    "심볼": "CEAD",
    "이름": "-",
    "때": "",
@@ -451,6 +439,18 @@
   {
    "심볼": "IPA",
    "이름": "-",
+   "때": "",
+   "날짜": "2026-12-14"
+  },
+  {
+   "심볼": "SGMO",
+   "이름": "-",
+   "때": "",
+   "날짜": "2026-12-14"
+  },
+  {
+   "심볼": "TGSTF",
+   "이름": "Tungsten Eagle Development Corp.",
    "때": "",
    "날짜": "2026-12-14"
   },
@@ -872,6 +872,55 @@
  "뉴스": {
   "한국": [
    {
+    "제목": "기업銀 '한총 한책' 동참…육군 수도군단에 책 5000권 기증",
+    "주소": "https://www.hankyung.com/article/2026121493021",
+    "때": "2026-12-14T09:33:10.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "연봉 1억이라 좋아했는데…통장에 찍히는 월급 봤더니",
+    "주소": "https://www.hankyung.com/article/2026121493481",
+    "때": "2026-12-14T09:29:23.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "재건축 수주전 실종에…공정위, 건설사 '담합' 현장조사",
+    "주소": "https://www.hankyung.com/article/2026121493431",
+    "때": "2026-12-14T09:27:23.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "달러보험 판매 급증…엔화예금도 사상 최대",
+    "주소": "https://www.hankyung.com/article/2026121492381",
+    "때": "2026-12-14T09:21:43.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "대출받은 신혼부부 10쌍 중 3쌍, 3억 이상 빌려…빚 부담 '눈덩이'",
+    "주소": "https://www.hankyung.com/article/2026121492341",
+    "때": "2026-12-14T09:21:09.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "우리금융 생산적·포용금융, 올 목표 1.5배…37조원 공급",
+    "주소": "https://www.hankyung.com/article/2026121492371",
+    "때": "2026-12-14T09:20:33.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "[단독] \"내 월급 어떻게 굴리지?\"…투자 고민하는 청년들",
+    "주소": "https://www.hankyung.com/article/2026121492361",
+    "때": "2026-12-14T09:20:10.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
     "제목": "“국내 생산 금 350㎏ 첫 매입”…한은, 13년만에 실물 금 매입",
     "주소": "https://www.mk.co.kr/news/economy/12233962",
     "때": "2026-12-14T09:18:56.000Z",
@@ -879,165 +928,116 @@
     "갈래": "한국"
    },
    {
-    "제목": "GC녹십자 계열사 대표, 직원들에 폭언 논란…\"사실관계 확인중\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261214163000017",
-    "때": "2026-12-14T09:11:05.000Z",
-    "출처": "연합뉴스 경제",
+    "제목": "보험 설명서 첫 장에는 '요약표'",
+    "주소": "https://www.hankyung.com/article/2026121492391",
+    "때": "2026-12-14T09:18:32.000Z",
+    "출처": "한국경제 경제",
     "갈래": "한국"
    },
    {
-    "제목": "한은, 국내 생산 금 350㎏ 첫 매입…13년만에 실물 금 매입",
-    "주소": "https://www.yna.co.kr/view/AKR20261214158900002",
-    "때": "2026-12-14T09:10:08.000Z",
-    "출처": "연합뉴스 증시",
+    "제목": "걸음분석 신발, 일기 쓰는 팔찌…패션이 된 '웨어러블 AI 기기'",
+    "주소": "https://www.hankyung.com/article/2026121492751",
+    "때": "2026-12-14T09:17:37.000Z",
+    "출처": "한국경제 경제",
     "갈래": "한국"
    },
    {
-    "제목": "ETF '대규모 물갈이' 예고 [한경 프리미엄9 TODAY]",
-    "주소": "https://www.hankyung.com/article/2026121493591",
-    "때": "2026-12-14T09:02:51.000Z",
-    "출처": "한국경제 증권",
+    "제목": "현대그린푸드, 케어푸드 공략…고령친화 우수식품 31종 확보",
+    "주소": "https://www.hankyung.com/article/2026121492791",
+    "때": "2026-12-14T09:17:07.000Z",
+    "출처": "한국경제 경제",
     "갈래": "한국"
    },
    {
-    "제목": "[연합뉴스 이 시각 헤드라인] - 18:00",
-    "주소": "https://www.yna.co.kr/view/AKR20261214150700011",
-    "때": "2026-12-14T09:00:00.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "무보, 민관 협력으로 9조원 중소·중견기업 금융지원 기반",
-    "주소": "https://www.yna.co.kr/view/AKR20261214160500003",
-    "때": "2026-12-14T08:58:00.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "KT&G 공격했던 칼 아이칸, 디폴트 위기",
-    "주소": "https://www.mk.co.kr/news/stock/12233947",
-    "때": "2026-12-14T08:42:57.000Z",
-    "출처": "매일경제 증권",
-    "갈래": "한국"
-   },
-   {
-    "제목": "베테랑의 힘 … 하나證 리서치 왕좌 탈환",
-    "주소": "https://www.mk.co.kr/news/stock/12233946",
-    "때": "2026-12-14T08:42:56.000Z",
-    "출처": "매일경제 증권",
-    "갈래": "한국"
-   },
-   {
-    "제목": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
-    "주소": "https://www.mk.co.kr/news/stock/12233945",
-    "때": "2026-12-14T08:42:56.000Z",
-    "출처": "매일경제 증권",
-    "갈래": "한국"
-   },
-   {
-    "제목": "ETF 담보대출 1년새 3배 늘어",
-    "주소": "https://www.mk.co.kr/news/stock/12233941",
-    "때": "2026-12-14T08:42:49.000Z",
-    "출처": "매일경제 증권",
-    "갈래": "한국"
-   },
-   {
-    "제목": "유가 뚝, 정유 주가도 뚝 … 항공·석화는 치솟아",
-    "주소": "https://www.mk.co.kr/news/stock/12233940",
-    "때": "2026-12-14T08:42:48.000Z",
-    "출처": "매일경제 증권",
-    "갈래": "한국"
-   },
-   {
-    "제목": "스틱, 알짜 싸이버로지텍 IPO 대신 장기투자",
-    "주소": "https://www.mk.co.kr/news/stock/12233937",
-    "때": "2026-12-14T08:41:47.000Z",
-    "출처": "매일경제 증권",
+    "제목": "무탠다드, 출시 9년 만에 年매출 6000억",
+    "주소": "https://www.hankyung.com/article/2026121492811",
+    "때": "2026-12-14T09:16:12.000Z",
+    "출처": "한국경제 경제",
     "갈래": "한국"
    }
   ],
   "미국": [
    {
-    "제목": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
-    "주소": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-    "때": "2026-12-14T09:17:30.000Z",
-    "출처": "CNBC 주요뉴스",
-    "갈래": "미국"
-   },
-   {
     "제목": "UK says Russia ‘almost certainly’ behind energy cyberattack",
     "주소": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-    "때": "2026-12-14T09:17:13.000Z",
+    "때": "2026-12-14T10:08:57.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "Why is Latecoere stock sliding today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-latecoere-stock-sliding-today-93CH-5084692",
-    "때": "2026-12-14T09:11:43.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "What do Q3 earnings calls reveal about U.S. corporate health?",
-    "주소": "https://www.investing.com/news/stock-market-news/what-do-q3-earnings-calls-reveal-about-us-corporate-health-5084682",
-    "때": "2026-12-14T09:02:13.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "AbbVie and Genmab cancer drug cuts risk in lymphoma trial",
-    "주소": "https://www.investing.com/news/stock-market-news/abbvie-and-genmab-cancer-drug-cuts-risk-in-lymphoma-trial-93CH-5084658",
-    "때": "2026-12-14T08:58:36.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-    "주소": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-    "때": "2026-12-14T08:57:27.000Z",
+    "제목": "U.S. Treasurys edge higher as investors weigh further rates hikes",
+    "주소": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+    "때": "2026-12-14T10:07:37.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "Meta’s Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
-    "주소": "https://www.investing.com/news/stock-market-news/instagram-whatsapp-other-meta-products-down-for-thousands-of-us-users-downdetector-shows-5084363",
-    "때": "2026-12-14T08:54:18.000Z",
+    "제목": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
+    "주소": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
+    "때": "2026-12-14T10:04:00.000Z",
+    "출처": "MarketWatch",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Last minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+    "주소": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+    "때": "2026-12-14T10:00:01.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
+    "주소": "https://www.investing.com/news/stock-market-news/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo-5084729",
+    "때": "2026-12-14T09:54:23.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "Why is Melrose Industries stock rallying today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-melrose-industries-stock-rallying-today-93CH-5084636",
-    "때": "2026-12-14T08:52:42.000Z",
+    "제목": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+    "주소": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+    "때": "2026-12-14T09:49:00.000Z",
+    "출처": "MarketWatch",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Microsoft outage hits India’s IndiGo, disrupting hundreds of flights",
+    "주소": "https://www.investing.com/news/stock-market-news/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage-5084308",
+    "때": "2026-12-14T09:48:21.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "Latecoere stock drops after company cuts 2026 profit outlook",
-    "주소": "https://www.investing.com/news/stock-market-news/latecoere-stock-drops-after-company-cuts-2026-profit-outlook-93CH-5084635",
-    "때": "2026-12-14T08:52:20.000Z",
+    "제목": "Why is Vanda Pharmaceuticals stock sliding today?",
+    "주소": "https://www.investing.com/news/stock-market-news/why-is-vanda-pharmaceuticals-stock-sliding-today-93CH-5084723",
+    "때": "2026-12-14T09:40:19.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "Engie sells 30% of Storengy France to Caisse des Depots",
-    "주소": "https://www.investing.com/news/stock-market-news/engie-sells-30-of-storengy-france-to-caisse-des-depots-93CH-5084629",
-    "때": "2026-12-14T08:41:26.000Z",
+    "제목": "Why is Rhythm Pharmaceuticals stock surging today?",
+    "주소": "https://www.investing.com/news/stock-market-news/why-is-rhythm-pharmaceuticals-stock-surging-today-93CH-5084722",
+    "때": "2026-12-14T09:38:31.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "Melrose shares rise 2.2% on report of Apollo and CVC interest - report",
-    "주소": "https://www.investing.com/news/stock-market-news/melrose-shares-rise-22-on-report-of-apollo-and-cvc-interest--report-93CH-5084626",
-    "때": "2026-12-14T08:39:18.000Z",
+    "제목": "Indonesia stocks lower at close of trade; IDX Composite Index down 0.18%",
+    "주소": "https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-018-5084717",
+    "때": "2026-12-14T09:30:04.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "Why is Puma stock crashing today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-puma-stock-crashing-today-93CH-5084606",
-    "때": "2026-12-14T08:32:40.000Z",
+    "제목": "Puma shares drop 12% as it warns of wider operating loss",
+    "주소": "https://www.investing.com/news/stock-market-news/puma-shares-drop-10-after-warning-of-wider-operating-loss-5084595",
+    "때": "2026-12-14T09:24:19.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Latecoere warns of lower 2026 profit amid inflation pressures",
+    "주소": "https://www.investing.com/news/stock-market-news/latecoere-warns-of-lower-2026-profit-amid-inflation-pressures-93CH-5084702",
+    "때": "2026-12-14T09:22:59.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    }
