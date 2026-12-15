@@ -1,6 +1,6 @@
 {
  "날짜": "2026-12-16",
- "만든시각": "2026-12-15T15:24:45.044Z",
+ "만든시각": "2026-12-15T16:13:39.784Z",
  "시세": {
   "지수": [
    {
@@ -37,12 +37,12 @@
     "이름": "S&P 500",
     "갈래": "미국",
     "단위": "",
-    "종가": 6979.33,
-    "변동률": -0.08,
+    "종가": 6966.37,
+    "변동률": -0.26,
     "전날종가": 6984.58,
     "수상한가": false,
     "기준일": "2026-12-15",
-    "기준시각": "2026-12-15T15:24:31.000Z",
+    "기준시각": "2026-12-15T16:13:30.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -52,12 +52,12 @@
     "이름": "나스닥",
     "갈래": "미국",
     "단위": "",
-    "종가": 23415.92,
-    "변동률": 0.46,
+    "종가": 23389.19,
+    "변동률": 0.35,
     "전날종가": 23308.75,
     "수상한가": false,
     "기준일": "2026-12-15",
-    "기준시각": "2026-12-15T15:24:30.000Z",
+    "기준시각": "2026-12-15T16:13:28.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -67,12 +67,12 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1340.38,
-    "변동률": 1.29,
+    "종가": 1339.8,
+    "변동률": 1.25,
     "전날종가": 1323.32,
     "수상한가": false,
     "기준일": "2026-12-15",
-    "기준시각": "2026-12-15T15:24:23.000Z",
+    "기준시각": "2026-12-15T16:13:26.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -82,27 +82,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 44987,
-    "원화": 60306020,
-    "변동률": -4.46
+    "달러": 44973,
+    "원화": 60256524,
+    "변동률": -4.61
    },
    {
     "이름": "이더리움",
-    "달러": 1382.51,
-    "원화": 1853264,
-    "변동률": -5.82
+    "달러": 1382.66,
+    "원화": 1852548,
+    "변동률": -5.47
    },
    {
     "이름": "리플",
-    "달러": 0.74557,
-    "원화": 999.44,
-    "변동률": -4.07
+    "달러": 0.742502,
+    "원화": 994.84,
+    "변동률": -3.86
    },
    {
     "이름": "솔라나",
-    "달러": 55.29,
-    "원화": 74113,
-    "변동률": -4.28
+    "달러": 55.26,
+    "원화": 74044,
+    "변동률": -4.15
    }
   ],
   "못가져온것": []
@@ -542,6 +542,13 @@
  "뉴스": {
   "한국": [
    {
+    "제목": "테슬라의 새로운 성장 동력…스페이스X의 주가 반등 분수령은?[박신영의 개장전 요것만]",
+    "주소": "https://www.hankyung.com/article/202612162246i",
+    "때": "2026-12-15T15:21:43.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
     "제목": "뉴욕증시, 오라클 실적 서프라이즈 속 혼조 출발",
     "주소": "https://www.yna.co.kr/view/AKR20261215190200009",
     "때": "2026-12-15T14:57:17.000Z",
@@ -617,102 +624,116 @@
     "때": "2026-12-15T11:48:15.000Z",
     "출처": "매일경제 경제",
     "갈래": "한국"
-   },
-   {
-    "제목": "\"나보다 세금 더 낸다\"던 비서에게 40억 유산…주변 챙기고 떠난 버핏",
-    "주소": "https://www.hankyung.com/article/202612152153i",
-    "때": "2026-12-15T11:20:21.000Z",
-    "출처": "한국경제 경제",
-    "갈래": "한국"
    }
   ],
   "미국": [
    {
-    "제목": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-    "주소": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-    "때": "2026-12-15T15:23:46.000Z",
+    "제목": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+    "주소": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+    "때": "2026-12-15T16:03:58.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "Why Oracle’s earnings beat could bring good news for the AI trade",
-    "주소": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
-    "때": "2026-12-15T15:23:00.000Z",
-    "출처": "MarketWatch",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom",
-    "주소": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
-    "때": "2026-12-15T15:22:00.000Z",
-    "출처": "MarketWatch",
-    "갈래": "미국"
-   },
-   {
-    "제목": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
-    "주소": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
-    "때": "2026-12-15T15:14:00.000Z",
-    "출처": "MarketWatch",
-    "갈래": "미국"
-   },
-   {
-    "제목": "How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise",
-    "주소": "https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories",
-    "때": "2026-12-15T15:10:00.000Z",
-    "출처": "MarketWatch",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Why is Meta Platforms stock climbing today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-meta-platforms-stock-climbing-today-93CH-5087812",
-    "때": "2026-12-15T15:04:30.000Z",
+    "제목": "S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up",
+    "주소": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039",
+    "때": "2026-12-15T16:01:21.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "Why is Western Digital stock climbing today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-western-digital-stock-climbing-today-93CH-5087806",
-    "때": "2026-12-15T15:02:19.000Z",
+    "제목": "Tesla wins key EU nod for assisted driving tech, a boost in EV battle",
+    "주소": "https://www.investing.com/news/stock-market-news/eu-countries-approve-teslaassisted-driving-across-europe-5086909",
+    "때": "2026-12-15T16:01:03.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "Wall Street fades opening momentum as Oracle boost offset by mixed PPI, AI jitters",
-    "주소": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091",
-    "때": "2026-12-15T15:01:19.000Z",
+    "제목": "Oracle jumps as cloud growth, funding ease AI worries",
+    "주소": "https://www.investing.com/news/stock-market-news/oracle-rises-as-cloud-growth-eases-funding-worries-but-ai-fears-linger-5087678",
+    "때": "2026-12-15T16:00:29.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Norway stocks lower at close of trade; Oslo OBX down 1.24%",
+    "주소": "https://www.investing.com/news/stock-market-news/norway-stocks-lower-at-close-of-trade-oslo-obx-down-124-5087885",
+    "때": "2026-12-15T15:55:30.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Israel stocks lower at close of trade; TA 35 down 0.66%",
+    "주소": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-066-5087884",
+    "때": "2026-12-15T15:55:03.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Semiconductor earnings risk and the key level threatening a bear market",
+    "주소": "https://www.investing.com/news/stock-market-news/semiconductor-earnings-risk-and-the-key-level-threatening-a-bear-market-93CH-5087883",
+    "때": "2026-12-15T15:54:54.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "France urges swift EU approval of Bromo satellite project",
+    "주소": "https://www.investing.com/news/stock-market-news/france-urges-swift-eu-approval-of-bromo-satellite-project-5087116",
+    "때": "2026-12-15T15:54:51.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Why is Rocket Lab stock surging today?",
+    "주소": "https://www.investing.com/news/stock-market-news/why-is-rocket-lab-stock-surging-today-93CH-5087882",
+    "때": "2026-12-15T15:53:59.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+    "주소": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
+    "때": "2026-12-15T15:52:18.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Greece stocks lower at close of trade; Athens General Composite down 2.89%",
+    "주소": "https://www.investing.com/news/stock-market-news/greece-stocks-lower-at-close-of-trade-athens-general-composite-down-289-5087878",
+    "때": "2026-12-15T15:50:03.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
     "제목": "Swiss-based Terra Quantum pushes $3.5 billion listing into 2027",
     "주소": "https://www.investing.com/news/stock-market-news/swissbased-terra-quantum-pushes-35-billion-listing-into-2027-5087798",
-    "때": "2026-12-15T15:00:19.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Why is Cisco Systems stock sliding today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-cisco-systems-stock-sliding-today-93CH-5087795",
-    "때": "2026-12-15T14:58:49.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Two Wall Street strategists are already getting cold feet on their 2027 targets",
-    "주소": "https://www.cnbc.com/2026/12/15/jpmorgan-jefferies-sp-500-target-cuts.html",
-    "때": "2026-12-15T14:58:47.000Z",
-    "출처": "CNBC 주요뉴스",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Why is Shopify stock climbing today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-shopify-stock-climbing-today-93CH-5087793",
-    "때": "2026-12-15T14:57:21.000Z",
+    "때": "2026-12-15T15:48:35.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    }
   ],
   "코인": [
+   {
+    "제목": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+    "주소": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+    "때": "2026-12-15T16:05:02.000Z",
+    "출처": "The Block",
+    "갈래": "코인"
+   },
+   {
+    "제목": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+    "주소": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
+    "때": "2026-12-15T16:00:00.000Z",
+    "출처": "The Block",
+    "갈래": "코인"
+   },
+   {
+    "제목": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+    "주소": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+    "때": "2026-12-15T15:54:09.000Z",
+    "출처": "Decrypt",
+    "갈래": "코인"
+   },
    {
     "제목": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
     "주소": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
@@ -774,27 +795,6 @@
     "주소": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "때": "2026-12-15T13:17:47.000Z",
     "출처": "Cointelegraph",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
-    "주소": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
-    "때": "2026-12-15T13:00:00.000Z",
-    "출처": "The Block",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Ledger traces private key vulnerability to operating system bug",
-    "주소": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "때": "2026-12-15T12:49:58.000Z",
-    "출처": "Cointelegraph",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
-    "주소": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
-    "때": "2026-12-15T12:03:46.000Z",
-    "출처": "The Block",
     "갈래": "코인"
    }
   ]
@@ -899,7 +899,7 @@
   {
    "이름": "Decrypt",
    "성공": true,
-   "개수": 36,
+   "개수": 37,
    "까닭": null
   },
   {
