@@ -1,6 +1,6 @@
 {
  "날짜": "2026-12-16",
- "만든시각": "2026-12-16T09:29:55.612Z",
+ "만든시각": "2026-12-16T09:57:26.838Z",
  "시세": {
   "지수": [
    {
@@ -67,12 +67,12 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1357.84,
-    "변동률": 2.61,
+    "종가": 1356.48,
+    "변동률": 2.51,
     "전날종가": 1323.24,
     "수상한가": false,
     "기준일": "2026-12-16",
-    "기준시각": "2026-12-16T09:29:44.000Z",
+    "기준시각": "2026-12-16T09:57:13.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -82,27 +82,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 43672,
-    "원화": 59349102,
-    "변동률": -2.13
+    "달러": 43828,
+    "원화": 59462824,
+    "변동률": -2.22
    },
    {
     "이름": "이더리움",
-    "달러": 1359.36,
-    "원화": 1847323,
-    "변동률": -0.93
+    "달러": 1368.34,
+    "원화": 1856481,
+    "변동률": -0.25
    },
    {
     "이름": "리플",
-    "달러": 0.734635,
-    "원화": 998.34,
-    "변동률": -0.71
+    "달러": 0.736161,
+    "원화": 998.78,
+    "변동률": -0.67
    },
    {
     "이름": "솔라나",
-    "달러": 55.04,
-    "원화": 74796,
-    "변동률": -1.15
+    "달러": 55.19,
+    "원화": 74880,
+    "변동률": -0.5
    }
   ],
   "못가져온것": []
@@ -542,6 +542,76 @@
  "뉴스": {
   "한국": [
    {
+    "제목": "정부, 23일 공공기관 2차 지방이전 계획 발표",
+    "주소": "https://www.yna.co.kr/view/AKR20261216176200003",
+    "때": "2026-12-16T09:51:24.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "경북도·포항시, 영일만대교 노선 국토부 안에 합의",
+    "주소": "https://www.yna.co.kr/view/AKR20261216175800053",
+    "때": "2026-12-16T09:50:58.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "\"성적에 얽매이지 말자\"…서울대 공대, 창업인재 투자 본격화",
+    "주소": "https://www.yna.co.kr/view/AKR20261216173600004",
+    "때": "2026-12-16T09:48:20.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "농식품부, 내년 농식품 벤처·창업기업 육성에 257억원 편성",
+    "주소": "https://www.yna.co.kr/view/AKR20261216119500030",
+    "때": "2026-12-16T09:39:22.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "다이소 몸집 더 커졌다…올해 매출 5조원 넘길 전망",
+    "주소": "https://www.hankyung.com/article/2026121645577",
+    "때": "2026-12-16T09:34:22.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "삼성전자, DX부문 임원 전원 연봉 동결",
+    "주소": "https://www.hankyung.com/article/2026121646401",
+    "때": "2026-12-16T09:22:14.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "롯데, KAIST 손잡고 '디자인 경영' 강화",
+    "주소": "https://www.hankyung.com/article/2026121646381",
+    "때": "2026-12-16T09:22:03.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "포스코, 회추위 가동…차기 회장 선출 돌입",
+    "주소": "https://www.hankyung.com/article/2026121646341",
+    "때": "2026-12-16T09:21:30.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "TSMC, '삼성 안방' 텍사스에 반도체공장 짓는다",
+    "주소": "https://www.hankyung.com/article/2026121646411",
+    "때": "2026-12-16T09:20:11.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "최태원 \"한·일 경제공동체는 미래의 보험…의료·전력망 연결부터 협력 필요\"",
+    "주소": "https://www.hankyung.com/article/2026121646821",
+    "때": "2026-12-16T09:19:27.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
     "제목": "스텔라, 이타닉가든서 미슐랭 1스타 식당 셰프들과 연말 행사",
     "주소": "https://www.yna.co.kr/view/AKR20261216161700030",
     "때": "2026-12-16T09:18:41.000Z",
@@ -549,84 +619,42 @@
     "갈래": "한국"
    },
    {
-    "제목": "금융위, '횡령 미반영' 대우산업개발 전 회장 등에 과징금 13억",
-    "주소": "https://www.yna.co.kr/view/AKR20261216170400002",
-    "때": "2026-12-16T09:09:29.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
-   },
-   {
-    "제목": "“200만닉스 와도 본전 택도 없습니다”…레버리지 개미 ‘전원손실’",
-    "주소": "https://www.mk.co.kr/news/stock/12235953",
-    "때": "2026-12-16T09:00:13.000Z",
-    "출처": "매일경제 증권",
-    "갈래": "한국"
-   },
-   {
-    "제목": "[연합뉴스 이 시각 헤드라인] - 18:00",
-    "주소": "https://www.yna.co.kr/view/AKR20261216163600011",
-    "때": "2026-12-16T09:00:00.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "하이닉스 자사주 매입 약발 끝…18일 日 금리인상도 추가 악재 [머니닥터 시장진단]",
-    "주소": "https://www.mk.co.kr/news/stock/12235951",
-    "때": "2026-12-16T08:59:19.000Z",
-    "출처": "매일경제 증권",
-    "갈래": "한국"
-   },
-   {
-    "제목": "돈 주고도 석유 못 사는 날 온다…日 40%·韓 10% 이 숫자가 위험한 이유 [딥 머니 토크]",
-    "주소": "https://www.mk.co.kr/news/economy/12235944",
-    "때": "2026-12-16T08:52:48.000Z",
-    "출처": "매일경제 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "은퇴 못하는 아빠, 취업 못하는 아들…뒤바뀐 출근길 풍경",
-    "주소": "https://www.hankyung.com/article/2026121645901",
-    "때": "2026-12-16T08:46:06.000Z",
-    "출처": "한국경제 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "노인은 은퇴포기, 청년은 구직포기",
-    "주소": "https://www.hankyung.com/article/2026121646531",
-    "때": "2026-12-16T08:43:30.000Z",
-    "출처": "한국경제 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "\"실패해도 돼\" 7년 시행착오, 혁신 마중물 됐다",
-    "주소": "https://www.hankyung.com/article/2026121645511",
-    "때": "2026-12-16T08:41:37.000Z",
-    "출처": "한국경제 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "이소영 중기장관 \"中企도 호남 반도체 산단 추진 준비 시작해야\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261216144200030",
-    "때": "2026-12-16T08:40:53.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "[바이오스냅] JW, AI 기반 사업 본격화…엑스탈파이와 국내 독점 계약",
-    "주소": "https://www.yna.co.kr/view/AKR20261216167100017",
-    "때": "2026-12-16T08:40:28.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "\"한은 지방이전땐 국가 대외신인도 악영향\"",
-    "주소": "https://www.mk.co.kr/news/economy/12235917",
-    "때": "2026-12-16T08:40:25.000Z",
-    "출처": "매일경제 경제",
+    "제목": "기업들, 데이터센터 투자 속도전…'알짜 자산'도 판다",
+    "주소": "https://www.hankyung.com/article/2026121646371",
+    "때": "2026-12-16T09:18:40.000Z",
+    "출처": "한국경제 증권",
     "갈래": "한국"
    }
   ],
   "미국": [
+   {
+    "제목": "TSMC picks Texas for $22.6B chipmaking campus",
+    "주소": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-for-226b-chipmaking-campus-93CH-5089328",
+    "때": "2026-12-16T09:42:47.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+    "주소": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+    "때": "2026-12-16T09:39:18.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Why is Worthington Enterprises stock surging today?",
+    "주소": "https://www.investing.com/news/stock-market-news/why-is-worthington-enterprises-stock-surging-today-93CH-5089310",
+    "때": "2026-12-16T09:32:46.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Indonesia stocks lower at close of trade; IDX Composite Index down 0.87%",
+    "주소": "https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-087-5089302",
+    "때": "2026-12-16T09:30:04.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
    {
     "제목": "Volkswagen plans to adjust its China-made car software for European market, source says",
     "주소": "https://www.investing.com/news/stock-market-news/volkswagen-plans-to-adjust-its-chinamade-car-software-for-european-market-source-says-5089298",
@@ -639,13 +667,6 @@
     "주소": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
     "때": "2026-12-16T09:23:00.000Z",
     "출처": "MarketWatch",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
-    "주소": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
-    "때": "2026-12-16T09:17:29.000Z",
-    "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
@@ -687,27 +708,6 @@
     "제목": "Can the world cut its reliance on Hormuz? Goldman sees major pipeline expansion",
     "주소": "https://www.investing.com/news/stock-market-news/can-the-world-cut-its-reliance-on-hormuz-goldman-sees-major-pipeline-expansion-5089233",
     "때": "2026-12-16T08:46:07.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "EU court sides with Nvidia in Run:ai antitrust challenge",
-    "주소": "https://www.investing.com/news/stock-market-news/eu-court-sides-with-nvidia-in-runai-antitrust-challenge-93CH-5089206",
-    "때": "2026-12-16T08:41:56.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Why is STMicroelectronics stock surging today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-stmicroelectronics-stock-surging-today-93CH-5089203",
-    "때": "2026-12-16T08:38:13.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Why is Vestas Wind stock surging today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-vestas-wind-stock-surging-today-93CH-5089202",
-    "때": "2026-12-16T08:37:01.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    }
