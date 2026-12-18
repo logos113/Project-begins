@@ -1,18 +1,18 @@
 {
  "날짜": "2026-12-18",
- "만든시각": "2026-12-18T00:30:34.040Z",
+ "만든시각": "2026-12-18T01:44:45.091Z",
  "시세": {
   "지수": [
    {
     "이름": "코스피",
     "갈래": "한국",
     "단위": "",
-    "종가": 5157.75,
-    "변동률": 2.34,
+    "종가": 5171.16,
+    "변동률": 2.61,
     "전날종가": 5039.69,
     "수상한가": false,
     "기준일": "2026-12-18",
-    "기준시각": "2026-12-18T00:10:10.000Z",
+    "기준시각": "2026-12-18T01:24:30.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -22,12 +22,12 @@
     "이름": "코스닥",
     "갈래": "한국",
     "단위": "",
-    "종가": 750.73,
-    "변동률": 2.49,
+    "종가": 749.58,
+    "변동률": 2.33,
     "전날종가": 732.52,
     "수상한가": false,
     "기준일": "2026-12-18",
-    "기준시각": "2026-12-18T00:10:20.000Z",
+    "기준시각": "2026-12-18T01:24:30.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -67,12 +67,12 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1337.78,
-    "변동률": -1.14,
+    "종가": 1341.48,
+    "변동률": -0.87,
     "전날종가": 1353.2,
     "수상한가": false,
     "기준일": "2026-12-18",
-    "기준시각": "2026-12-18T00:30:20.000Z",
+    "기준시각": "2026-12-18T01:44:36.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -82,27 +82,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 45269,
-    "원화": 60519677,
-    "변동률": 2.55
+    "달러": 45351,
+    "원화": 60844831,
+    "변동률": 0.33
    },
    {
     "이름": "이더리움",
-    "달러": 1450.95,
-    "원화": 1939778,
-    "변동률": 6.54
+    "달러": 1452.66,
+    "원화": 1948954,
+    "변동률": 4.24
    },
    {
     "이름": "리플",
-    "달러": 0.770843,
-    "원화": 1030.54,
-    "변동률": 5.41
+    "달러": 0.772986,
+    "원화": 1037.07,
+    "변동률": 4.15
    },
    {
     "이름": "솔라나",
-    "달러": 56.46,
-    "원화": 75485,
-    "변동률": 4.19
+    "달러": 56.33,
+    "원화": 75575,
+    "변동률": 2.12
    }
   ],
   "못가져온것": []
@@ -175,7 +175,7 @@
    {
     "이름": "미국 실적 발표 (야후)",
     "성공": true,
-    "개수": 20,
+    "개수": 25,
     "본날수": 10,
     "실패한날": [],
     "까닭": null,
@@ -197,6 +197,12 @@
    "날짜": "2026-12-18"
   },
   {
+   "심볼": "UROY",
+   "이름": "Uranium Royalty Corp.",
+   "때": "",
+   "날짜": "2026-12-18"
+  },
+  {
    "심볼": "WGO",
    "이름": "Winnebago Industries, Inc.",
    "때": "",
@@ -205,6 +211,12 @@
   {
    "심볼": "UXIN",
    "이름": "Uxin Limited",
+   "때": "",
+   "날짜": "2026-12-18"
+  },
+  {
+   "심볼": "RR",
+   "이름": "Richtech Robotics Inc.",
    "때": "",
    "날짜": "2026-12-18"
   },
@@ -239,6 +251,12 @@
    "날짜": "2026-12-18"
   },
   {
+   "심볼": "PLCE",
+   "이름": "Children's Place Inc",
+   "때": "",
+   "날짜": "2026-12-18"
+  },
+  {
    "심볼": "CYTOD",
    "이름": "Altamira Therapeutics Ltd.",
    "때": "",
@@ -246,6 +264,12 @@
   },
   {
    "심볼": "QSG",
+   "이름": "-",
+   "때": "",
+   "날짜": "2026-12-18"
+  },
+  {
+   "심볼": "SGMO",
    "이름": "-",
    "때": "",
    "날짜": "2026-12-18"
@@ -303,92 +327,98 @@
    "이름": "Limoneira Company",
    "때": "",
    "날짜": "2026-12-23"
+  },
+  {
+   "심볼": "OPTT",
+   "이름": "Ocean Power Technologies, Inc.",
+   "때": "",
+   "날짜": "2026-12-24"
   }
  ],
  "뉴스": {
   "한국": [
    {
-    "제목": "與권칠승 \"한은 이전이 '행동하는 양심'과 무슨 연관…어이없다\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261218038800001",
-    "때": "2026-12-18T00:25:08.000Z",
+    "제목": "현대차그룹, 새만금 AI데이터센터에 10조 투자…3월 착공",
+    "주소": "https://www.yna.co.kr/view/AKR20261218059400003",
+    "때": "2026-12-18T01:35:01.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "[경제스냅] 우리은행, 어린이·청소년 미술대회 '우리 아트콘' 시상식",
-    "주소": "https://www.yna.co.kr/view/AKR20261218040500002",
-    "때": "2026-12-18T00:17:46.000Z",
+    "제목": "스타벅스, 전국 청년농가 25곳에 커피 퇴비 200t 기부",
+    "주소": "https://www.yna.co.kr/view/AKR20261218044500030",
+    "때": "2026-12-18T01:33:38.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "박홍근 \"기획처, 일 경험 쌓는 프로젝트형 청년인턴 운영\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261218040600002",
-    "때": "2026-12-18T00:17:30.000Z",
+    "제목": "\"2042년까지 외국인 100만명 늘어도 비수도권 돌봄 인력난 여전\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261218060000371",
+    "때": "2026-12-18T01:32:14.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "커피빈 본사, 커피빈코리아와 계약 종료…재진출 가능성 시사",
-    "주소": "https://www.yna.co.kr/view/AKR20261218034700030",
-    "때": "2026-12-18T00:10:23.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "현대모비스, 램프사업 예정대로 분할…주주환원 확대",
-    "주소": "https://www.yna.co.kr/view/AKR20261218038900003",
-    "때": "2026-12-18T00:08:42.000Z",
+    "제목": "내년 정책금융 261조원…성장 온기 확산에 8.6조원 증액",
+    "주소": "https://www.yna.co.kr/view/AKR20261218055300002",
+    "때": "2026-12-18T01:30:02.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "오현주 코이카 이사장, 첫 해외출장 페루서 산업인재 협력 확대",
-    "주소": "https://www.yna.co.kr/view/AKR20261218035600371",
-    "때": "2026-12-18T00:07:02.000Z",
+    "제목": "서울시 교육사다리 '서울런'을 홍천서도…9번째 지자체 협력",
+    "주소": "https://www.yna.co.kr/view/AKR20261217177700004",
+    "때": "2026-12-18T01:30:02.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "[특징주] 다비오, 코스닥 신규 상장일 장 초반 70%대 상승",
-    "주소": "https://www.yna.co.kr/view/AKR20261218038600008",
-    "때": "2026-12-18T00:06:47.000Z",
+    "제목": "[연합뉴스 이 시각 헤드라인] - 10:30",
+    "주소": "https://www.yna.co.kr/view/AKR20261218058600011",
+    "때": "2026-12-18T01:30:01.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "일반정부 부채 1400조원 넘어…GDP 대비 부채 비율도 역대 최고 기록",
+    "주소": "https://www.mk.co.kr/news/economy/12237584",
+    "때": "2026-12-18T01:29:54.000Z",
+    "출처": "매일경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "포천시, 인구정책 통합 플랫폼 구축 용역 최종보고회",
+    "주소": "https://www.yna.co.kr/view/AKR20261218058800060",
+    "때": "2026-12-18T01:29:53.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "[IPO챗] 비앤비코리아, 코스닥 상장예비심사 승인",
+    "주소": "https://www.yna.co.kr/view/AKR20261218059700008",
+    "때": "2026-12-18T01:29:20.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "코스피, 0.2% 하락 출발 후 보합권서 등락",
-    "주소": "https://www.yna.co.kr/view/AKR20261218038000008",
-    "때": "2026-12-18T00:05:36.000Z",
+    "제목": "日 11월 근원 소비자물가 2.6% 상승…목표치 2% 3개월째 웃돌아",
+    "주소": "https://www.yna.co.kr/view/AKR20261218055100073",
+    "때": "2026-12-18T01:26:30.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "'리센느 효소' 일본 수출 독점권 확보한 의외의 기업",
-    "주소": "https://www.hankyung.com/article/202612187893g",
-    "때": "2026-12-18T00:05:32.000Z",
-    "출처": "한국경제 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "\"제주 전국·장애인체전 생산유발효과 2천763억원\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261218036200056",
-    "때": "2026-12-18T00:03:42.000Z",
+    "제목": "한은 지방 이전 반발 확산…팀·부장도 \"즉각 철회하라\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261218058000002",
+    "때": "2026-12-18T01:22:22.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "고점 대비 60%떨어진 LG전자 “AI 냉각·로봇서 신사업 윤곽”[오늘 나온 보고서]",
-    "주소": "https://www.mk.co.kr/news/stock/12237460",
-    "때": "2026-12-18T00:03:26.000Z",
-    "출처": "매일경제 증권",
-    "갈래": "한국"
-   },
-   {
-    "제목": "GS25, 밀가루 대신 양배추로 감싼 '닭양쌈' 선보여",
-    "주소": "https://www.yna.co.kr/view/AKR20261218028400030",
-    "때": "2026-12-18T00:03:24.000Z",
-    "출처": "연합뉴스 경제",
+    "제목": "모더나·머크 mRNA 항암백신 방광암에도 '청신호'",
+    "주소": "https://www.yna.co.kr/view/AKR20261218053000009",
+    "때": "2026-12-18T01:22:07.000Z",
+    "출처": "연합뉴스 증시",
     "갈래": "한국"
    }
   ],
@@ -396,8 +426,71 @@
    {
     "제목": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
     "주소": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-    "때": "2026-12-18T00:07:39.000Z",
+    "때": "2026-12-18T01:39:40.000Z",
     "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+    "주소": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+    "때": "2026-12-18T01:08:00.000Z",
+    "출처": "MarketWatch",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+    "주소": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+    "때": "2026-12-18T01:07:00.000Z",
+    "출처": "MarketWatch",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Why is Reddit stock falling after-hours today?",
+    "주소": "https://www.investing.com/news/stock-market-news/why-is-reddit-stock-falling-afterhours-today-93CH-5093982",
+    "때": "2026-12-18T00:48:06.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Why is Pro Medicus stock surging today?",
+    "주소": "https://www.investing.com/news/stock-market-news/why-is-pro-medicus-stock-surging-today-93CH-5093981",
+    "때": "2026-12-18T00:48:04.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Fairmount Biotech SPAC prices $75M IPO on Nasdaq",
+    "주소": "https://www.investing.com/news/stock-market-news/fairmount-biotech-spac-prices-75m-ipo-on-nasdaq-432SI-5093967",
+    "때": "2026-12-18T00:47:02.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "U.S. stock futures fall; Micron slides past upbeat earnings",
+    "주소": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
+    "때": "2026-12-18T00:42:52.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "U.S. Democrats question SpaceX treatment in $42.5 bln broadband fund - reports",
+    "주소": "https://www.investing.com/news/stock-market-news/us-democrats-question-spacex-treatment-in-425-bln-broadband-fund--reports-5093968",
+    "때": "2026-12-18T00:38:42.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Brazilian airline Gol secures guarantee to unlock $470 million BNDES loan",
+    "주소": "https://www.investing.com/news/stock-market-news/brazilian-airline-gol-secures-guarantee-to-unlock-470-million-bndes-loan-5093872",
+    "때": "2026-12-18T00:24:34.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Hollywood roared back in 2026 as media underwent transformation",
+    "주소": "https://www.investing.com/news/stock-market-news/2026-box-office-roared-back-as-media-underwent-transformation-5092175",
+    "때": "2026-12-18T00:24:22.000Z",
+    "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
@@ -412,69 +505,6 @@
     "주소": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
     "때": "2026-12-18T00:00:00.000Z",
     "출처": "MarketWatch",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Why is Electro Optic Systems stock gaining today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-electro-optic-systems-stock-gaining-today-93CH-5093922",
-    "때": "2026-12-17T23:56:31.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Friday's big stock stories: What’s likely to move the market in the next trading session",
-    "주소": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
-    "때": "2026-12-17T23:53:32.000Z",
-    "출처": "CNBC 주요뉴스",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Nike misses sales estimates as record China slump clouds Hill’s turnaround",
-    "주소": "https://www.investing.com/news/stock-market-news/nike-misses-quarterly-revenue-estimates-as-china-weakness-drags-turnaround-5093563",
-    "때": "2026-12-17T23:49:08.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Jeep maker Stellantis cash burn fuels investor fears of capital raise",
-    "주소": "https://www.investing.com/news/stock-market-news/jeep-maker-stellantis-cash-burn-fuels-investor-fears-of-capital-raise-5093229",
-    "때": "2026-12-17T23:48:56.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Micron flags pressure on chip demand from export controls, China weakness",
-    "주소": "https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496",
-    "때": "2026-12-17T23:42:38.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
-    "주소": "https://www.investing.com/news/stock-market-news/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise-bessent-says-5091953",
-    "때": "2026-12-17T23:36:22.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-    "주소": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-    "때": "2026-12-17T23:33:36.000Z",
-    "출처": "CNBC 주요뉴스",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Nvidia, Samsung collaborate over HDR10+ gaming in GeForce NOW",
-    "주소": "https://www.investing.com/news/stock-market-news/nvidia-samsung-collaborate-over-hdr10-gaming-in-geforce-now-5093900",
-    "때": "2026-12-17T23:32:13.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Two air traffic controllers who left work before New York crash not fired, union says",
-    "주소": "https://www.investing.com/news/stock-market-news/two-air-traffic-controllers-who-left-work-before-new-york-crash-not-fired-union-says-5093888",
-    "때": "2026-12-17T23:30:39.000Z",
-    "출처": "Investing 경제지표",
     "갈래": "미국"
    }
   ],
