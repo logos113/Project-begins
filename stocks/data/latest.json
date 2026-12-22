@@ -1,18 +1,18 @@
 {
- "날짜": "2026-12-21",
- "만든시각": "2026-12-21T01:32:51.890Z",
+ "날짜": "2026-12-22",
+ "만든시각": "2026-12-22T02:39:54.298Z",
  "시세": {
   "지수": [
    {
     "이름": "코스피",
     "갈래": "한국",
     "단위": "",
-    "종가": 5184.55,
-    "변동률": 0.66,
-    "전날종가": 5150.48,
+    "종가": 5201.92,
+    "변동률": -1.67,
+    "전날종가": 5290.34,
     "수상한가": false,
-    "기준일": "2026-12-21",
-    "기준시각": "2026-12-21T01:12:40.000Z",
+    "기준일": "2026-12-22",
+    "기준시각": "2026-12-22T02:19:40.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -22,12 +22,12 @@
     "이름": "코스닥",
     "갈래": "한국",
     "단위": "",
-    "종가": 758.25,
-    "변동률": 1.52,
-    "전날종가": 746.92,
+    "종가": 748.5,
+    "변동률": -1.41,
+    "전날종가": 759.19,
     "수상한가": false,
-    "기준일": "2026-12-21",
-    "기준시각": "2026-12-21T01:12:40.000Z",
+    "기준일": "2026-12-22",
+    "기준시각": "2026-12-22T02:19:40.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -37,12 +37,12 @@
     "이름": "S&P 500",
     "갈래": "미국",
     "단위": "",
-    "종가": 7301.33,
-    "변동률": 1.46,
-    "전날종가": 7196.6,
+    "종가": 7349.16,
+    "변동률": 0.66,
+    "전날종가": 7301.33,
     "수상한가": false,
-    "기준일": "2026-12-18",
-    "기준시각": "2026-12-18T21:40:32.000Z",
+    "기준일": "2026-12-21",
+    "기준시각": "2026-12-21T21:43:54.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -52,12 +52,12 @@
     "이름": "나스닥",
     "갈래": "미국",
     "단위": "",
-    "종가": 24888.18,
-    "변동률": 1.92,
-    "전날종가": 24420.18,
+    "종가": 25017.28,
+    "변동률": 0.52,
+    "전날종가": 24888.18,
     "수상한가": false,
-    "기준일": "2026-12-18",
-    "기준시각": "2026-12-18T22:15:59.000Z",
+    "기준일": "2026-12-21",
+    "기준시각": "2026-12-21T22:15:59.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -67,12 +67,12 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1341.88,
-    "변동률": 0.23,
-    "전날종가": 1338.8,
+    "종가": 1337.68,
+    "변동률": -0.35,
+    "전날종가": 1342.4,
     "수상한가": false,
-    "기준일": "2026-12-21",
-    "기준시각": "2026-12-21T01:32:43.000Z",
+    "기준일": "2026-12-22",
+    "기준시각": "2026-12-22T02:39:44.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -82,27 +82,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 45921,
-    "원화": 61653616,
-    "변동률": -2.18
+    "달러": 45417,
+    "원화": 60777557,
+    "변동률": -1.01
    },
    {
     "이름": "이더리움",
-    "달러": 1516.18,
-    "원화": 2035641,
-    "변동률": -3.04
+    "달러": 1500.58,
+    "원화": 2008084,
+    "변동률": -0.46
    },
    {
     "이름": "리플",
-    "달러": 0.768206,
-    "원화": 1031.4,
-    "변동률": -2.58
+    "달러": 0.75487,
+    "원화": 1010.17,
+    "변동률": -1.69
    },
    {
     "이름": "솔라나",
-    "달러": 58.72,
-    "원화": 78837,
-    "변동률": -2.15
+    "달러": 57.92,
+    "원화": 77511,
+    "변동률": -1.69
    }
   ],
   "못가져온것": []
@@ -117,7 +117,7 @@
     "설명": "성탄절",
     "출처": "규칙",
     "요일": "금",
-    "남은날": 4,
+    "남은날": 3,
     "오늘인가": false,
     "이번주인가": true
    }
@@ -130,7 +130,7 @@
     "설명": "비농업 신규고용·실업률. 밤 10시 30분(한국시간) 발표",
     "출처": "규칙",
     "요일": "금",
-    "남은날": 11,
+    "남은날": 10,
     "오늘인가": false,
     "이번주인가": false
    },
@@ -141,7 +141,7 @@
     "설명": "새해 첫날",
     "출처": "규칙",
     "요일": "금",
-    "남은날": 11,
+    "남은날": 10,
     "오늘인가": false,
     "이번주인가": false
    }
@@ -157,7 +157,7 @@
     "출처": "연준",
     "원문": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     "요일": "수",
-    "남은날": 37,
+    "남은날": 36,
     "오늘인가": false,
     "이번주인가": false
    }
@@ -186,7 +186,7 @@
    {
     "이름": "미국 실적 발표 (야후)",
     "성공": true,
-    "개수": 47,
+    "개수": 24,
     "본날수": 10,
     "실패한날": [],
     "까닭": null,
@@ -195,222 +195,6 @@
   ]
  },
  "실적일정": [
-  {
-   "심볼": "DRVN",
-   "이름": "Driven Brands Holdings Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "VZLA",
-   "이름": "Vizsla Silver Corp.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "GSHD",
-   "이름": "Goosehead Insurance, Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "EBF",
-   "이름": "Ennis, Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "UXIN",
-   "이름": "Uxin Limited",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "SIDU",
-   "이름": "Sidus Space, Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "OTLK",
-   "이름": "Outlook Therapeutics, Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "RFIL",
-   "이름": "RF Industries, Ltd.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "ZENA",
-   "이름": "ZenaTech, Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "CURR",
-   "이름": "CURRENC Group Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "DAVA",
-   "이름": "Endava plc",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "AVXL",
-   "이름": "Anavex Life Sciences Corp.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "ELBM",
-   "이름": "Electra Battery Materials Corporation",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "BZAI",
-   "이름": "Blaize Holdings, Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "DGNX",
-   "이름": "Diginex Limited",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "RMETF",
-   "이름": "Rackla Metals Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "JOB",
-   "이름": "GEE Group Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "OPHI",
-   "이름": "OptiPhi Computing Ltd.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "CNTY",
-   "이름": "Century Casinos, Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "CLGN",
-   "이름": "CollPlant Biotechnologies Ltd",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "BLIN",
-   "이름": "Bridgeline Digital, Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "PLCE",
-   "이름": "Children's Place Inc",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "GWH",
-   "이름": "ESS Tech Inc",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "KVLQF",
-   "이름": "ValOre Metals Corp.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "VVCVF",
-   "이름": "VVC Exploration Corporation",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "SNNAF",
-   "이름": "Sienna Resources Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "KNXFF",
-   "이름": "Vault Strategic Mining Corp.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "CRMT",
-   "이름": "America's Car-Mart, Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "SLMLF",
-   "이름": "Apex Resources Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "ISGIF",
-   "이름": "InsuraGuest Technologies Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "LNAI",
-   "이름": "Lunai Bioworks Inc",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "KPTI",
-   "이름": "Karyopharm Therapeutics Inc.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "CYTOD",
-   "이름": "Altamira Therapeutics Ltd.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "YRD",
-   "이름": "Yiren Digital Ltd.",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "RENB",
-   "이름": "-",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
-  {
-   "심볼": "SLAI",
-   "이름": "SOLAI Limited",
-   "때": "",
-   "날짜": "2026-12-21"
-  },
   {
    "심볼": "PAYX",
    "이름": "Paychex, Inc.",
@@ -430,8 +214,26 @@
    "날짜": "2026-12-22"
   },
   {
+   "심볼": "UXIN",
+   "이름": "Uxin Limited",
+   "때": "",
+   "날짜": "2026-12-22"
+  },
+  {
    "심볼": "ENGN",
    "이름": "enGene Therapeutics Inc.",
+   "때": "",
+   "날짜": "2026-12-22"
+  },
+  {
+   "심볼": "CURR",
+   "이름": "CURRENC Group Inc.",
+   "때": "",
+   "날짜": "2026-12-22"
+  },
+  {
+   "심볼": "YRD",
+   "이름": "Yiren Digital Ltd.",
    "때": "",
    "날짜": "2026-12-22"
   },
@@ -442,8 +244,26 @@
    "날짜": "2026-12-22"
   },
   {
+   "심볼": "CYTOD",
+   "이름": "Altamira Therapeutics Ltd.",
+   "때": "",
+   "날짜": "2026-12-22"
+  },
+  {
    "심볼": "LMNR",
    "이름": "Limoneira Company",
+   "때": "",
+   "날짜": "2026-12-23"
+  },
+  {
+   "심볼": "JOB",
+   "이름": "GEE Group Inc.",
+   "때": "",
+   "날짜": "2026-12-23"
+  },
+  {
+   "심볼": "CNTY",
+   "이름": "Century Casinos, Inc.",
    "때": "",
    "날짜": "2026-12-23"
   },
@@ -456,6 +276,42 @@
   {
    "심볼": "RR",
    "이름": "Richtech Robotics Inc.",
+   "때": "",
+   "날짜": "2026-12-28"
+  },
+  {
+   "심볼": "OPHI",
+   "이름": "OptiPhi Computing Ltd.",
+   "때": "",
+   "날짜": "2026-12-28"
+  },
+  {
+   "심볼": "CLGN",
+   "이름": "CollPlant Biotechnologies Ltd",
+   "때": "",
+   "날짜": "2026-12-28"
+  },
+  {
+   "심볼": "CRMT",
+   "이름": "America's Car-Mart, Inc.",
+   "때": "",
+   "날짜": "2026-12-28"
+  },
+  {
+   "심볼": "LNAI",
+   "이름": "Lunai Bioworks Inc",
+   "때": "",
+   "날짜": "2026-12-28"
+  },
+  {
+   "심볼": "KPTI",
+   "이름": "Karyopharm Therapeutics Inc.",
+   "때": "",
+   "날짜": "2026-12-28"
+  },
+  {
+   "심볼": "RENB",
+   "이름": "-",
    "때": "",
    "날짜": "2026-12-28"
   },
@@ -476,264 +332,270 @@
    "이름": "Camino Minerals Corporation",
    "때": "",
    "날짜": "2026-12-30"
+  },
+  {
+   "심볼": "AXG",
+   "이름": "Solowin Holdings",
+   "때": "",
+   "날짜": "2026-12-31"
   }
  ],
  "뉴스": {
   "한국": [
    {
-    "제목": "박홍근 \"2045 국가발전전략, 미래 향한 대화의 첫 결실될 것\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261221054600002",
-    "때": "2026-12-21T01:30:20.000Z",
+    "제목": "코스피, 장중 1%대 약세…삼전닉스, 2~4%대로 낙폭 확대",
+    "주소": "https://www.yna.co.kr/view/AKR20261222086800008",
+    "때": "2026-12-22T02:29:46.000Z",
+    "출처": "연합뉴스 증시",
+    "갈래": "한국"
+   },
+   {
+    "제목": "셀트리온 \"비만신약후보 독성시험 마쳐…1월 FDA에 임상 신청\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261222086900017",
+    "때": "2026-12-22T02:28:52.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "[연합뉴스 이 시각 헤드라인] - 10:30",
-    "주소": "https://www.yna.co.kr/view/AKR20261221050900011",
-    "때": "2026-12-21T01:30:01.000Z",
+    "제목": "李대통령, 공공부문 '364일 계약' 질타…\"아직도 그러고 있나\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261222087000001",
+    "때": "2026-12-22T02:27:32.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "한국상장회사협의회, 창립 53주년 맞아 새 CI 공개",
-    "주소": "https://www.yna.co.kr/view/AKR20261221051100008",
-    "때": "2026-12-21T01:21:19.000Z",
+    "제목": "한컴, 3년간 잉여현금 45% 주주 환원…2030년 매출 1조 목표",
+    "주소": "https://www.yna.co.kr/view/AKR20261222088100017",
+    "때": "2026-12-22T02:26:44.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "강릉 포남주공1단지, 최고 23층 771세대로 재건축",
-    "주소": "https://www.yna.co.kr/view/AKR20261221049300062",
-    "때": "2026-12-21T01:18:13.000Z",
+    "제목": "카카오뱅크, 신용보증기금과 200억원 규모 대출 공급 협약",
+    "주소": "https://www.yna.co.kr/view/AKR20261222087900002",
+    "때": "2026-12-22T02:25:31.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "[경제스냅] KB국민은행, 한려해상공원에 잘피 성체 이식…'3호 바다숲'",
-    "주소": "https://www.yna.co.kr/view/AKR20261221049700002",
-    "때": "2026-12-21T01:17:12.000Z",
+    "제목": "[2027 경제정책] 전국민 산재보험 본격화…5인미만 사각지대 해소추진",
+    "주소": "https://www.yna.co.kr/view/AKR20261222076800530",
+    "때": "2026-12-22T02:20:28.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "미국인 10명 중 7명 \"내년 AI발 큰 위기·규제 미흡\" 우려",
-    "주소": "https://www.yna.co.kr/view/AKR20261221048200009",
-    "때": "2026-12-21T01:16:20.000Z",
+    "제목": "신진작가 키우고 갤러리 열고…예술에 공들이는 은행들",
+    "주소": "https://www.mk.co.kr/news/economy/12240127",
+    "때": "2026-12-22T02:20:15.000Z",
+    "출처": "매일경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "스틱인베스트먼트, 경영진 인사…\"리더십 강화·우량 투자 확대\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261222084800008",
+    "때": "2026-12-22T02:16:39.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "[경제스냅] NH농협은행, 20년 연속 '콜센터 서비스 KS인증' 획득",
-    "주소": "https://www.yna.co.kr/view/AKR20261221048900002",
-    "때": "2026-12-21T01:16:17.000Z",
+    "제목": "지역상권 패키지 지원으로 맞춤형 육성…정부 \"양극화 극복\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261222084400002",
+    "때": "2026-12-22T02:15:14.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "상장 바이오 매출 늘었는데…의약품 중소기업은 '적자 전환'",
-    "주소": "https://www.yna.co.kr/view/AKR20261221038100017",
-    "때": "2026-12-21T01:14:58.000Z",
-    "출처": "연합뉴스 증시",
+    "제목": "건대입구 인근에 151세대 청년안심주택…2025년 이후 첫 승인",
+    "주소": "https://www.yna.co.kr/view/AKR20261222053900004",
+    "때": "2026-12-22T02:15:01.000Z",
+    "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "삼성운용 ETF, 내년 분배금 지급 하루 당겨…\"지급기준일 T+1\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261221048300008",
-    "때": "2026-12-21T01:09:58.000Z",
-    "출처": "연합뉴스 증시",
+    "제목": "조선대 학생, 광주권 기업 취업 희망 비율 증가",
+    "주소": "https://www.yna.co.kr/view/AKR20261222081600054",
+    "때": "2026-12-22T02:14:48.000Z",
+    "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
-    "주소": "https://www.yna.co.kr/view/AKR20261221047900008",
-    "때": "2026-12-21T01:07:16.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
-   },
-   {
-    "제목": "\"올해 크리스마스 시즌 세계 항공 여행객 역대 최다\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261221036100009",
-    "때": "2026-12-21T01:06:30.000Z",
-    "출처": "연합뉴스 증시",
-    "갈래": "한국"
-   },
-   {
-    "제목": "NH증권, 신설 AX 전략 총괄에 카카오페이증권 출신 영입",
-    "주소": "https://www.yna.co.kr/view/AKR20261221045900008",
-    "때": "2026-12-21T01:04:55.000Z",
-    "출처": "연합뉴스 증시",
+    "제목": "익산시, 다이로움 할인율 13%로 상향…연 최대 78만원 혜택",
+    "주소": "https://www.yna.co.kr/view/AKR20261222079700055",
+    "때": "2026-12-22T02:13:04.000Z",
+    "출처": "연합뉴스 경제",
     "갈래": "한국"
    }
   ],
   "미국": [
    {
-    "제목": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
-    "주소": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-    "때": "2026-12-21T01:31:55.000Z",
+    "제목": "Nike ends lifetime deal with Kevin Durant",
+    "주소": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+    "때": "2026-12-22T02:35:23.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "SpaceX delays Starship test flight after propellant leak, targets Monday launch",
-    "주소": "https://www.investing.com/news/stock-market-news/spacex-delays-starship-test-flight-after-propellant-leak-targets-monday-launch-5097395",
-    "때": "2026-12-21T01:22:59.000Z",
+    "제목": "543% and counting: Our AI’s best 2026 pick isn’t sold yet. 10 doubles already are",
+    "주소": "https://www.investing.com/news/stock-market-news/543-and-counting-our-ais-best-2026-pick-isnt-sold-yet-10-doubles-already-are-5099336",
+    "때": "2026-12-22T02:17:30.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "Stock futures tick higher after Wall Street posts winning week: Live updates",
-    "주소": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-    "때": "2026-12-21T01:12:54.000Z",
+    "제목": "Tamron shares plunge 17% after Sony scraps takeover proposal",
+    "주소": "https://www.investing.com/news/stock-market-news/tamron-shares-plunge-17-after-sony-scraps-takeover-proposal-5099324",
+    "때": "2026-12-22T02:14:21.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Sony pulls bid for Japanese lens maker Tamron",
+    "주소": "https://www.investing.com/news/stock-market-news/sony-pulls-bid-for-japanese-lens-maker-tamron-5099270",
+    "때": "2026-12-22T01:48:16.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
+    "주소": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+    "때": "2026-12-22T01:37:18.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "US Senate passes export-control legislation amid Nvidia concerns",
-    "주소": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-    "때": "2026-12-21T00:54:26.000Z",
-    "출처": "Investing 경제지표",
+    "제목": "Is it fair to ask a family member for a loan right before Christmas?",
+    "주소": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "때": "2026-12-22T01:35:00.000Z",
+    "출처": "MarketWatch",
     "갈래": "미국"
    },
    {
-    "제목": "OpenAI halts AI experiment after agents begin pursuing own goals",
-    "주소": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
-    "때": "2026-12-21T00:36:19.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Wall St futures steady as investors weigh AI concerns, Fed outlook",
-    "주소": "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353",
-    "때": "2026-12-21T00:28:12.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-    "주소": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
-    "때": "2026-12-20T23:45:53.000Z",
+    "제목": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+    "주소": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+    "때": "2026-12-22T01:14:14.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "OpenAI halts experimental AI model after agents develop their own goals",
-    "주소": "https://www.investing.com/news/stock-market-news/openai-halts-experimental-ai-model-after-agents-develop-their-own-goals-5097322",
-    "때": "2026-12-20T23:42:40.000Z",
+    "제목": "FTC sues Roblox, CEO over child safety and privacy",
+    "주소": "https://www.investing.com/news/stock-market-news/ftc-suing-roblox-for-misleading-parents-on-child-safety-5098903",
+    "때": "2026-12-22T01:00:39.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
-    "주소": "https://www.investing.com/news/stock-market-news/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-5097303",
-    "때": "2026-12-20T23:00:22.000Z",
+    "제목": "Crypto exchange Binance reports $3 billion profit in 2025",
+    "주소": "https://www.investing.com/news/stock-market-news/crypto-exchange-binance-reports-3-billion-profit-in-2025-5099233",
+    "때": "2026-12-22T00:42:21.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "SpaceX aborts Starship test flight due to fuel leak",
-    "주소": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-    "때": "2026-12-20T22:39:30.000Z",
+    "제목": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+    "주소": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+    "때": "2026-12-22T00:32:05.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "SpaceX postpones Starship test flight over launchpad glitch",
-    "주소": "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
-    "때": "2026-12-20T21:42:19.000Z",
+    "제목": "US approves possible sale of 16 Black Hawk helicopters to Canada for $1.3 billion",
+    "주소": "https://www.investing.com/news/stock-market-news/us-approves-possible-sale-of-16-black-hawk-helicopters-to-canada-for-13-billion-5099218",
+    "때": "2026-12-22T00:18:22.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-    "주소": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
-    "때": "2026-12-20T21:20:03.000Z",
+    "제목": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+    "주소": "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
+    "때": "2026-12-22T00:12:22.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    }
   ],
   "코인": [
    {
-    "제목": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
-    "주소": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
-    "때": "2026-12-20T21:48:21.000Z",
-    "출처": "The Block",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-    "주소": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-    "때": "2026-12-20T21:13:10.000Z",
-    "출처": "The Block",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-    "주소": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "때": "2026-12-20T19:00:00.000Z",
+    "제목": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+    "주소": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-22T00:25:54.000Z",
     "출처": "Cointelegraph",
     "갈래": "코인"
    },
    {
-    "제목": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
-    "주소": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
-    "때": "2026-12-20T18:12:08.000Z",
-    "출처": "The Block",
+    "제목": "Bangladesh banks begin restoring online services after cyberattack fears",
+    "주소": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-21T23:56:36.000Z",
+    "출처": "Cointelegraph",
     "갈래": "코인"
    },
    {
-    "제목": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-    "주소": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-    "때": "2026-12-20T15:01:04.000Z",
-    "출처": "Decrypt",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
-    "주소": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
-    "때": "2026-12-20T14:53:50.000Z",
-    "출처": "The Block",
-    "갈래": "코인"
-   },
-   {
-    "제목": "How the fight against financial crime is helping criminals",
-    "주소": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "때": "2026-12-20T14:00:00.000Z",
+    "제목": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+    "주소": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-21T23:08:15.000Z",
     "출처": "Cointelegraph",
     "갈래": "코인"
    },
    {
     "제목": "Here’s what happened in crypto today",
     "주소": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "때": "2026-12-20T12:15:00.000Z",
+    "때": "2026-12-21T22:20:25.000Z",
     "출처": "Cointelegraph",
     "갈래": "코인"
    },
    {
-    "제목": "Microsoft accelerates post-quantum encryption development: Reuters",
-    "주소": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "때": "2026-12-20T11:53:00.000Z",
-    "출처": "Cointelegraph",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-    "주소": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "때": "2026-12-20T09:05:00.000Z",
-    "출처": "Cointelegraph",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-    "주소": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "때": "2026-12-20T07:43:00.000Z",
-    "출처": "Cointelegraph",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-    "주소": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-    "때": "2026-12-19T23:08:53.000Z",
+    "제목": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+    "주소": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+    "때": "2026-12-21T21:46:39.000Z",
     "출처": "The Block",
+    "갈래": "코인"
+   },
+   {
+    "제목": "US Congress passes bill to ban prediction market bets on war, death",
+    "주소": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-21T21:40:33.000Z",
+    "출처": "Cointelegraph",
+    "갈래": "코인"
+   },
+   {
+    "제목": "AI models cast doubt on agentic payments gaining traction in 2027",
+    "주소": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-21T21:00:29.000Z",
+    "출처": "Cointelegraph",
+    "갈래": "코인"
+   },
+   {
+    "제목": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+    "주소": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-21T20:38:35.000Z",
+    "출처": "Cointelegraph",
+    "갈래": "코인"
+   },
+   {
+    "제목": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
+    "주소": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+    "때": "2026-12-21T20:33:31.000Z",
+    "출처": "The Block",
+    "갈래": "코인"
+   },
+   {
+    "제목": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+    "주소": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-21T19:25:26.000Z",
+    "출처": "Cointelegraph",
+    "갈래": "코인"
+   },
+   {
+    "제목": "Top 10 Best-Performing Crypto Assets of 2026",
+    "주소": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+    "때": "2026-12-21T19:01:03.000Z",
+    "출처": "Decrypt",
+    "갈래": "코인"
+   },
+   {
+    "제목": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+    "주소": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-21T18:26:41.000Z",
+    "출처": "Cointelegraph",
     "갈래": "코인"
    }
   ]
@@ -753,15 +615,15 @@
   },
   {
    "이름": "한국경제 증권",
-   "성공": false,
-   "개수": 0,
-   "까닭": "응답 403"
+   "성공": true,
+   "개수": 50,
+   "까닭": null
   },
   {
    "이름": "한국경제 경제",
-   "성공": false,
-   "개수": 0,
-   "까닭": "응답 403"
+   "성공": true,
+   "개수": 50,
+   "까닭": null
   },
   {
    "이름": "매일경제 증권",
@@ -838,20 +700,20 @@
   {
    "이름": "Decrypt",
    "성공": true,
-   "개수": 37,
+   "개수": 35,
    "까닭": null
   },
   {
    "이름": "The Block",
    "성공": true,
-   "개수": 20,
+   "개수": 19,
    "까닭": null
   },
   {
    "이름": "코인데스크 코리아",
-   "성공": false,
+   "성공": true,
    "개수": 0,
-   "까닭": "응답 415"
+   "까닭": null
   }
  ]
 }
