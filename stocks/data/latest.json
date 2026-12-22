@@ -1,18 +1,18 @@
 {
  "날짜": "2026-12-22",
- "만든시각": "2026-12-22T02:39:54.298Z",
+ "만든시각": "2026-12-22T03:30:34.678Z",
  "시세": {
   "지수": [
    {
     "이름": "코스피",
     "갈래": "한국",
     "단위": "",
-    "종가": 5201.92,
-    "변동률": -1.67,
+    "종가": 5188.99,
+    "변동률": -1.92,
     "전날종가": 5290.34,
     "수상한가": false,
     "기준일": "2026-12-22",
-    "기준시각": "2026-12-22T02:19:40.000Z",
+    "기준시각": "2026-12-22T03:10:10.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -22,12 +22,12 @@
     "이름": "코스닥",
     "갈래": "한국",
     "단위": "",
-    "종가": 748.5,
-    "변동률": -1.41,
+    "종가": 746.73,
+    "변동률": -1.64,
     "전날종가": 759.19,
     "수상한가": false,
     "기준일": "2026-12-22",
-    "기준시각": "2026-12-22T02:19:40.000Z",
+    "기준시각": "2026-12-22T03:10:10.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -67,12 +67,12 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1337.68,
-    "변동률": -0.35,
+    "종가": 1338.39,
+    "변동률": -0.3,
     "전날종가": 1342.4,
     "수상한가": false,
     "기준일": "2026-12-22",
-    "기준시각": "2026-12-22T02:39:44.000Z",
+    "기준시각": "2026-12-22T03:30:12.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -82,27 +82,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 45417,
-    "원화": 60777557,
-    "변동률": -1.01
+    "달러": 45606,
+    "원화": 61034859,
+    "변동률": -0.22
    },
    {
     "이름": "이더리움",
-    "달러": 1500.58,
-    "원화": 2008084,
-    "변동률": -0.46
+    "달러": 1504.95,
+    "원화": 2014112,
+    "변동률": -0.14
    },
    {
     "이름": "리플",
-    "달러": 0.75487,
-    "원화": 1010.17,
-    "변동률": -1.69
+    "달러": 0.755605,
+    "원화": 1011.24,
+    "변동률": -1.54
    },
    {
     "이름": "솔라나",
-    "달러": 57.92,
-    "원화": 77511,
-    "변동률": -1.69
+    "달러": 57.95,
+    "원화": 77557,
+    "변동률": -1.95
    }
   ],
   "못가져온것": []
@@ -172,10 +172,10 @@
    },
    {
     "이름": "금통위 (한국은행)",
-    "성공": true,
-    "개수": 8,
+    "성공": false,
+    "개수": 0,
     "버린개수": 0,
-    "까닭": null
+    "까닭": "The operation was aborted due to timeout"
    },
    {
     "이름": "미국 CPI (BLS)",
@@ -343,172 +343,172 @@
  "뉴스": {
   "한국": [
    {
-    "제목": "코스피, 장중 1%대 약세…삼전닉스, 2~4%대로 낙폭 확대",
-    "주소": "https://www.yna.co.kr/view/AKR20261222086800008",
-    "때": "2026-12-22T02:29:46.000Z",
+    "제목": "李대통령 \"못 갚는 한두명까지 악착같이 추심, 일종의 부당이득\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261222097500001",
+    "때": "2026-12-22T03:17:18.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "셀트리온 \"비만신약후보 독성시험 마쳐…1월 FDA에 임상 신청\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261222086900017",
-    "때": "2026-12-22T02:28:52.000Z",
+    "제목": "LG생활건강 피지오겔, 피부과 전문의와 '학술 자문단' 발족",
+    "주소": "https://www.yna.co.kr/view/AKR20261222093600030",
+    "때": "2026-12-22T03:01:27.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "李대통령, 공공부문 '364일 계약' 질타…\"아직도 그러고 있나\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261222087000001",
-    "때": "2026-12-22T02:27:32.000Z",
+    "제목": "온라인쇼핑·직구 활성화에 작년 운수업 매출 260조원 돌파",
+    "주소": "https://www.yna.co.kr/view/AKR20261222062100002",
+    "때": "2026-12-22T03:00:16.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "한컴, 3년간 잉여현금 45% 주주 환원…2030년 매출 1조 목표",
-    "주소": "https://www.yna.co.kr/view/AKR20261222088100017",
-    "때": "2026-12-22T02:26:44.000Z",
+    "제목": "북한 경제 3년 연속 3%대 성장…남북 GDP 격차 57배",
+    "주소": "https://www.yna.co.kr/view/AKR20261222066900002",
+    "때": "2026-12-22T03:00:14.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "\"중소기업 R&D 세제지원, 필요한 기업 위해 접근성 높여야\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261222058100003",
+    "때": "2026-12-22T03:00:14.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "내년 IFRS18 시행…1분기부터 신·구 기준 영업손익 차이 공시",
+    "주소": "https://www.yna.co.kr/view/AKR20261222069500002",
+    "때": "2026-12-22T03:00:13.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "카카오뱅크, 신용보증기금과 200억원 규모 대출 공급 협약",
-    "주소": "https://www.yna.co.kr/view/AKR20261222087900002",
-    "때": "2026-12-22T02:25:31.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "[2027 경제정책] 전국민 산재보험 본격화…5인미만 사각지대 해소추진",
-    "주소": "https://www.yna.co.kr/view/AKR20261222076800530",
-    "때": "2026-12-22T02:20:28.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "신진작가 키우고 갤러리 열고…예술에 공들이는 은행들",
-    "주소": "https://www.mk.co.kr/news/economy/12240127",
-    "때": "2026-12-22T02:20:15.000Z",
-    "출처": "매일경제 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "스틱인베스트먼트, 경영진 인사…\"리더십 강화·우량 투자 확대\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261222084800008",
-    "때": "2026-12-22T02:16:39.000Z",
+    "제목": "금융위, 생산적 금융 지역·중소기업 확대…국민성장펀드 40조원",
+    "주소": "https://www.yna.co.kr/view/AKR20261222072200002",
+    "때": "2026-12-22T03:00:12.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "지역상권 패키지 지원으로 맞춤형 육성…정부 \"양극화 극복\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261222084400002",
-    "때": "2026-12-22T02:15:14.000Z",
+    "제목": "종투사 모험자본 인정 범위 확대…창업·벤처 사모펀드 포함",
+    "주소": "https://www.yna.co.kr/view/AKR20261222074200002",
+    "때": "2026-12-22T03:00:10.000Z",
+    "출처": "연합뉴스 증시",
+    "갈래": "한국"
+   },
+   {
+    "제목": "705억원 체납한 도박업자…고액·상습 체납 1만1천640명 공개",
+    "주소": "https://www.yna.co.kr/view/AKR20261222078200002",
+    "때": "2026-12-22T03:00:09.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "건대입구 인근에 151세대 청년안심주택…2025년 이후 첫 승인",
-    "주소": "https://www.yna.co.kr/view/AKR20261222053900004",
-    "때": "2026-12-22T02:15:01.000Z",
+    "제목": "\"산을 만나면 길을 낸다\"…중소기업계 내년 사자성어 '봉산개도'",
+    "주소": "https://www.yna.co.kr/view/AKR20261222047000030",
+    "때": "2026-12-22T03:00:09.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "조선대 학생, 광주권 기업 취업 희망 비율 증가",
-    "주소": "https://www.yna.co.kr/view/AKR20261222081600054",
-    "때": "2026-12-22T02:14:48.000Z",
+    "제목": "중기부, '벤처투자 계약문화 포럼'서 불공정 계약 예방 등 논의",
+    "주소": "https://www.yna.co.kr/view/AKR20261222072700030",
+    "때": "2026-12-22T03:00:08.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "익산시, 다이로움 할인율 13%로 상향…연 최대 78만원 혜택",
-    "주소": "https://www.yna.co.kr/view/AKR20261222079700055",
-    "때": "2026-12-22T02:13:04.000Z",
+    "제목": "한은 \"금리 상승에 기업 이자부담 절반 상쇄…중소기업은 취약\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261222085700002",
+    "때": "2026-12-22T03:00:07.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    }
   ],
   "미국": [
    {
-    "제목": "Nike ends lifetime deal with Kevin Durant",
+    "제목": "Asia semiconductor stocks slide on fresh U.S. curbs targeting chip exports",
+    "주소": "https://www.investing.com/news/stock-market-news/asia-semiconductor-stocks-slide-on-fresh-us-curbs-targeting-chip-exports-5099394",
+    "때": "2026-12-22T03:25:04.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Musk, SpaceX begin distributing shares to millions of children in US",
+    "주소": "https://www.investing.com/news/stock-market-news/musk-spacex-begin-distributing-shares-to-millions-of-children-in-us-5098970",
+    "때": "2026-12-22T03:24:18.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "US House approves broad chips export-control legislation, sends bill to Trump",
+    "주소": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
+    "때": "2026-12-22T03:18:23.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
     "주소": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-    "때": "2026-12-22T02:35:23.000Z",
+    "때": "2026-12-22T03:10:35.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "543% and counting: Our AI’s best 2026 pick isn’t sold yet. 10 doubles already are",
-    "주소": "https://www.investing.com/news/stock-market-news/543-and-counting-our-ais-best-2026-pick-isnt-sold-yet-10-doubles-already-are-5099336",
-    "때": "2026-12-22T02:17:30.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Tamron shares plunge 17% after Sony scraps takeover proposal",
-    "주소": "https://www.investing.com/news/stock-market-news/tamron-shares-plunge-17-after-sony-scraps-takeover-proposal-5099324",
-    "때": "2026-12-22T02:14:21.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Sony pulls bid for Japanese lens maker Tamron",
-    "주소": "https://www.investing.com/news/stock-market-news/sony-pulls-bid-for-japanese-lens-maker-tamron-5099270",
-    "때": "2026-12-22T01:48:16.000Z",
+    "제목": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+    "주소": "https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
+    "때": "2026-12-22T03:06:26.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
     "제목": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
     "주소": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-    "때": "2026-12-22T01:37:18.000Z",
+    "때": "2026-12-22T02:55:09.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "Is it fair to ask a family member for a loan right before Christmas?",
-    "주소": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "때": "2026-12-22T01:35:00.000Z",
-    "출처": "MarketWatch",
-    "갈래": "미국"
-   },
-   {
-    "제목": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-    "주소": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-    "때": "2026-12-22T01:14:14.000Z",
+    "제목": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+    "주소": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+    "때": "2026-12-22T02:53:49.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "FTC sues Roblox, CEO over child safety and privacy",
-    "주소": "https://www.investing.com/news/stock-market-news/ftc-suing-roblox-for-misleading-parents-on-child-safety-5098903",
-    "때": "2026-12-22T01:00:39.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Crypto exchange Binance reports $3 billion profit in 2025",
-    "주소": "https://www.investing.com/news/stock-market-news/crypto-exchange-binance-reports-3-billion-profit-in-2025-5099233",
-    "때": "2026-12-22T00:42:21.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-    "주소": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-    "때": "2026-12-22T00:32:05.000Z",
+    "제목": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+    "주소": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+    "때": "2026-12-22T02:52:26.000Z",
     "출처": "CNBC 주요뉴스",
     "갈래": "미국"
    },
    {
-    "제목": "US approves possible sale of 16 Black Hawk helicopters to Canada for $1.3 billion",
-    "주소": "https://www.investing.com/news/stock-market-news/us-approves-possible-sale-of-16-black-hawk-helicopters-to-canada-for-13-billion-5099218",
-    "때": "2026-12-22T00:18:22.000Z",
+    "제목": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+    "주소": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+    "때": "2026-12-22T02:48:32.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Binance Irish holding company reports €2.8 billion pre-tax profit",
+    "주소": "https://www.investing.com/news/stock-market-news/binance-irish-holding-company-reports-28-billion-pretax-profit-5099359",
+    "때": "2026-12-22T02:45:16.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
-    "제목": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-    "주소": "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
-    "때": "2026-12-22T00:12:22.000Z",
+    "제목": "SpaceX targets historic Starship recovery after Flight 16 booster catch",
+    "주소": "https://www.investing.com/news/stock-market-news/spacex-targets-historic-starship-recovery-after-flight-16-booster-catch-5099342",
+    "때": "2026-12-22T02:29:49.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "543% and counting: Our AI’s best 2026 pick isn’t sold yet. 10 doubles already are",
+    "주소": "https://www.investing.com/news/stock-market-news/543-and-counting-our-ais-best-2026-pick-isnt-sold-yet-10-doubles-already-are-5099336",
+    "때": "2026-12-22T02:17:30.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    }
@@ -615,15 +615,15 @@
   },
   {
    "이름": "한국경제 증권",
-   "성공": true,
-   "개수": 50,
-   "까닭": null
+   "성공": false,
+   "개수": 0,
+   "까닭": "응답 403"
   },
   {
    "이름": "한국경제 경제",
-   "성공": true,
-   "개수": 50,
-   "까닭": null
+   "성공": false,
+   "개수": 0,
+   "까닭": "응답 403"
   },
   {
    "이름": "매일경제 증권",
@@ -711,9 +711,9 @@
   },
   {
    "이름": "코인데스크 코리아",
-   "성공": true,
+   "성공": false,
    "개수": 0,
-   "까닭": null
+   "까닭": "시간 초과"
   }
  ]
 }
