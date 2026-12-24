@@ -1,33 +1,33 @@
 {
  "날짜": "2026-12-24",
- "만든시각": "2026-12-24T01:24:49.319Z",
+ "만든시각": "2026-12-24T02:55:03.336Z",
  "시세": {
   "지수": [
    {
     "이름": "코스피",
     "갈래": "한국",
     "단위": "",
-    "종가": 5239.62,
-    "변동률": 1.28,
-    "전날종가": 5173.41,
+    "종가": 5248.35,
+    "변동률": 0.48,
+    "전날종가": 5223.44,
     "수상한가": false,
     "기준일": "2026-12-24",
-    "기준시각": "2026-12-24T01:04:40.000Z",
+    "기준시각": "2026-12-24T02:34:50.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
-    "거래일수": 9
+    "거래일수": 10
    },
    {
     "이름": "코스닥",
     "갈래": "한국",
     "단위": "",
-    "종가": 739.91,
-    "변동률": -0.59,
+    "종가": 736.25,
+    "변동률": -1.08,
     "전날종가": 744.27,
     "수상한가": false,
     "기준일": "2026-12-24",
-    "기준시각": "2026-12-24T01:04:40.000Z",
+    "기준시각": "2026-12-24T02:34:50.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -67,12 +67,12 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1335.58,
-    "변동률": -0.06,
+    "종가": 1334.48,
+    "변동률": -0.14,
     "전날종가": 1336.33,
     "수상한가": false,
     "기준일": "2026-12-24",
-    "기준시각": "2026-12-24T01:24:34.000Z",
+    "기준시각": "2026-12-24T02:54:54.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -82,27 +82,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 47139,
-    "원화": 63002705,
-    "변동률": -0.7
+    "달러": 47133,
+    "원화": 62896058,
+    "변동률": -0.08
    },
    {
     "이름": "이더리움",
-    "달러": 1528.54,
-    "원화": 2042950,
-    "변동률": 0.17
+    "달러": 1532.55,
+    "원화": 2045097,
+    "변동률": 0.75
    },
    {
     "이름": "리플",
-    "달러": 0.774689,
-    "원화": 1035.4,
-    "변동률": 0.41
+    "달러": 0.774766,
+    "원화": 1033.88,
+    "변동률": 1.27
    },
    {
     "이름": "솔라나",
-    "달러": 59.06,
-    "원화": 78940,
-    "변동률": -0.37
+    "달러": 59.12,
+    "원화": 78889,
+    "변동률": 0.72
    }
   ],
   "못가져온것": []
@@ -238,6 +238,12 @@
    "날짜": "2026-12-28"
   },
   {
+   "심볼": "JOB",
+   "이름": "GEE Group Inc.",
+   "때": "",
+   "날짜": "2026-12-28"
+  },
+  {
    "심볼": "YRD",
    "이름": "Yiren Digital Ltd.",
    "때": "",
@@ -250,8 +256,8 @@
    "날짜": "2026-12-28"
   },
   {
-   "심볼": "CTXR",
-   "이름": "Citius Pharmaceuticals, Inc.",
+   "심볼": "CNTY",
+   "이름": "Century Casinos, Inc.",
    "때": "",
    "날짜": "2026-12-28"
   },
@@ -292,12 +298,6 @@
    "날짜": "2026-12-28"
   },
   {
-   "심볼": "DJCO",
-   "이름": "Daily Journal Corporation",
-   "때": "",
-   "날짜": "2026-12-29"
-  },
-  {
    "심볼": "AVXL",
    "이름": "Anavex Life Sciences Corp.",
    "때": "",
@@ -331,91 +331,133 @@
  "뉴스": {
   "한국": [
    {
-    "제목": "경남도, 투명한 재개발·재건축 '도시정비사업 표준정관' 제정",
-    "주소": "https://www.yna.co.kr/view/AKR20261224054100052",
-    "때": "2026-12-24T01:17:02.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "LIG D&A, 2천179억원 규모 해양정보함 정보수집체계 개발 계약",
-    "주소": "https://www.yna.co.kr/view/AKR20261224053900003",
-    "때": "2026-12-24T01:12:53.000Z",
+    "제목": "국고채 금리 대체로 상승…3년물 장중 연 3.469%",
+    "주소": "https://www.yna.co.kr/view/AKR20261224077600008",
+    "때": "2026-12-24T02:47:34.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "금투협, 내년 상반기 채권·CP 최종호가 보고사 선정",
-    "주소": "https://www.yna.co.kr/view/AKR20261224053200008",
-    "때": "2026-12-24T01:11:56.000Z",
+    "제목": "토스뱅크 결식아동 식사지원 캠페인에 10만명 참여",
+    "주소": "https://www.yna.co.kr/view/AKR20261224071700371",
+    "때": "2026-12-24T02:39:20.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "[동포의 창] 고려인글로벌네트워크·코나아이, 동포 금융·생활 편의 협력",
+    "주소": "https://www.yna.co.kr/view/AKR20261224075100371",
+    "때": "2026-12-24T02:37:40.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "강원 고유가 피해지원금 집행 우수…특교세 13억5천만원",
+    "주소": "https://www.yna.co.kr/view/AKR20261224076000062",
+    "때": "2026-12-24T02:33:59.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "충북 12월 소비자심리지수 102.0…석달 연속 하락",
-    "주소": "https://www.yna.co.kr/view/AKR20261224052500064",
-    "때": "2026-12-24T01:11:29.000Z",
+    "제목": "[경제스냅] 토스뱅크 \"K-패스 체크카드, 출시 10개월만에 고객 100만명\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261224075600002",
+    "때": "2026-12-24T02:30:17.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "안양 관내 경부선 7.5㎞ 구간 지하화 가시권…국가계획에 반영",
-    "주소": "https://www.yna.co.kr/view/AKR20261224047300061",
-    "때": "2026-12-24T01:02:54.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "[經濟小史] 무역 질서의 '갑질' 시대",
-    "주소": "https://www.yna.co.kr/view/AKR20261223126000546",
-    "때": "2026-12-24T01:00:07.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "서울시 \"올해 3만1천188호 착공…성탄절까지 3만호 약속 지켜\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261223167300004",
-    "때": "2026-12-24T01:00:06.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "창동역·청량리전통시장·고속터미널역 등 지구단위계획구역 지정",
-    "주소": "https://www.yna.co.kr/view/AKR20261224040000004",
-    "때": "2026-12-24T01:00:03.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "내년 개인투자용 국채 3조원 이상 발행…1월 2천800억원",
-    "주소": "https://www.yna.co.kr/view/AKR20261224035600002",
-    "때": "2026-12-24T01:00:02.000Z",
+    "제목": "은행연합회 해킹에 5만9천명 정보 유출…주민번호 포함(종합)",
+    "주소": "https://www.yna.co.kr/view/AKR20261224070551002",
+    "때": "2026-12-24T02:30:06.000Z",
     "출처": "연합뉴스 증시",
     "갈래": "한국"
    },
    {
-    "제목": "부탄 판매부과금 면제 내년 2월까지 연장…\"물가부담 완화\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261224043800002",
-    "때": "2026-12-24T01:00:02.000Z",
+    "제목": "여수시, 율촌지구 내년 도시개발구역 지정…2천740세대 조성",
+    "주소": "https://www.yna.co.kr/view/AKR20261224071400054",
+    "때": "2026-12-24T02:28:43.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "해외 법원서 국세채권 380억원 확보한 국세청 직원들 포상",
-    "주소": "https://www.yna.co.kr/view/AKR20261224047700002",
-    "때": "2026-12-24T01:00:02.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "'잠자는 카드포인트' 지역상품권으로…올해 금융위人상 1등",
-    "주소": "https://www.yna.co.kr/view/AKR20261224037800002",
-    "때": "2026-12-24T01:00:01.000Z",
+    "제목": "美, 중국산 변압기·전력망 핵심장비 수입규제 가속",
+    "주소": "https://www.yna.co.kr/view/AKR20261224073700009",
+    "때": "2026-12-24T02:28:16.000Z",
     "출처": "연합뉴스 증시",
+    "갈래": "한국"
+   },
+   {
+    "제목": "창원시, 일자리 창출·고용안정 기여 3개사 선정…인센티브 제공",
+    "주소": "https://www.yna.co.kr/view/AKR20261224073800052",
+    "때": "2026-12-24T02:25:50.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "코스피, 성탄연휴 앞두고 1%안팎 강세…코스닥는 약세 전환",
+    "주소": "https://www.yna.co.kr/view/AKR20261224074000008",
+    "때": "2026-12-24T02:24:42.000Z",
+    "출처": "연합뉴스 증시",
+    "갈래": "한국"
+   },
+   {
+    "제목": "GS건설, 자이 서체 '자이산스_결' 공개…\"건축·삶의 결 형상화\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261224070300003",
+    "때": "2026-12-24T02:24:24.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "오산시, 내년 상반기 공공일자리 사업 참여자 123명 모집",
+    "주소": "https://www.yna.co.kr/view/AKR20261224072100061",
+    "때": "2026-12-24T02:24:15.000Z",
+    "출처": "연합뉴스 경제",
     "갈래": "한국"
    }
   ],
   "미국": [
+   {
+    "제목": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+    "주소": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+    "때": "2026-12-24T02:52:00.000Z",
+    "출처": "MarketWatch",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Toyota and Nissan in talks on engine cooperation, source says",
+    "주소": "https://www.investing.com/news/stock-market-news/toyota-nissan-in-talks-on-engine-supply-capital-tieup-nikkei-says-5102041",
+    "때": "2026-12-24T02:42:19.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+    "주소": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
+    "때": "2026-12-24T02:20:30.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
+    "주소": "https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html",
+    "때": "2026-12-24T02:18:09.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "U.S. stock futures steady after Wall St gains on trade truce extension",
+    "주소": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+    "때": "2026-12-24T01:13:56.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "UN appoints senior insider as caretaker chief after deadlock",
+    "주소": "https://www.investing.com/news/stock-market-news/un-appoints-senior-insider-for-temporary-caretaker-after-deadlock-5102838",
+    "때": "2026-12-24T01:06:25.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
    {
     "제목": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
     "주소": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
@@ -427,13 +469,6 @@
     "제목": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
     "주소": "https://www.investing.com/news/stock-market-news/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tieup-talks-5103491",
     "때": "2026-12-24T00:54:38.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-    "주소": "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252",
-    "때": "2026-12-24T00:54:21.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    },
@@ -464,44 +499,16 @@
     "때": "2026-12-24T00:36:58.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
-   },
-   {
-    "제목": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-    "주소": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-    "때": "2026-12-24T00:27:47.000Z",
-    "출처": "CNBC 주요뉴스",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
-    "주소": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-    "때": "2026-12-24T00:23:53.000Z",
-    "출처": "CNBC 주요뉴스",
-    "갈래": "미국"
-   },
-   {
-    "제목": "SK Hynix to invest $10 billion in AI, semiconductor fund",
-    "주소": "https://www.investing.com/news/stock-market-news/sk-hynix-to-invest-10-billion-in-ai-semiconductor-fund-5103379",
-    "때": "2026-12-23T23:58:20.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-    "주소": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-    "때": "2026-12-23T23:58:09.000Z",
-    "출처": "CNBC 주요뉴스",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Germany’s North Rhine-Westphalia discussed defence investments with Lockheed, Rafael",
-    "주소": "https://www.investing.com/news/stock-market-news/germanys-north-rhinewestphalia-discussed-defence-investments-with-lockheed-rafael-5103291",
-    "때": "2026-12-23T23:42:41.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
    }
   ],
   "코인": [
+   {
+    "제목": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+    "주소": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-24T01:28:26.000Z",
+    "출처": "Cointelegraph",
+    "갈래": "코인"
+   },
    {
     "제목": "5 unsettling ways AI could change privacy forever",
     "주소": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -578,13 +585,6 @@
     "때": "2026-12-23T17:27:00.000Z",
     "출처": "The Block",
     "갈래": "코인"
-   },
-   {
-    "제목": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-    "주소": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "때": "2026-12-23T17:14:51.000Z",
-    "출처": "Cointelegraph",
-    "갈래": "코인"
    }
   ]
  },
@@ -615,15 +615,15 @@
   },
   {
    "이름": "매일경제 증권",
-   "성공": true,
-   "개수": 50,
-   "까닭": null
+   "성공": false,
+   "개수": 0,
+   "까닭": "fetch failed"
   },
   {
    "이름": "매일경제 경제",
-   "성공": true,
-   "개수": 50,
-   "까닭": null
+   "성공": false,
+   "개수": 0,
+   "까닭": "fetch failed"
   },
   {
    "이름": "이데일리 증권",
