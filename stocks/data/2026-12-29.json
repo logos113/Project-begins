@@ -1,18 +1,18 @@
 {
  "날짜": "2026-12-29",
- "만든시각": "2026-12-29T03:41:14.899Z",
+ "만든시각": "2026-12-29T04:24:19.433Z",
  "시세": {
   "지수": [
    {
     "이름": "코스피",
     "갈래": "한국",
     "단위": "",
-    "종가": 5222.69,
-    "변동률": 1.63,
+    "종가": 5213.33,
+    "변동률": 1.44,
     "전날종가": 5139.09,
     "수상한가": false,
     "기준일": "2026-12-29",
-    "기준시각": "2026-12-29T03:21:00.000Z",
+    "기준시각": "2026-12-29T04:04:10.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -22,12 +22,12 @@
     "이름": "코스닥",
     "갈래": "한국",
     "단위": "",
-    "종가": 752.96,
-    "변동률": 2.07,
+    "종가": 753.26,
+    "변동률": 2.11,
     "전날종가": 737.7,
     "수상한가": false,
     "기준일": "2026-12-29",
-    "기준시각": "2026-12-29T03:21:00.000Z",
+    "기준시각": "2026-12-29T04:04:10.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -67,12 +67,12 @@
     "이름": "원/달러",
     "갈래": "환율",
     "단위": "원",
-    "종가": 1334.95,
-    "변동률": 0.13,
+    "종가": 1332.64,
+    "변동률": -0.05,
     "전날종가": 1333.25,
     "수상한가": false,
     "기준일": "2026-12-29",
-    "기준시각": "2026-12-29T03:41:01.000Z",
+    "기준시각": "2026-12-29T04:24:04.000Z",
     "장중인가": false,
     "장상태": null,
     "출처": "Yahoo",
@@ -82,27 +82,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 49003,
-    "원화": 65467189,
-    "변동률": 1.07
+    "달러": 49175,
+    "원화": 65565549,
+    "변동률": 1.95
    },
    {
     "이름": "이더리움",
-    "달러": 1579.65,
-    "원화": 2110401,
-    "변동률": 1.24
+    "달러": 1579.92,
+    "원화": 2106530,
+    "변동률": 1.74
    },
    {
     "이름": "리플",
-    "달러": 0.770454,
-    "원화": 1029.32,
-    "변동률": -1.31
+    "달러": 0.772276,
+    "원화": 1029.68,
+    "변동률": -0.67
    },
    {
     "이름": "솔라나",
-    "달러": 60.14,
-    "원화": 80343,
-    "변동률": 1.59
+    "달러": 60.11,
+    "원화": 80149,
+    "변동률": 2.01
    }
   ],
   "못가져온것": []
@@ -268,6 +268,12 @@
    "날짜": "2026-12-29"
   },
   {
+   "심볼": "YRD",
+   "이름": "Yiren Digital Ltd.",
+   "때": "",
+   "날짜": "2026-12-30"
+  },
+  {
    "심볼": "CAMZF",
    "이름": "Camino Minerals Corporation",
    "때": "",
@@ -276,12 +282,6 @@
   {
    "심볼": "CRMT",
    "이름": "America's Car-Mart, Inc.",
-   "때": "",
-   "날짜": "2026-12-30"
-  },
-  {
-   "심볼": "YRD",
-   "이름": "Yiren Digital Ltd.",
    "때": "",
    "날짜": "2026-12-30"
   },
@@ -541,6 +541,27 @@
  "뉴스": {
   "한국": [
    {
+    "제목": "월가 투자 대가들은 지금 무엇을 사고, 무엇을 팔고 있나?",
+    "주소": "https://www.hankyung.com/article/202612237937i",
+    "때": "2026-12-29T04:08:36.000Z",
+    "출처": "한국경제 증권",
+    "갈래": "한국"
+   },
+   {
+    "제목": "2030 잡은 헤지스의 변신…서브 브랜드 매출 2배 키운 비결 [권용훈의 트렌드워치]",
+    "주소": "https://www.hankyung.com/article/202612297416i",
+    "때": "2026-12-29T04:00:02.000Z",
+    "출처": "한국경제 경제",
+    "갈래": "한국"
+   },
+   {
+    "제목": "기획차관 \"내년 재정집행, 민생 어려움 최소화에 초점\"",
+    "주소": "https://www.yna.co.kr/view/AKR20261229095000002",
+    "때": "2026-12-29T04:00:00.000Z",
+    "출처": "연합뉴스 경제",
+    "갈래": "한국"
+   },
+   {
     "제목": "고용보험 기준 '시간'→'소득' 개편…실업급여 보험료율 인상",
     "주소": "https://www.yna.co.kr/view/AKR20261229064100530",
     "때": "2026-12-29T03:35:02.000Z",
@@ -569,7 +590,7 @@
     "갈래": "한국"
    },
    {
-    "제목": "[오전시황]개미 '줍줍'에 배당락 이긴 코스피…반도체·바이오 쌍끌이에 5200선 회복",
+    "제목": "[오전시황] 개미 '줍줍'에 배당락 이긴 코스피…반도체·바이오 쌍끌이에 5200선 회복",
     "주소": "https://www.hankyung.com/article/202612298141i",
     "때": "2026-12-29T03:09:25.000Z",
     "출처": "한국경제 증권",
@@ -602,35 +623,56 @@
     "때": "2026-12-29T03:00:28.000Z",
     "출처": "연합뉴스 경제",
     "갈래": "한국"
-   },
-   {
-    "제목": "[신년사] 윤진식 무협회장 \"통상환경 변화…해외진출 전략 발전시켜야\"",
-    "주소": "https://www.yna.co.kr/view/AKR20261229038400003",
-    "때": "2026-12-29T03:00:27.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "택배·앱 구독 소비자 상담 3년 새 최다…비대면 거래 분쟁 증가",
-    "주소": "https://www.yna.co.kr/view/AKR20261228113400030",
-    "때": "2026-12-29T03:00:23.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
-   },
-   {
-    "제목": "중기부, 中企 스마트서비스 사업 개편…기업당 최대 1억원 지원",
-    "주소": "https://www.yna.co.kr/view/AKR20261229025800030",
-    "때": "2026-12-29T03:00:22.000Z",
-    "출처": "연합뉴스 경제",
-    "갈래": "한국"
    }
   ],
   "미국": [
+   {
+    "제목": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+    "주소": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+    "때": "2026-12-29T03:59:33.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+    "주소": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+    "때": "2026-12-29T03:55:19.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+    "주소": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+    "때": "2026-12-29T03:44:43.000Z",
+    "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Trump’s Taiwan remarks raise concerns over US policy shift",
+    "주소": "https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728",
+    "때": "2026-12-29T03:42:20.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
    {
     "제목": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
     "주소": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
     "때": "2026-12-29T03:39:54.000Z",
     "출처": "CNBC 주요뉴스",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
+    "주소": "https://www.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729",
+    "때": "2026-12-29T03:33:39.000Z",
+    "출처": "Investing 경제지표",
+    "갈래": "미국"
+   },
+   {
+    "제목": "Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports",
+    "주소": "https://www.investing.com/news/stock-market-news/chinese-ai-app-tipsy-doubles-valuation-to-over-1-billion-bloomberg-reports-5105727",
+    "때": "2026-12-29T03:24:30.000Z",
+    "출처": "Investing 경제지표",
     "갈래": "미국"
    },
    {
@@ -665,48 +707,6 @@
     "제목": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
     "주소": "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-nvidia-chip-smuggling-5105701",
     "때": "2026-12-29T02:15:39.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows",
-    "주소": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896",
-    "때": "2026-12-29T02:12:22.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Standard Chartered hit by second online banking outage in Asia this month",
-    "주소": "https://www.investing.com/news/stock-market-news/standard-chartered-hit-by-second-online-banking-outage-in-asia-this-month-5105692",
-    "때": "2026-12-29T01:51:47.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "UK watchdog tells consumers not to share bank details with AI agents",
-    "주소": "https://www.investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520",
-    "때": "2026-12-29T01:42:36.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "NEXTDC rejects Goodman, Digital Realty plan over control concerns",
-    "주소": "https://www.investing.com/news/stock-market-news/nextdc-rejects-goodman-digital-realty-plan-over-control-concerns-5105675",
-    "때": "2026-12-29T01:39:19.000Z",
-    "출처": "Investing 경제지표",
-    "갈래": "미국"
-   },
-   {
-    "제목": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-    "주소": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "때": "2026-12-29T01:30:00.000Z",
-    "출처": "MarketWatch",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Why is Janus Electric stock tumbling today?",
-    "주소": "https://www.investing.com/news/stock-market-news/why-is-janus-electric-stock-tumbling-today-93CH-5105668",
-    "때": "2026-12-29T01:22:31.000Z",
     "출처": "Investing 경제지표",
     "갈래": "미국"
    }
@@ -909,9 +909,9 @@
   },
   {
    "이름": "코인데스크 코리아",
-   "성공": false,
+   "성공": true,
    "개수": 0,
-   "까닭": "시간 초과"
+   "까닭": null
   }
  ]
 }
