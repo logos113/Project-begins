@@ -1,6 +1,6 @@
 {
  "날짜": "2027-01-02",
- "만든시각": "2027-01-02T01:58:20.258Z",
+ "만든시각": "2027-01-02T02:55:24.725Z",
  "시세": {
   "지수": [
    {
@@ -82,27 +82,27 @@
   "코인": [
    {
     "이름": "비트코인",
-    "달러": 47150,
-    "원화": 62733949,
-    "변동률": -4.11
+    "달러": 47215,
+    "원화": 62820933,
+    "변동률": -4.15
    },
    {
     "이름": "이더리움",
-    "달러": 1546.84,
-    "원화": 2058115,
-    "변동률": -2.57
+    "달러": 1543.08,
+    "원화": 2053113,
+    "변동률": -3.07
    },
    {
     "이름": "리플",
-    "달러": 0.721112,
-    "원화": 959.46,
-    "변동률": -2.43
+    "달러": 0.720982,
+    "원화": 959.29,
+    "변동률": -2.6
    },
    {
     "이름": "솔라나",
-    "달러": 58.14,
-    "원화": 77353,
-    "변동률": -2.37
+    "달러": 57.85,
+    "원화": 76975,
+    "변동률": -3.56
    }
   ],
   "못가져온것": []
@@ -614,6 +614,13 @@
  "뉴스": {
   "한국": [
    {
+    "제목": "[美 이란공격 재개] 유가 재급등 우려…브렌트유 100달러 재돌파하나",
+    "주소": "https://www.yna.co.kr/view/AKR20270102036000009",
+    "때": "2027-01-02T02:20:14.000Z",
+    "출처": "연합뉴스 증시",
+    "갈래": "한국"
+   },
+   {
     "제목": "美 에너지 주식, AI주 압도…이란 대공습에 올해도 ‘기름주’ 담아야 하나",
     "주소": "https://www.mk.co.kr/news/business/12247967",
     "때": "2027-01-02T01:36:43.000Z",
@@ -642,13 +649,6 @@
     "갈래": "한국"
    },
    {
-    "제목": "산타랠리도 1월 효과도 믿지 마라…새해 증시 예언의 허상",
-    "주소": "https://www.hankyung.com/article/202612313059i",
-    "때": "2027-01-02T01:25:03.000Z",
-    "출처": "한국경제 증권",
-    "갈래": "한국"
-   },
-   {
     "제목": "[단독] “나도 모르게 빚투”…현금보다 많이 사지는 주식앱, 3년간 제재 0건",
     "주소": "https://www.mk.co.kr/news/stock/12247966",
     "때": "2027-01-02T01:22:44.000Z",
@@ -670,13 +670,6 @@
     "갈래": "한국"
    },
    {
-    "제목": "\"다시 긴장의 끈 조일 때\"…SK하이닉스 곽노정의 새해 주문",
-    "주소": "https://www.hankyung.com/article/2027010256967",
-    "때": "2027-01-02T00:33:41.000Z",
-    "출처": "한국경제 경제",
-    "갈래": "한국"
-   },
-   {
     "제목": "호남 반도체산단 북측에 44만평 규모 배후도시 구상",
     "주소": "https://www.yna.co.kr/view/AKR20261231122600054",
     "때": "2027-01-02T00:03:01.000Z",
@@ -684,33 +677,40 @@
     "갈래": "한국"
    },
    {
-    "제목": "中 큰손 매출 7% 줄어든 日 백화점…韓 백화점은 2.6배로 [권용훈의 트렌드워치]",
-    "주소": "https://www.hankyung.com/article/202612309780i",
-    "때": "2027-01-02T00:00:06.000Z",
-    "출처": "한국경제 경제",
+    "제목": "'나의 아저씨' 수록곡 작곡가 \"다른 OST가 표절\" 주장 소송 패소",
+    "주소": "https://www.yna.co.kr/view/AKR20261231130200004",
+    "때": "2027-01-02T00:00:04.000Z",
+    "출처": "연합뉴스 경제",
     "갈래": "한국"
    },
    {
-    "제목": "30년 터줏대감도 못 버텼다…사라지는 '밤의 랜드마크' [벼랑 끝 자영업②]",
-    "주소": "https://www.hankyung.com/article/202612312547g",
-    "때": "2027-01-02T00:00:04.000Z",
-    "출처": "한국경제 경제",
+    "제목": "[IPO챗] 새해 첫 주 제이앤티지 등 3개사 기관 수요예측",
+    "주소": "https://www.yna.co.kr/view/AKR20261231144300008",
+    "때": "2027-01-02T00:00:02.000Z",
+    "출처": "연합뉴스 증시",
+    "갈래": "한국"
+   },
+   {
+    "제목": "[코인인사이트] 거래도 상담도 멈췄다…'개점휴업' 코인 거래소",
+    "주소": "https://www.yna.co.kr/view/AKR20270101059600002",
+    "때": "2027-01-02T00:00:01.000Z",
+    "출처": "연합뉴스 증시",
     "갈래": "한국"
    }
   ],
   "미국": [
    {
+    "제목": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+    "주소": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+    "때": "2027-01-02T02:26:00.000Z",
+    "출처": "MarketWatch",
+    "갈래": "미국"
+   },
+   {
     "제목": "Trump says the U.S. has launched airstrikes against Iran",
     "주소": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
     "때": "2027-01-02T01:47:44.000Z",
     "출처": "CNBC 주요뉴스",
-    "갈래": "미국"
-   },
-   {
-    "제목": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-    "주소": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-    "때": "2027-01-02T01:16:00.000Z",
-    "출처": "MarketWatch",
     "갈래": "미국"
    },
    {
@@ -786,31 +786,10 @@
   ],
   "코인": [
    {
-    "제목": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
-    "주소": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
-    "때": "2027-01-01T23:01:02.000Z",
-    "출처": "The Block",
-    "갈래": "코인"
-   },
-   {
-    "제목": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
-    "주소": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
-    "때": "2027-01-01T20:04:02.000Z",
-    "출처": "The Block",
-    "갈래": "코인"
-   },
-   {
     "제목": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
     "주소": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
     "때": "2027-01-01T18:01:03.000Z",
     "출처": "Decrypt",
-    "갈래": "코인"
-   },
-   {
-    "제목": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
-    "주소": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
-    "때": "2027-01-01T18:01:02.000Z",
-    "출처": "The Block",
     "갈래": "코인"
    },
    {
@@ -832,13 +811,6 @@
     "주소": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
     "때": "2027-01-01T16:01:04.000Z",
     "출처": "Decrypt",
-    "갈래": "코인"
-   },
-   {
-    "제목": "Prediction market mania: Where do they go from here?",
-    "주소": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
-    "때": "2027-01-01T15:01:02.000Z",
-    "출처": "The Block",
     "갈래": "코인"
    },
    {
@@ -868,6 +840,34 @@
     "때": "2027-01-01T12:20:41.000Z",
     "출처": "Cointelegraph",
     "갈래": "코인"
+   },
+   {
+    "제목": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+    "주소": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2027-01-01T11:43:13.000Z",
+    "출처": "Cointelegraph",
+    "갈래": "코인"
+   },
+   {
+    "제목": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+    "주소": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+    "때": "2026-12-31T18:01:03.000Z",
+    "출처": "Decrypt",
+    "갈래": "코인"
+   },
+   {
+    "제목": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+    "주소": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-31T18:00:00.000Z",
+    "출처": "Cointelegraph",
+    "갈래": "코인"
+   },
+   {
+    "제목": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+    "주소": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "때": "2026-12-31T17:32:01.000Z",
+    "출처": "Cointelegraph",
+    "갈래": "코인"
    }
   ]
  },
@@ -886,15 +886,15 @@
   },
   {
    "이름": "한국경제 증권",
-   "성공": true,
-   "개수": 50,
-   "까닭": null
+   "성공": false,
+   "개수": 0,
+   "까닭": "응답 403"
   },
   {
    "이름": "한국경제 경제",
-   "성공": true,
-   "개수": 50,
-   "까닭": null
+   "성공": false,
+   "개수": 0,
+   "까닭": "응답 403"
   },
   {
    "이름": "매일경제 증권",
@@ -976,15 +976,15 @@
   },
   {
    "이름": "The Block",
-   "성공": true,
-   "개수": 20,
-   "까닭": null
+   "성공": false,
+   "개수": 0,
+   "까닭": "응답 429"
   },
   {
    "이름": "코인데스크 코리아",
-   "성공": true,
+   "성공": false,
    "개수": 0,
-   "까닭": null
+   "까닭": "응답 415"
   }
  ]
 }
